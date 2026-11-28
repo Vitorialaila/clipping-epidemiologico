@@ -1,5 +1,27 @@
 [
  {
+  "t": "Estados fazem Dia D contra dengue, zika e chikungunya",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "Zika",
+   "Dengue",
+   "Chikungunya"
+  ],
+  "p": 12.0,
+  "se": "2026-47",
+  "r": "Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti. Para reforçar a mobilização, o Ministério da Saúde vai…",
+  "i": "mosquito",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Sarna humana em MS: surto supera mil casos e atinge 43 cidades",
   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/surto-de-sarna-com-mais-de-1-mil-casos-doenca-se-espalha-por-mais-da-metade-das-cidades-de-ms.ghtml",
   "d": "2026-11-28",
@@ -19,7 +41,7 @@
  },
  {
   "t": "Defesa Civil alerta para risco de tempestades em São Paulo neste sábado (28)",
-  "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHFiNVBudXZ1TVo4ZXZ4NHRHTUlHLXdTbllCRS15QVdtTElCWW1NSF9IUWh5MTVvODhvQjhZbHpkY2FXT3JBVUFTX3g5Rmg0QkZDZHdtUUszRnlKMUlYM1dOeXRCa1ZxZTQ0RnZIMzFOTHFnVzlGR1hVRjNNd2dOTEgxZm11RU1ubnc2SE00eHdNLTdXYkpSRzJXOHZaVm1pTlVjTXQ3cTJKaHh4LWFiNzBjaWJuSTFkRVBIZQ?oc=5",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-risco-de-tempestades-em-sao-paulo-neste-sabado-28/",
   "d": "2026-11-28",
   "df": "28 nov 2026",
   "f": "Defesa Civil",
@@ -32,6 +54,96 @@
   "se": "2026-47",
   "r": "",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/mpox-piaui-casos-suspeitos-confirmados.ghtml",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Segundo caso de MPOX em MT é um morador de Cuiabá",
+  "u": "https://g1.globo.com/mt/mato-grosso/videos-mttv-1-edicao/video/segundo-caso-de-mpox-em-mt-e-um-morador-de-cuiaba-15290108.ghtml",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta para risco de chuvas intensas até segunda-feira – CGNotícias",
+  "u": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/defesa-civil-alerta-para-risco-de-chuvas-intensas-ate-segunda-feira/",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campo Grande",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de meningite aumentam na capital em 2026",
+  "u": "https://g1.globo.com/sp/sao-paulo/sp1/video/casos-de-meningite-aumentam-na-capital-em-2026-15289746.ghtml",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doença meningocócica e meningites"
+  ],
+  "p": 8.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "bacteria",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Strong earthquake strikes off the coast near Los Angeles",
+  "u": "https://www.cnn.com/2026/11/28/us/earthquake-california",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Américas",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 7.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "desastre",
   "m": [],
   "c": "monitoramento"
  },
@@ -1231,6 +1343,24 @@
   "i": "mosquito",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Capital segue em alerta amarelo para risco de tempestade – CGNotícias",
+  "u": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/capital-segue-em-alerta-amarelo-para-risco-de-tempestade/",
+  "d": "2026-11-25",
+  "df": "25 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campo Grande",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Measles surging is ‘a different kind of heartbreak’",
