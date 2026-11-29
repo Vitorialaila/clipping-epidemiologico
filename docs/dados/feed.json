@@ -1,5 +1,23 @@
 [
  {
+  "t": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 14.0,
+  "se": "2026-48",
+  "r": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro. Com…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
   "d": "2026-11-29",
@@ -17,6 +35,42 @@
   "i": "mosquito",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Porto Velho tem alerta de chuvas intensas e ventos de até 60 km/h neste domingo (29)",
+  "u": "https://www.portovelho.ro.gov.br/noticias/59071",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Porto Velho",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Caminhada na Avenida Paulista reforça alerta sobre a vacinação de polio",
+  "u": "https://www.cnnbrasil.com.br/saude/caminhada-na-avenida-paulista-reforca-alerta-sobre-a-vacinacao-de-poliomielite/",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Poliomielite"
+  ],
+  "p": 6.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Estados fazem Dia D contra dengue, zika e chikungunya",

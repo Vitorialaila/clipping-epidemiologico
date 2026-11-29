@@ -1,5 +1,34 @@
 [
  {
+  "id": "58ae79503475dc",
+  "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro. Com aumento de casos no estado, a Secretaria de Estado de Saúde (SES-RJ) retomou a divulgação do Panorama Covid, boletim epidemiológico que avalia indicadores da doença, como o número de atendimentos em Unidades de Pronto Atendimento (UPAs) e a taxa de testes positivos.",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [],
+  "pontuacao": 14.0,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "boletim",
+   "casos confirmados",
+   "obitos",
+   "aumento de casos",
+   "boletim epidemiologico"
+  ],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · 20 mil casos · Brasil"
+ },
+ {
   "id": "1b8e7b2495f0e8",
   "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
   "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
@@ -27,6 +56,52 @@
   "motivo": "Dengue (notificação semanal) · aumento de casos · Brasil"
  },
  {
+  "id": "02f35e65de60ab",
+  "titulo": "Porto Velho tem alerta de chuvas intensas e ventos de até 60 km/h neste domingo (29)",
+  "url": "https://www.portovelho.ro.gov.br/noticias/59071",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Porto Velho",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "95f5e9447ee261",
+  "titulo": "Caminhada na Avenida Paulista reforça alerta sobre a vacinação de polio",
+  "url": "https://www.cnnbrasil.com.br/saude/caminhada-na-avenida-paulista-reforca-alerta-sobre-a-vacinacao-de-poliomielite/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Poliomielite"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Poliomielite (notificação imediata) · sem ocorrência relatada no título · internacional"
+ },
+ {
   "id": "d37919c0d76648",
   "titulo": "Evangélicos ampliam força política no Distrito Federal",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546065-evangelicos-ampliam-forca-politica-no-distrito-federal.html",
@@ -39,6 +114,190 @@
   "se": "2026-48",
   "descricao": "",
   "coletado_em": "2026-11-29T08:44:13+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b7a2dc715fdfea",
+  "titulo": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/morre-oswaldo-lopes-ex-presidente-da-tv-encontro-das-aguas",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "O jornalista Oswaldo Lopes Filho, ex-presidente da TV Encontro das Águas, morreu neste sábado (28), aos 72 anos, em São Paulo. Oswaldo esteve à frente da rádio e da TV pública do Amazonas de janeiro de 2019 até junho de 2026, período que expandiu o sinal para todos os 62 municípios do estado. A emissora é afiliada da TV Brasil no Amazonas. Em nota, a Fundação Televisão e Rádio Cultura do Amazonas (Funtec), que faz a gestão do Sistema de Comunicação Encontro das Águas, manifestou pesar pelo falecimento de Oswaldo.",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "24ef7f75e3547c",
+  "titulo": "Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-acumula-e-proximo-premio-sera-de-r-88-milhoes",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "Nenhum apostador acertou as seis dezenas do Concurso 3.092 da Mega-Sena, sorteado neste domingo (29). O prêmio acumulou e está estimado em R$ 88 milhões para o próximo sorteio. Os números sorteados são: 03 - 29 - 30 - 39 - 44 - 51. 46 apostas acertaram cinco dezenas e irão receber R$ 40.340,53 cada 3.240 apostas acertaram quatro dezenas e irão receber R$ 818,19 cada. Apostas",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "153cc1f08b7b35",
+  "titulo": "Previsão do tempo: feriado prolongado será de calor e céu aberto no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546186-previsao-do-tempo-feriado-prolongado-sera-de-calor-e-ceu-aberto-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [
+   "previsao"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b3e427bbbb3a5a",
+  "titulo": "Ameaça de bomba no Hospital de Brazlândia mobiliza PMDF e Bope",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546206-ameaca-de-bomba-no-hospital-de-brazlandia-mobiliza-pmdf-e-bope.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "7bd9dc7704dc13",
+  "titulo": "Remo Brasília organiza Remada de Natal para arrecadar presentes para crianças",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546199-remo-brasilia-organiza-remada-de-natal-para-arrecadar-presentes-para-criancas.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4c2f4678ec2cb3",
+  "titulo": "Homem morre após ser atropelado por carro na BR-020, em Planaltina",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546184-homem-morre-apos-ser-atropelado-por-carro-na-br-020-em-planaltina.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d0348f0dd698cd",
+  "titulo": "Remada Azul no Lago Paranoá alerta para a saúde masculina",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546010-remada-azul-no-lago-paranoa-alerta-para-a-saude-masculina.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3158f10a30badb",
+  "titulo": "Pedro Gordilho entre as leis e as artes",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7545457-pedro-gordilho-entre-as-leise-as-artes.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T17:47:52+00:00",
   "municipios": [
    "Distrito Federal"
   ],

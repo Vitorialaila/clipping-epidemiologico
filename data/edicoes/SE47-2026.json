@@ -1,0 +1,692 @@
+{
+ "titulo": "Clipping Epidemiológico",
+ "subtitulo": "Sala de Situação de Saúde - UnB | Residência de Vigilância em Saúde",
+ "instituicoes": [
+  "Sala de Situação de Saúde - UnB",
+  "Residência de Vigilância em Saúde"
+ ],
+ "rodape": "",
+ "se_codigo": "2026-47",
+ "se_numero": "47",
+ "se_ano": 2026,
+ "rotulo": "SE 47/2026",
+ "periodo": "22 a 28 de novembro de 2026",
+ "data_geracao": "29 de novembro de 2026",
+ "gerado_em": "2026-11-29T17:59:58+00:00",
+ "panorama": "",
+ "principal": {
+  "ancora": "n1",
+  "titulo": "Influenza A(H5N1) - United States of America",
+  "titulo_original": "Influenza A(H5N1) - United States of America",
+  "resumo": "On 16 October 2026, WHO was notified by the United States of America's International Health Regulations' National Focal Point of a laboratory-confirmed human infection with influenza A(H5) virus in Washington State. On 4 November 2026, two additional laboratory-confirmed human infections in the same state, including one fatal case, were notified to WHO. All three cases were adults aged 18 years or older who worked in Yakima County, Washington State, a major agricultural and dairy-producing area, where HPAI A(H5N1) virus had recently been detected in dairy cattle.",
+  "local": "Estados Unidos",
+  "agravo": "Influenza por novo subtipo",
+  "escopo": "Américas",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "data": "2026-11-24",
+  "data_fmt": "24 nov 2026",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+  "dominio": "who.int",
+  "nota_ia": null,
+  "pontuacao": 17.0,
+  "n": 1,
+  "paises": [
+   "USA"
+  ],
+  "uf": "",
+  "icone": "respiratorio",
+  "visual": {
+   "tipo": "mapa",
+   "src": "edicoes/img/SE47-2026/n1.svg"
+  }
+ },
+ "secoes": [
+  {
+   "escopo": "DF",
+   "nome": "Distrito Federal",
+   "itens": [
+    {
+     "ancora": "n6",
+     "titulo": "Com 15 casos em três dias, número de infectados por mpox no DF sobe para 71",
+     "titulo_original": "Com 15 casos em três dias, número de infectados por mpox no DF sobe para 71",
+     "resumo": "Os dados constam em boletim informativo epidemiológico da Secretaria de Saúde do DF, divulgado nesta terça-feira (24/11) O número de pessoas infectadas pela mpox continua a aumentar no Distrito Federal. Segundo o mais recente boletim informativo epidemiológico da Secretaria de Saúde (SES-DF), a capital chegou a 71 casos nesta terça-feira (24/11). Os dados foram contabilizados até 23 de novembro. Trata-se de um aumento de 26,7% na comparação com o levantamento anterior, divulgado em 19 de novembro, quando foram mapeados 56 casos. Desta forma, 15 novos pacientes foram diagnosticados com mpox nos últimos três dias.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "Metrópoles",
+     "sigla": "Metrópoles",
+     "data": "2026-11-24",
+     "data_fmt": "24 nov 2026",
+     "url": "https://www.metropoles.com/distrito-federal/com-15-casos-em-tres-dias-numero-de-infectados-por-mpox-no-df-sobe-para-71",
+     "dominio": "metropoles.com",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 6,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n6.svg"
+     }
+    },
+    {
+     "ancora": "n7",
+     "titulo": "Maior atenção à Mpox; números de infecção no DF tem grande aumento",
+     "titulo_original": "Maior atenção à Mpox; números de infecção no DF tem grande aumento",
+     "resumo": "O número de casos de mpox no Distrito Federal mais que dobrou em novembro. De 23 registros na primeira semana do mês, a capital chegou a 59 casos até o último dia 20, segundo informativo divulgado ontem pela Secretaria de Saúde (SES-DF). São 36 casos a mais, alta de 143,5%. Não houve mortes pela doença na cidade em 2026. Todos os casos atuais são entre homens, a maioria de 30 a 39 anos. A SES-DF afirma que a situação permanece sob controle, mas acompanha a circulação do vírus, que também tem crescido em outros estados, e avalia a necessidade de pedir novas remessas de vacina ao Ministério da Saúde.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-11-22",
+     "data_fmt": "22 nov 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7542257-maior-atencao-a-mpox-numeros-de-infeccao-no-df-tem-grande-aumento.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 7,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n7.svg"
+     }
+    },
+    {
+     "ancora": "n8",
+     "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
+     "titulo_original": "Estados fazem Dia D contra dengue, zika e chikungunya",
+     "resumo": "Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti.",
+     "local": "Brasil",
+     "agravo": "Zika",
+     "escopo": "DF",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-11-28",
+     "data_fmt": "28 nov 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 12.0,
+     "n": 8,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n8.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Brasil",
+   "nome": "Brasil",
+   "itens": [
+    {
+     "ancora": "n2",
+     "titulo": "Óbidos reforça prevenção à doença de Chagas após surto com 10 casos confirmados e um óbito",
+     "titulo_original": "Óbidos reforça prevenção à doença de Chagas após surto com 10 casos confirmados e um óbito",
+     "resumo": "Óbidos reforça prevenção à doença de Chagas, Foto: Divulgação/ASCOM-PMO Adicione o g1 como Fonte Preferida no Google O município de Óbidos, no oeste do Pará, intensificou as ações de prevenção à doença de Chagas após um surto registrado em novembro de 2026. Até o último boletim divulgado, no dia 19 de novembro, foram confirmados 10 casos da doença e um óbito. A situação é considerada sob controle pelas autoridades de saúde, e não há registro de novos casos. A principal suspeita investigada é de transmissão oral, associada ao consumo de vinho artesanal de patauá.",
+     "local": "Brasil",
+     "agravo": "Doença de Chagas aguda",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-11-25",
+     "data_fmt": "25 nov 2026",
+     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/25/obidos-reforca-prevencao-a-doenca-de-chagas-apos-surto-com-10-casos-confirmados-e-um-obito.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 2,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n2.svg"
+     }
+    },
+    {
+     "ancora": "n4",
+     "titulo": "Após 41 casos confirmados, surto de sarampo é encerrado em São Paulo",
+     "titulo_original": "Após 41 casos confirmados, surto de sarampo é encerrado em São Paulo",
+     "resumo": "Último caso confirmado foi registrado em 28 de agosto. Desde então, não houve novos casos associados às cadeias de transmissão identificadas São Paulo, O estado de São Paulo encerrou o surto de sarampo após 12 semanas sem registrar novos casos da doença relacionados às cadeias de transmissão identificadas no território paulista. Segundo a Secretaria de Estado da Saúde (SES), o último caso confirmado apresentou as manchas vermelhas na pele, chamadas de exantema, em 28 de agosto. Na última semana, 12 desde o último caso, completou-se o período estabelecido pelo protocolo de vigilância para encerramento do surto.",
+     "local": "Brasil",
+     "agravo": "Sarampo",
+     "escopo": "Brasil",
+     "fonte": "Metrópoles",
+     "sigla": "Metrópoles",
+     "data": "2026-11-24",
+     "data_fmt": "24 nov 2026",
+     "url": "https://www.metropoles.com/sao-paulo/apos-41-casos-confirmados-surto-de-sarampo-e-encerrado-em-sao-paulo",
+     "dominio": "metropoles.com",
+     "nota_ia": null,
+     "pontuacao": 14.0,
+     "n": 4,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "SP",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n4.svg"
+     }
+    },
+    {
+     "ancora": "n5",
+     "titulo": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
+     "titulo_original": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
+     "resumo": "Acumulados de chuva podem superar pontualmente 100 milímetros, já o Rio Uruguai permanece com níveis elevados no fim de semana A Defesa Civil estadual, por meio do Centro de Monitoramento (Cmdec), divulgou, nesta sexta-feira (27/11), a terceira atualização do Aviso Hidrometeorológico 25/2026. O documento, com vigência das 12h desta sexta-feira (26/11) até as 23h59 de domingo (29/11), indica condições de atenção para chuva intensa, temporais isolados, queda de granizo e rajadas de vento, além de riscos hidrológicos em diferentes regiões do Estado.",
+     "local": "",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "Portal do Estado do Rio Grande do Sul",
+     "sigla": "Defesa Civil",
+     "data": "2026-11-27",
+     "data_fmt": "27 nov 2026",
+     "url": "https://estado.rs.gov.br/defesa-civil-atualiza-aviso-hidrometeorologico-com-previsao-de-chuva-intensa-temporais-isolados-e-risco-de-inundacoes-para-o-rs",
+     "dominio": "estado.rs.gov.br",
+     "nota_ia": null,
+     "pontuacao": 13.5,
+     "n": 5,
+     "paises": [
+      "BRA",
+      "URY"
+     ],
+     "uf": "",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n5.svg"
+     }
+    },
+    {
+     "ancora": "n9",
+     "titulo": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
+     "titulo_original": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
+     "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 continuam aumentando no país, com índice baixo de incidência. Segundo informações do Boletim Infogripe, da Fundação Oswaldo Cruz (Fiocruz), o aumento de casos pode estar relacionado à circulação de uma nova variante do vírus, potencialmente mais transmissível, e à redução da imunidade da população. A alta de casos de covid-19 é registrada nos estados da região Centro-Sul (Minas Gerais, São Paulo, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul), e no Distrito Federal (DF) e na Bahia (região Nordeste).",
+     "local": "Brasil",
+     "agravo": "COVID-19",
+     "escopo": "Brasil",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-11-27",
+     "data_fmt": "27 nov 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/aumento-de-casos-de-covid-19-pode-estar-relacionado-nova-variante",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 9,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "MG",
+     "icone": "respiratorio",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n9.svg"
+     }
+    },
+    {
+     "ancora": "n10",
+     "titulo": "Chuvas em Ubatuba causam alagamentos, quedas de árvore e deslizamentos",
+     "titulo_original": "Chuvas em Ubatuba causam alagamentos, quedas de árvore e deslizamentos",
+     "resumo": "Defesa Civil registra alagamentos, queda de árvore e deslizamentos em Ubatuba Tempo deve permanecer instável; Marina emitiu alerta de ressaca e ondas de até 3m A Defesa Civil de Ubatuba divulgou um balanço das ocorrências relacionadas às chuvas em diferentes pontos do município desde a noite de quarta-feira, 25. Foram identificados alagamentos pontuais em ruas, queda de árvore e escorregamentos de terra, com atendimento das equipes municipais. No Perequê-Açu, o trânsito na rua Usina Velha precisou ser interditado temporariamente devido ao volume de água, mas já foi liberado.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "Prefeitura de Ubatuba",
+     "sigla": "Defesa Civil",
+     "data": "2026-11-26",
+     "data_fmt": "26 nov 2026",
+     "url": "https://www.ubatuba.sp.gov.br/noticias/balan%C3%A7odefesacivil261126",
+     "dominio": "ubatuba.sp.gov.br",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 10,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE47-2026/n10.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Internacional",
+   "nome": "Internacional",
+   "itens": [
+    {
+     "ancora": "n3",
+     "titulo": "Circulating vaccine-derived poliovirus type 1, Syrian Arab Republic",
+     "titulo_original": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+     "resumo": "In October 2026, a cluster of four AFP cases was identified in three closely linked communities in Al-Mayadin District, Deir Ez Zor Governorate. The affected children were aged between six and 13 months and developed paralysis between 9 and 18 October 2026. Investigation of the cluster began on 12 October 2026 and included investigation of cases and contacts, specimen collection, active case finding and assessment of vaccination gaps. None of the four AFP cases had travelled during the preceding 60 days.",
+     "local": "",
+     "agravo": "Poliomielite",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-11-23",
+     "data_fmt": "23 nov 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 3,
+     "paises": [],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "icone"
+     }
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "ancora": "n1",
+   "titulo": "Influenza A(H5N1) - United States of America",
+   "titulo_original": "Influenza A(H5N1) - United States of America",
+   "resumo": "On 16 October 2026, WHO was notified by the United States of America's International Health Regulations' National Focal Point of a laboratory-confirmed human infection with influenza A(H5) virus in Washington State. On 4 November 2026, two additional laboratory-confirmed human infections in the same state, including one fatal case, were notified to WHO. All three cases were adults aged 18 years or older who worked in Yakima County, Washington State, a major agricultural and dairy-producing area, where HPAI A(H5N1) virus had recently been detected in dairy cattle.",
+   "local": "Estados Unidos",
+   "agravo": "Influenza por novo subtipo",
+   "escopo": "Américas",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-11-24",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 17.0,
+   "n": 1,
+   "paises": [
+    "USA"
+   ],
+   "uf": "",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n1.svg"
+   }
+  },
+  {
+   "ancora": "n2",
+   "titulo": "Óbidos reforça prevenção à doença de Chagas após surto com 10 casos confirmados e um óbito",
+   "titulo_original": "Óbidos reforça prevenção à doença de Chagas após surto com 10 casos confirmados e um óbito",
+   "resumo": "Óbidos reforça prevenção à doença de Chagas, Foto: Divulgação/ASCOM-PMO Adicione o g1 como Fonte Preferida no Google O município de Óbidos, no oeste do Pará, intensificou as ações de prevenção à doença de Chagas após um surto registrado em novembro de 2026. Até o último boletim divulgado, no dia 19 de novembro, foram confirmados 10 casos da doença e um óbito. A situação é considerada sob controle pelas autoridades de saúde, e não há registro de novos casos. A principal suspeita investigada é de transmissão oral, associada ao consumo de vinho artesanal de patauá.",
+   "local": "Brasil",
+   "agravo": "Doença de Chagas aguda",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-11-25",
+   "data_fmt": "25 nov 2026",
+   "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/25/obidos-reforca-prevencao-a-doenca-de-chagas-apos-surto-com-10-casos-confirmados-e-um-obito.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 2,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n2.svg"
+   }
+  },
+  {
+   "ancora": "n3",
+   "titulo": "Circulating vaccine-derived poliovirus type 1, Syrian Arab Republic",
+   "titulo_original": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+   "resumo": "In October 2026, a cluster of four AFP cases was identified in three closely linked communities in Al-Mayadin District, Deir Ez Zor Governorate. The affected children were aged between six and 13 months and developed paralysis between 9 and 18 October 2026. Investigation of the cluster began on 12 October 2026 and included investigation of cases and contacts, specimen collection, active case finding and assessment of vaccination gaps. None of the four AFP cases had travelled during the preceding 60 days.",
+   "local": "",
+   "agravo": "Poliomielite",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-11-23",
+   "data_fmt": "23 nov 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 3,
+   "paises": [],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "icone"
+   }
+  },
+  {
+   "ancora": "n4",
+   "titulo": "Após 41 casos confirmados, surto de sarampo é encerrado em São Paulo",
+   "titulo_original": "Após 41 casos confirmados, surto de sarampo é encerrado em São Paulo",
+   "resumo": "Último caso confirmado foi registrado em 28 de agosto. Desde então, não houve novos casos associados às cadeias de transmissão identificadas São Paulo, O estado de São Paulo encerrou o surto de sarampo após 12 semanas sem registrar novos casos da doença relacionados às cadeias de transmissão identificadas no território paulista. Segundo a Secretaria de Estado da Saúde (SES), o último caso confirmado apresentou as manchas vermelhas na pele, chamadas de exantema, em 28 de agosto. Na última semana, 12 desde o último caso, completou-se o período estabelecido pelo protocolo de vigilância para encerramento do surto.",
+   "local": "Brasil",
+   "agravo": "Sarampo",
+   "escopo": "Brasil",
+   "fonte": "Metrópoles",
+   "sigla": "Metrópoles",
+   "data": "2026-11-24",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.metropoles.com/sao-paulo/apos-41-casos-confirmados-surto-de-sarampo-e-encerrado-em-sao-paulo",
+   "dominio": "metropoles.com",
+   "nota_ia": null,
+   "pontuacao": 14.0,
+   "n": 4,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "SP",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n4.svg"
+   }
+  },
+  {
+   "ancora": "n5",
+   "titulo": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
+   "titulo_original": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
+   "resumo": "Acumulados de chuva podem superar pontualmente 100 milímetros, já o Rio Uruguai permanece com níveis elevados no fim de semana A Defesa Civil estadual, por meio do Centro de Monitoramento (Cmdec), divulgou, nesta sexta-feira (27/11), a terceira atualização do Aviso Hidrometeorológico 25/2026. O documento, com vigência das 12h desta sexta-feira (26/11) até as 23h59 de domingo (29/11), indica condições de atenção para chuva intensa, temporais isolados, queda de granizo e rajadas de vento, além de riscos hidrológicos em diferentes regiões do Estado.",
+   "local": "",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "Portal do Estado do Rio Grande do Sul",
+   "sigla": "Defesa Civil",
+   "data": "2026-11-27",
+   "data_fmt": "27 nov 2026",
+   "url": "https://estado.rs.gov.br/defesa-civil-atualiza-aviso-hidrometeorologico-com-previsao-de-chuva-intensa-temporais-isolados-e-risco-de-inundacoes-para-o-rs",
+   "dominio": "estado.rs.gov.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 5,
+   "paises": [
+    "BRA",
+    "URY"
+   ],
+   "uf": "",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n5.svg"
+   }
+  },
+  {
+   "ancora": "n6",
+   "titulo": "Com 15 casos em três dias, número de infectados por mpox no DF sobe para 71",
+   "titulo_original": "Com 15 casos em três dias, número de infectados por mpox no DF sobe para 71",
+   "resumo": "Os dados constam em boletim informativo epidemiológico da Secretaria de Saúde do DF, divulgado nesta terça-feira (24/11) O número de pessoas infectadas pela mpox continua a aumentar no Distrito Federal. Segundo o mais recente boletim informativo epidemiológico da Secretaria de Saúde (SES-DF), a capital chegou a 71 casos nesta terça-feira (24/11). Os dados foram contabilizados até 23 de novembro. Trata-se de um aumento de 26,7% na comparação com o levantamento anterior, divulgado em 19 de novembro, quando foram mapeados 56 casos. Desta forma, 15 novos pacientes foram diagnosticados com mpox nos últimos três dias.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Metrópoles",
+   "sigla": "Metrópoles",
+   "data": "2026-11-24",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.metropoles.com/distrito-federal/com-15-casos-em-tres-dias-numero-de-infectados-por-mpox-no-df-sobe-para-71",
+   "dominio": "metropoles.com",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 6,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n6.svg"
+   }
+  },
+  {
+   "ancora": "n7",
+   "titulo": "Maior atenção à Mpox; números de infecção no DF tem grande aumento",
+   "titulo_original": "Maior atenção à Mpox; números de infecção no DF tem grande aumento",
+   "resumo": "O número de casos de mpox no Distrito Federal mais que dobrou em novembro. De 23 registros na primeira semana do mês, a capital chegou a 59 casos até o último dia 20, segundo informativo divulgado ontem pela Secretaria de Saúde (SES-DF). São 36 casos a mais, alta de 143,5%. Não houve mortes pela doença na cidade em 2026. Todos os casos atuais são entre homens, a maioria de 30 a 39 anos. A SES-DF afirma que a situação permanece sob controle, mas acompanha a circulação do vírus, que também tem crescido em outros estados, e avalia a necessidade de pedir novas remessas de vacina ao Ministério da Saúde.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-11-22",
+   "data_fmt": "22 nov 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7542257-maior-atencao-a-mpox-numeros-de-infeccao-no-df-tem-grande-aumento.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 7,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n7.svg"
+   }
+  },
+  {
+   "ancora": "n8",
+   "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
+   "titulo_original": "Estados fazem Dia D contra dengue, zika e chikungunya",
+   "resumo": "Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti.",
+   "local": "Brasil",
+   "agravo": "Zika",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-11-28",
+   "data_fmt": "28 nov 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 12.0,
+   "n": 8,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n8.svg"
+   }
+  },
+  {
+   "ancora": "n9",
+   "titulo": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
+   "titulo_original": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
+   "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 continuam aumentando no país, com índice baixo de incidência. Segundo informações do Boletim Infogripe, da Fundação Oswaldo Cruz (Fiocruz), o aumento de casos pode estar relacionado à circulação de uma nova variante do vírus, potencialmente mais transmissível, e à redução da imunidade da população. A alta de casos de covid-19 é registrada nos estados da região Centro-Sul (Minas Gerais, São Paulo, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul), e no Distrito Federal (DF) e na Bahia (região Nordeste).",
+   "local": "Brasil",
+   "agravo": "COVID-19",
+   "escopo": "Brasil",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-11-27",
+   "data_fmt": "27 nov 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/aumento-de-casos-de-covid-19-pode-estar-relacionado-nova-variante",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 9,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "MG",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n9.svg"
+   }
+  },
+  {
+   "ancora": "n10",
+   "titulo": "Chuvas em Ubatuba causam alagamentos, quedas de árvore e deslizamentos",
+   "titulo_original": "Chuvas em Ubatuba causam alagamentos, quedas de árvore e deslizamentos",
+   "resumo": "Defesa Civil registra alagamentos, queda de árvore e deslizamentos em Ubatuba Tempo deve permanecer instável; Marina emitiu alerta de ressaca e ondas de até 3m A Defesa Civil de Ubatuba divulgou um balanço das ocorrências relacionadas às chuvas em diferentes pontos do município desde a noite de quarta-feira, 25. Foram identificados alagamentos pontuais em ruas, queda de árvore e escorregamentos de terra, com atendimento das equipes municipais. No Perequê-Açu, o trânsito na rua Usina Velha precisou ser interditado temporariamente devido ao volume de água, mas já foi liberado.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "Prefeitura de Ubatuba",
+   "sigla": "Defesa Civil",
+   "data": "2026-11-26",
+   "data_fmt": "26 nov 2026",
+   "url": "https://www.ubatuba.sp.gov.br/noticias/balan%C3%A7odefesacivil261126",
+   "dominio": "ubatuba.sp.gov.br",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 10,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE47-2026/n10.svg"
+   }
+  }
+ ],
+ "outras": [
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, granizo e vento que atuam nas proximidades de Soledade",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-granizo-e-vento-que-atuam-nas-proximidades-de-soledade",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, granizo e vento que atuam nas proximidades de Lagoa Vermelha",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-granizo-e-vento-que-atuam-nas-proximidades-de-marau-6b0582bddd55b",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Sananduva",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-sananduva",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Cidade de São Paulo encerra transmissão de casos importados de sarampo",
+   "fonte": "Agência Brasil",
+   "data_fmt": "24 nov 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/cidade-de-sao-paulo-encerra-transmissao-de-casos-importados-de-sarampo",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "MPOX no RN: 19 casos confirmados e 56 em investigação",
+   "fonte": "G1",
+   "data_fmt": "26 nov 2026",
+   "url": "https://g1.globo.com/rn/rio-grande-do-norte/videos-rntv-2-edicao/video/mpox-no-rn-19-casos-confirmados-e-56-em-investigacao-15282234.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Mpox: notificação semanal bate novo recorde e casos confirmados chegam a 26 no Espírito Santo",
+   "fonte": "G1",
+   "data_fmt": "25 nov 2026",
+   "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/11/25/mpox-notificacao-semanal-bate-novo-recorde-e-casos-confirmados-chegam-a-26-no-espirito-santo.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Casos de mpox disparam em outubro e novembro e chegam a 71 no DF",
+   "fonte": "Correio Braziliense",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7543270-casos-de-mpox-disparam-em-outubro-e-novembro-e-chegam-a-71-no-df.html",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Epidemiological Alert - Mpox in the Americas Region - 24 November 2026",
+   "fonte": "OPAS",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026",
+   "escopo": "Américas"
+  },
+  {
+   "titulo": "RN registra 18 casos confirmados de mpox em 2026 e 46 seguem em investigação, diz Sesap",
+   "fonte": "G1",
+   "data_fmt": "23 nov 2026",
+   "url": "https://g1.globo.com/google/amp/rn/rio-grande-do-norte/noticia/2026/11/23/rn-registra-18-casos-confirmados-de-mpox-em-2026-e-46-seguem-em-investigacao-diz-sesap.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença",
+   "fonte": "G1",
+   "data_fmt": "26 nov 2026",
+   "url": "https://g1.globo.com/saude/noticia/2026/11/26/por-que-o-brasil-vive-surto-de-mpox-o-que-se-sabe-e-o-que-nao-se-sabe-sobre-os-novos-casos-da-doenca.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "SP encerra surto de sarampo após 12 semanas sem novos casos; 41 pessoas foram infectadas neste ano",
+   "fonte": "G1",
+   "data_fmt": "24 nov 2026",
+   "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/24/sp-encerra-surto-de-sarampo-apos-12-semanas-sem-novos-casos-41-pessoas-foram-infectadas-neste-ano.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Após 3 meses, SP encerra surto de sarampo; estado chegou a 41 casos em 2026",
+   "fonte": "CNN Brasil",
+   "data_fmt": "24 nov 2026",
+   "url": "https://www.cnnbrasil.com.br/saude/apos-3-meses-sp-encerra-surto-de-sarampo-estado-chegou-a-41-casos-em-2026/",
+   "escopo": "Brasil"
+  }
+ ],
+ "total_coletado": 416,
+ "fontes": [
+  "Africa CDC",
+  "Agência Brasil",
+  "Agência Fiocruz de Notícias",
+  "CDC",
+  "CNN",
+  "CNN Brasil",
+  "Cemaden",
+  "Correio Braziliense",
+  "Defesa Civil",
+  "Defesa Civil Nacional",
+  "ECDC",
+  "G1",
+  "INMET",
+  "Metrópoles",
+  "Ministério da Saúde",
+  "OMS",
+  "OPAS",
+  "SES-GO"
+ ],
+ "ia": false,
+ "contagem_escopo": {
+  "DF": 3,
+  "Brasil": 5,
+  "Américas": 1,
+  "Internacional": 1
+ },
+ "mapa": "edicoes/img/SE47-2026/mapa-semana.svg",
+ "mapa_escuro": "edicoes/img/SE47-2026/mapa-semana-escuro.svg",
+ "pdf": "edicoes/clipping-SE47-2026.pdf"
+}
