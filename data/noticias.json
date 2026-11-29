@@ -27,6 +27,29 @@
   "motivo": "Dengue (notificação semanal) · aumento de casos · Brasil"
  },
  {
+  "id": "d37919c0d76648",
+  "titulo": "Evangélicos ampliam força política no Distrito Federal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546065-evangelicos-ampliam-forca-politica-no-distrito-federal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T08:44:13+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "dc65c903799a97",
   "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
@@ -497,6 +520,52 @@
   "motivo": ""
  },
  {
+  "id": "0223a69e7dc0cb",
+  "titulo": "Funcionário é preso em flagrante após furtar R$ 50 mil em carnes",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546096-funcionario-e-preso-em-flagrante-apos-furtar-rs-50-mil-em-carnes.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T08:44:13+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6fbe67663b946d",
+  "titulo": "Homem é socorrido em estado grave após ser atropelado na BR-020",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546141-homem-e-socorrido-em-estado-grave-apos-ser-atropelado-na-br-020.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T08:44:13+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "af05533bd2d68a",
   "titulo": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
   "url": "https://estado.rs.gov.br/defesa-civil-atualiza-aviso-hidrometeorologico-com-previsao-de-chuva-intensa-temporais-isolados-e-risco-de-inundacoes-para-o-rs",
@@ -933,6 +1002,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "f29bd03326a327",
+  "titulo": "Resumão diário #2247: Luiz Trabuco será ministro da Fazenda; Black Fraude? Veja o levantamento do Guia de Compras; Casos de Covid aumentam no Brasil",
+  "url": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/11/27/resumao-diario-2247-luiz-trabuco-sera-ministro-da-fazenda-black-fraude-veja-o-levantamento-do-guia-de-compras-casos-de-covid-aumentam-no-brasil.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-11-27",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T08:44:13+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · Casos de Covid · Brasil"
  },
  {
   "id": "3bebab8862924d",
