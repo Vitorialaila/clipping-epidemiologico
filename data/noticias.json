@@ -1,5 +1,32 @@
 [
  {
+  "id": "1b8e7b2495f0e8",
+  "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+  "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Saúde ambiental e clima",
+   "Dengue"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para",
+   "aumento de casos"
+  ],
+  "categoria": "atencao",
+  "motivo": "Dengue (notificação semanal) · aumento de casos · Brasil"
+ },
+ {
   "id": "dc65c903799a97",
   "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
@@ -25,6 +52,31 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Zika (notificação semanal) · sem ocorrência relatada no título · DF e RIDE"
+ },
+ {
+  "id": "50ec3b8c7dd8c7",
+  "titulo": "DF tem nova variante de covid-19 e bate recorde semanal de novos casos em 2026",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546051-df-tem-nova-variante-de-covid-19-e-bate-recorde-semanal-de-novos-casos-em-2026.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 10.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · novos casos · DF e RIDE"
  },
  {
   "id": "556e368c515e87",
@@ -378,6 +430,73 @@
   "motivo": ""
  },
  {
+  "id": "53d04e6b904c87",
+  "titulo": "Whistleblowing and Protection Against Retaliation Policy.",
+  "url": "https://africacdc.org/news-item/whistleblowing-and-protection-against-retaliation-policy/",
+  "fonte_id": "africa-cdc",
+  "fonte": "Africa CDC | Notícias",
+  "sigla": "Africa CDC",
+  "idioma": "en",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "1 Purpose and authority 1.1 We are responsible for protecting the people, resources and evidence entrusted to Africa CDC. Staff, partners and communities must be able to raise concerns about wrongdoing without being exposed to retaliation. This Policy establishes how concerns are received, assessed, investigated and resolved, and how protection is requested and provided. 1.2 […] The post Whistleblowing and Protection Against Retaliation Policy. appeared first on Africa CDC .",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ff40744b9ffae0",
+  "titulo": "Homem é preso após matar mulher a pedradas em São Sebastião",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546022-homem-e-preso-apos-matar-mulher-a-pedradas-em-sao-sebastiao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "5d7f1dabe217e1",
+  "titulo": "Homem é preso após atear fogo contra a companheira na Fercal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546061-homem-e-preso-apos-atear-fogo-contra-a-companheira-na-fercal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "af05533bd2d68a",
   "titulo": "Defesa Civil atualiza aviso hidrometeorológico com previsão de chuva intensa, temporais isolados e risco de inundações para o RS",
   "url": "https://estado.rs.gov.br/defesa-civil-atualiza-aviso-hidrometeorologico-com-previsao-de-chuva-intensa-temporais-isolados-e-risco-de-inundacoes-para-o-rs",
@@ -508,6 +627,31 @@
   "categoria": "alerta",
   "motivo": "COVID-19 (notificação imediata) · avança · DF e RIDE",
   "link_tentado": true
+ },
+ {
+  "id": "29699fb0de3d3c",
+  "titulo": "Surto de sarna: com mil casos, doenças se espalha por mais de 50% das cidades de MS",
+  "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/video/surto-de-sarna-com-mil-casos-doencas-se-espalha-por-mais-de-50-das-cidades-de-ms-15288396.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-11-27",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-29T00:36:18+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Escabiose"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "atencao",
+  "motivo": "Escabiose · Surto · Brasil"
  },
  {
   "id": "e1631d3e8ce869",

@@ -1,5 +1,24 @@
 [
  {
+  "t": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+  "u": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima",
+   "Dengue"
+  ],
+  "p": 11.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Estados fazem Dia D contra dengue, zika e chikungunya",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
   "d": "2026-11-28",
@@ -20,6 +39,26 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
+ },
+ {
+  "t": "DF tem nova variante de covid-19 e bate recorde semanal de novos casos em 2026",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546051-df-tem-nova-variante-de-covid-19-e-bate-recorde-semanal-de-novos-casos-em-2026.html",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
  },
  {
   "t": "Sarna humana em MS: surto supera mil casos e atinge 43 cidades",
@@ -242,6 +281,24 @@
    "Distrito Federal"
   ],
   "c": "alerta"
+ },
+ {
+  "t": "Surto de sarna: com mil casos, doenças se espalha por mais de 50% das cidades de MS",
+  "u": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/video/surto-de-sarna-com-mil-casos-doencas-se-espalha-por-mais-de-50-das-cidades-de-ms-15288396.ghtml",
+  "d": "2026-11-27",
+  "df": "27 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 10.0,
+  "se": "2026-47",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Casos de Mpox confirmados no PI: infectologista explica sintomas, transmissão e vacinação",
