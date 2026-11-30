@@ -1,5 +1,23 @@
 [
  {
+  "t": "One Region, three HIV epidemics: Why the European Region needs more than one response",
+  "u": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "ECDC",
+  "fn": "ECDC | News",
+  "e": "Internacional",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 4.5,
+  "se": "2026-48",
+  "r": "96,971 people were diagnosed with HIV across the WHO European Region in 2025, or 10.8 for every 100,000 people, according to the annual HIV/AIDS surveillance report published today by the WHO Regional Office for Europe (WHO/Europe) and the European Centre for…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
   "d": "2026-11-29",
@@ -38,7 +56,7 @@
  },
  {
   "t": "Chuvas: maioria dos alagamentos já escoou em Juiz de Fora e equipes da PJF seguem mobilizadas",
-  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwc0hQbF9rMUhfc1BzWTlrcUNsZ1NJMVZlT1ZBX1preThFZEdrNmRUN29pNzA1SDZGOHFSUk1wdW9iMjRBb2xDS1JscGZBWVVUeDEzN0dZUjhXZmZTVW45dkc3VXBqSXJXVC1DeEhlYXMtamJvOTh2SWplMA?oc=5",
+  "u": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90080",
   "d": "2026-11-29",
   "df": "29 nov 2026",
   "f": "Defesa Civil",
@@ -76,7 +94,7 @@
  },
  {
   "t": "Defesa Civil alerta para chuvas fortes e ventos intensos",
-  "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhYTGt0ZlpTbFVfMUQ3VVhRVnNNeFg0Q2V3bkNhZFJlNk1ETUpET2tDRGNSS21DRm1XY0lrRjZkNGJ0NG9RM1RqMHE4aFI4S21EQUdrY2tsRG1DWEZDVDRCd3dNV0VLcHpCLVZ2NWtLZ3FPemNUa19PSXpNZVI1ekpEX3dDQUNnWElqSkNRMHJOS3dWdTBNWXRpR1hEdEdCa3VCbUhncHZ4cGYwZ3c?oc=5",
+  "u": "https://www.macae.rj.gov.br/noticias/leitura/noticia/defesa-civil-alerta-para-chuvas-fortes-e-ventos-intensos",
   "d": "2026-11-29",
   "df": "29 nov 2026",
   "f": "Defesa Civil",
@@ -112,7 +130,7 @@
  },
  {
   "t": "Los Angeles under rare, life-threatening flood threat this week",
-  "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
+  "u": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
   "d": "2026-11-29",
   "df": "29 nov 2026",
   "f": "CNN",
@@ -125,6 +143,42 @@
   "se": "2026-48",
   "r": "",
   "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Tempestades retornam ao Rio Grande do Sul a partir deste domingo (29)",
+  "u": "https://estado.rs.gov.br/tempestades-retornam-ao-rio-grande-do-sul-a-partir-deste-domingo-29",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Portal do Estado do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Poços de Caldas permanece em alerta laranja para chuvas intensas; Prefeitura reforça orientações de segurança",
+  "u": "https://pocosdecaldas.mg.gov.br/noticias/pocos-de-caldas-permanece-em-alerta-laranja-para-chuvas-intensas-prefeitura-reforca-orientacoes-de-seguranca/",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Poços de Caldas",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
   "m": [],
   "c": "monitoramento"
  },
@@ -166,7 +220,7 @@
  },
  {
   "t": "Juiz de Fora registra novembro mais chuvoso da história e permanece em alerta máximo para deslizamentos",
-  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tb2hJUTBIQ0ZmRElKVEh5dk9vblMydlVrVlhsZ09pZmJaT3hrLWhfWGhyUzFLNldFekFzTTRxRjcxckNfZWE1SmtpVGxxSGhKZlZwb01iYUdfUjNOMjczM01pMFd4V1ZFaXVYYXEyWkVlTFNqQmE0UGNzTQ?oc=5",
+  "u": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90078",
   "d": "2026-11-29",
   "df": "29 nov 2026",
   "f": "Defesa Civil",
@@ -301,6 +355,24 @@
   "df": "28 nov 2026",
   "f": "Defesa Civil",
   "fn": "Prefeitura de Campo Grande",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil emite alerta de tempestade para Maringá neste domingo, 29",
+  "u": "https://www.maringa.pr.gov.br/noticias/defesa-civil-emite-alerta-de-tempestade-para-maringa-neste-domingo-29/43641",
+  "d": "2026-11-28",
+  "df": "28 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura do Município de Maringá",
   "e": "Brasil",
   "a": [
    "Saúde ambiental e clima"

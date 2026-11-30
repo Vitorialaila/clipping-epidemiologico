@@ -1,5 +1,53 @@
 [
  {
+  "id": "d1701179da91c2",
+  "titulo": "One Region, three HIV epidemics: Why the European Region needs more than one response",
+  "url": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
+  "fonte_id": "ecdc-noticias",
+  "fonte": "ECDC | News",
+  "sigla": "ECDC",
+  "idioma": "en",
+  "data": "2026-11-30",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "96,971 people were diagnosed with HIV across the WHO European Region in 2025, or 10.8 for every 100,000 people, according to the annual HIV/AIDS surveillance report published today by the WHO Regional Office for Europe (WHO/Europe) and the European Centre for Disease Prevention and Control (ECDC).",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [],
+  "pontuacao": 4.5,
+  "agravos": [
+   "HIV/aids e IST"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "surveillance"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "HIV/aids e IST (notificação semanal) · sem ocorrência relatada no título · internacional"
+ },
+ {
+  "id": "ad88135028b53c",
+  "titulo": "World AIDS Day 2026",
+  "url": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026",
+  "fonte_id": "ecdc-noticias",
+  "fonte": "ECDC | News",
+  "sigla": "ECDC",
+  "idioma": "en",
+  "data": "2026-11-30",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "World AIDS Day has marked been marked since 1988. Today, 95% of diagnosed people living with HIV in the EU/EEA are receiving treatment, and 95% of those on treatment have achieved viral suppression, meaning the virus cannot be sexually transmitted.",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [],
+  "pontuacao": 3.5,
+  "agravos": [
+   "HIV/aids e IST"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "HIV/aids e IST (notificação semanal) · sem ocorrência relatada no título · internacional"
+ },
+ {
   "id": "58ae79503475dc",
   "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
@@ -58,7 +106,7 @@
  {
   "id": "faddad0111c665",
   "titulo": "Chuvas: maioria dos alagamentos já escoou em Juiz de Fora e equipes da PJF seguem mobilizadas",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwc0hQbF9rMUhfc1BzWTlrcUNsZ1NJMVZlT1ZBX1preThFZEdrNmRUN29pNzA1SDZGOHFSUk1wdW9iMjRBb2xDS1JscGZBWVVUeDEzN0dZUjhXZmZTVW45dkc3VXBqSXJXVC1DeEhlYXMtamJvOTh2SWplMA?oc=5",
+  "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90080",
   "fonte_id": "defesa-civil-busca",
   "fonte": "Prefeitura de Juiz de Fora (PJF)",
   "sigla": "Defesa Civil",
@@ -79,7 +127,8 @@
    "alagamentos"
   ],
   "categoria": "atencao",
-  "motivo": "Emergências e desastres · alagamentos · Brasil"
+  "motivo": "Emergências e desastres · alagamentos · Brasil",
+  "link_tentado": true
  },
  {
   "id": "1b8e7b2495f0e8",
@@ -111,7 +160,7 @@
  {
   "id": "c19dd661a088e6",
   "titulo": "Defesa Civil alerta para chuvas fortes e ventos intensos",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhYTGt0ZlpTbFVfMUQ3VVhRVnNNeFg0Q2V3bkNhZFJlNk1ETUpET2tDRGNSS21DRm1XY0lrRjZkNGJ0NG9RM1RqMHE4aFI4S21EQUdrY2tsRG1DWEZDVDRCd3dNV0VLcHpCLVZ2NWtLZ3FPemNUa19PSXpNZVI1ekpEX3dDQUNnWElqSkNRMHJOS3dWdTBNWXRpR1hEdEdCa3VCbUhncHZ4cGYwZ3c?oc=5",
+  "url": "https://www.macae.rj.gov.br/noticias/leitura/noticia/defesa-civil-alerta-para-chuvas-fortes-e-ventos-intensos",
   "fonte_id": "defesa-civil-busca",
   "fonte": "Prefeitura Municipal de Macaé",
   "sigla": "Defesa Civil",
@@ -131,7 +180,8 @@
    "alerta para"
   ],
   "categoria": "monitoramento",
-  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil",
+  "link_tentado": true
  },
  {
   "id": "02f35e65de60ab",
@@ -159,7 +209,7 @@
  {
   "id": "88c42422ac1b6d",
   "titulo": "Los Angeles under rare, life-threatening flood threat this week",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
+  "url": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
   "fonte_id": "cnn-busca",
   "fonte": "CNN",
   "sigla": "CNN",
@@ -177,12 +227,13 @@
   "escopo": "Américas",
   "termos_evento": [],
   "categoria": "monitoramento",
-  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Américas"
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Américas",
+  "link_tentado": true
  },
  {
   "id": "f5baca0dac6c8b",
   "titulo": "Porto Velho tem alerta de chuvas intensas e ventos de até 60 km/h neste domingo (29)",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5NDNMb01MZ2VNZUpRY1FJZ25lWEw3NTg0R21jQUlaUDlzRXV2TjZJQUttYlZ0YmdfZzRic2VYTnhQWXV0aFp5Z3JxLUROcmh4TEI0N2xRMEVubG9vdFA0Uw?oc=5",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59071",
   "fonte_id": "defesa-civil-busca",
   "fonte": "Prefeitura de Porto Velho",
   "sigla": "Defesa Civil",
@@ -192,6 +243,76 @@
   "se": "2026-48",
   "descricao": "",
   "coletado_em": "2026-11-30T00:10:21+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil",
+  "link_tentado": true
+ },
+ {
+  "id": "6025103434797c",
+  "titulo": "Los Angeles under rare, life-threatening flood threat this week",
+  "url": "https://edition.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Américas",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Américas"
+ },
+ {
+  "id": "9e657e75c1c3c7",
+  "titulo": "Tempestades retornam ao Rio Grande do Sul a partir deste domingo (29)",
+  "url": "https://estado.rs.gov.br/tempestades-retornam-ao-rio-grande-do-sul-a-partir-deste-domingo-29",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Portal do Estado do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "927487674c3169",
+  "titulo": "Poços de Caldas permanece em alerta laranja para chuvas intensas; Prefeitura reforça orientações de segurança",
+  "url": "https://pocosdecaldas.mg.gov.br/noticias/pocos-de-caldas-permanece-em-alerta-laranja-para-chuvas-intensas-prefeitura-reforca-orientacoes-de-seguranca/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Poços de Caldas",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
   "municipios": [],
   "pontuacao": 7.5,
   "agravos": [
@@ -251,7 +372,7 @@
  {
   "id": "78edca47e77fd0",
   "titulo": "Juiz de Fora registra novembro mais chuvoso da história e permanece em alerta máximo para deslizamentos",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tb2hJUTBIQ0ZmRElKVEh5dk9vblMydlVrVlhsZ09pZmJaT3hrLWhfWGhyUzFLNldFekFzTTRxRjcxckNfZWE1SmtpVGxxSGhKZlZwb01iYUdfUjNOMjczM01pMFd4V1ZFaXVYYXEyWkVlTFNqQmE0UGNzTQ?oc=5",
+  "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90078",
   "fonte_id": "defesa-civil-busca",
   "fonte": "Prefeitura de Juiz de Fora (PJF)",
   "sigla": "Defesa Civil",
@@ -269,7 +390,8 @@
    "deslizamentos"
   ],
   "categoria": "monitoramento",
-  "motivo": "Brasil"
+  "motivo": "Brasil",
+  "link_tentado": true
  },
  {
   "id": "d37919c0d76648",
@@ -592,6 +714,29 @@
   "motivo": ""
  },
  {
+  "id": "ce9370698d00af",
+  "titulo": "PM salva bebê engasgado com batata frita em Ceilândia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7546393-pm-salva-bebe-engasgado-com-batata-frita-em-ceilandia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-11-29",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "dc65c903799a97",
   "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
@@ -761,6 +906,31 @@
   "escopo": "Brasil",
   "termos_evento": [
    "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "8afc5ffdbfc4bb",
+  "titulo": "Defesa Civil emite alerta de tempestade para Maringá neste domingo, 29",
+  "url": "https://www.maringa.pr.gov.br/noticias/defesa-civil-emite-alerta-de-tempestade-para-maringa-neste-domingo-29/43641",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura do Município de Maringá",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-11-28",
+  "data_estimada": false,
+  "se": "2026-47",
+  "descricao": "",
+  "coletado_em": "2026-11-30T08:15:53+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "emite alerta"
   ],
   "categoria": "monitoramento",
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"

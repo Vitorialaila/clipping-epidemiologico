@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,17 +70,17 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Stockholm welcomes scientific experts to ESCAIDE – Europe’s leading annual public health conference",
-   "Urgent action needed to safeguard the effectiveness of antibiotics",
-   "Ebola disease: Multi-country outbreak 2026"
+   "One Region, three HIV epidemics: Why the European Region needs more than one response",
+   "World AIDS Day 2026",
+   "Stockholm welcomes scientific experts to ESCAIDE – Europe’s leading annual public health conference"
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 2357,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,17 +100,11 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 15,
-  "novos": 15,
-  "exemplos": [
-   "Padilha lança painel de monitoramento e campanha nacional contra a dengue durante Dia D",
-   "Mapa Genoma Brasil encerra triênio com quase 25 mil genomas analisados, avanços na medicina de precisão e histórias de v",
-   "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil"
-  ]
+  "em": "2026-11-30T08:15:53+00:00",
+  "erro": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "fiocruz": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,7 +114,7 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,19 +124,13 @@
   ]
  },
  "ses-go": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Escola de Saúde de Goiás reúne gestores e profissionais do SUS em Aula Magna da Especialização em Redes de Atenção à Saú",
-   "Projeto da SES-GO é premiado em evento nacional",
-   "Extrato do Termo de Permissão de Uso nº 82/2026 – SES/GO"
-  ]
+  "em": "2026-11-30T08:15:53+00:00",
+  "erro": "403 Client Error: Forbidden for url: https://goias.gov.br/saude/feed/"
  },
  "agencia-brasil-geral": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
    "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
@@ -150,18 +138,12 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 438,
-  "novos": 0,
-  "exemplos": [
-   "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
-   "Mal súbito: como prevenir e quais os primeiros socorros em casos suspeitos",
-   "Botucatu confirma segundo caso de Mpox em menos de uma semana; outros dois estão sob investigação"
-  ]
+  "em": "2026-11-30T08:15:53+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22caso%20suspeito%22%20OR%20%22casos%20suspeitos%22%20OR%20%22%C3%B3bito%20suspeito%22%20OR%20%22suspeita%20de%20meningite%22%20OR%20%22suspeita%20de%20sarampo%22%20OR%20%22suspeita%20de%20raiva%"
  },
  "metropoles-busca": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 57,
+  "em": "2026-11-30T08:15:53+00:00",
+  "lidos": 58,
   "novos": 0,
   "exemplos": [
    "SP começa distribuição da vacina contra Mpox; estado lidera casos no Brasil",
@@ -170,9 +152,9 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 26,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano",
    "Caminhada na Avenida Paulista reforça alerta sobre a vacinação de polio",
@@ -180,7 +162,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
@@ -190,17 +172,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 34,
+  "em": "2026-11-30T08:15:53+00:00",
+  "lidos": 22,
   "novos": 1,
   "exemplos": [
    "The government says Iowa detonation results exceeded expectations. Now what?",
    "The CDC stays quiet on flu as an early season catches many Americans off-guard",
-   "Over 100 aftershocks felt after 5.0 earthquake strikes off the coast near Los Angeles"
+   "Army details plan to contain lead dust ahead of Wednesday detonation in Iowa"
   ]
  },
  "inmet": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -210,19 +192,13 @@
   ]
  },
  "cemaden": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 8,
-  "novos": 1,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-11-30T08:15:53+00:00",
+  "erro": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "defesa-civil-busca": {
-  "em": "2026-11-30T00:10:21+00:00",
-  "lidos": 37,
-  "novos": 4,
+  "em": "2026-11-30T08:15:53+00:00",
+  "lidos": 39,
+  "novos": 3,
   "exemplos": [
    "Grupos de trabalho detalham monitoramento do Plano Nacional de Proteção e Defesa Civil",
    "Ceiis leva solidariedade a quem mais precisa em eventos culturais no DF",
@@ -230,13 +206,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-11-30T00:10:21+00:00",
+  "em": "2026-11-30T08:15:53+00:00",
   "lidos": 20,
-  "novos": 4,
+  "novos": 1,
   "exemplos": [
    "Mulher mata marido a facada e diz que se defendeu de agressões",
-   "Previsão do tempo: feriado prolongado será de calor e céu aberto no DF",
-   "Mulher sofre tentativa de feminicídio em Samambaia; DF soma 3 casos em 48 horas"
+   "Ameaça de bomba no Hospital de Brazlândia mobiliza PMDF e Bope",
+   "PM salva bebê engasgado com batata frita em Ceilândia"
   ]
  }
 }
