@@ -18,6 +18,44 @@
   "c": "alerta"
  },
  {
+  "t": "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima",
+   "Emergências e desastres"
+  ],
+  "p": 12.5,
+  "se": "2026-48",
+  "r": "A cidade de Juiz de Fora, na Zona da Mata mineira, registrou na madrugada deste domingo (29) uma tempestade, que atingiu um acumulado de 17mm de chuva em apenas três horas. Com isso, a cidade entrou em alerta máximo para risco de deslizamentos. Até o início…",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Chuvas: maioria dos alagamentos já escoou em Juiz de Fora e equipes da PJF seguem mobilizadas",
+  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwc0hQbF9rMUhfc1BzWTlrcUNsZ1NJMVZlT1ZBX1preThFZEdrNmRUN29pNzA1SDZGOHFSUk1wdW9iMjRBb2xDS1JscGZBWVVUeDEzN0dZUjhXZmZTVW45dkc3VXBqSXJXVC1DeEhlYXMtamJvOTh2SWplMA?oc=5",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Juiz de Fora (PJF)",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
   "d": "2026-11-29",
@@ -35,6 +73,24 @@
   "i": "mosquito",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Defesa Civil alerta para chuvas fortes e ventos intensos",
+  "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWhYTGt0ZlpTbFVfMUQ3VVhRVnNNeFg0Q2V3bkNhZFJlNk1ETUpET2tDRGNSS21DRm1XY0lrRjZkNGJ0NG9RM1RqMHE4aFI4S21EQUdrY2tsRG1DWEZDVDRCd3dNV0VLcHpCLVZ2NWtLZ3FPemNUa19PSXpNZVI1ekpEX3dDQUNnWElqSkNRMHJOS3dWdTBNWXRpR1hEdEdCa3VCbUhncHZ4cGYwZ3c?oc=5",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Macaé",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Porto Velho tem alerta de chuvas intensas e ventos de até 60 km/h neste domingo (29)",
@@ -55,6 +111,24 @@
   "c": "monitoramento"
  },
  {
+  "t": "Los Angeles under rare, life-threatening flood threat this week",
+  "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Américas",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Caminhada na Avenida Paulista reforça alerta sobre a vacinação de polio",
   "u": "https://www.cnnbrasil.com.br/saude/caminhada-na-avenida-paulista-reforca-alerta-sobre-a-vacinacao-de-poliomielite/",
   "d": "2026-11-29",
@@ -69,6 +143,40 @@
   "se": "2026-48",
   "r": "",
   "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano",
+  "u": "https://www.cnnbrasil.com.br/saude/casos-de-mpox-em-novembro-chegam-a-901-o-dobro-de-todos-os-meses-do-ano/",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Mpox"
+  ],
+  "p": 6.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Juiz de Fora registra novembro mais chuvoso da história e permanece em alerta máximo para deslizamentos",
+  "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tb2hJUTBIQ0ZmRElKVEh5dk9vblMydlVrVlhsZ09pZmJaT3hrLWhfWGhyUzFLNldFekFzTTRxRjcxckNfZWE1SmtpVGxxSGhKZlZwb01iYUdfUjNOMjczM01pMFd4V1ZFaXVYYXEyWkVlTFNqQmE0UGNzTQ?oc=5",
+  "d": "2026-11-29",
+  "df": "29 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Juiz de Fora (PJF)",
+  "e": "Brasil",
+  "a": [],
+  "p": 6.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "alerta",
   "m": [],
   "c": "monitoramento"
  },
@@ -914,6 +1022,42 @@
   "i": "bacteria",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Ministério da Saúde realiza evento para construir estratégias de proteção de trabalhadores contra o calor extremo",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-realiza-evento-para-construir-estrategias-de-protecao-de-trabalhadores-contra-o-calor-extremo",
+  "d": "2026-11-26",
+  "df": "26 nov 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-47",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ministério da Saúde reforça vacinação contra covid-19 com mensagens à população e envio de doses aos estados",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-reforca-vacinacao-contra-covid-19-com-mensagens-a-populacao-e-envio-de-doses-aos-estados",
+  "d": "2026-11-26",
+  "df": "26 nov 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-47",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Casos de Covid aumentam no RJ, e mais de 2,4 mil são registrados em uma semana",
