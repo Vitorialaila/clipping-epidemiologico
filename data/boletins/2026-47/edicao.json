@@ -1,0 +1,48 @@
+{
+ "edicao": "2026-47",
+ "se_codigo": "2026-47",
+ "rotulo": "SE 47/2026",
+ "se_numero": "47",
+ "se_ano": 2026,
+ "periodo": "22 a 28 de novembro de 2026",
+ "pdf": "boletins/boletim-SE47-2026.pdf",
+ "resumo": "A SE 47 de 2026 foi marcada pela aceleração da mpox e pela persistência do sarampo nas Américas. A mpox chegou a 299 casos confirmados e prováveis na SE 46, dez vezes o número da SE 38, e o Brasil soma 1.631 casos confirmados e um óbito no ano, com o Sudeste concentrando 69% dos casos; no Distrito Federal, 54 dos 71 casos do ano ocorreram nas SE 43 a 45, e a OPAS emitiu alerta epidemiológico em 24 de novembro diante do aumento de casos na Região e da detecção crescente do clado Ib. No cenário respiratório, a SRAG cresce no Rio de Janeiro e no Pará, o país soma 7.454 óbitos por SRAG até a SE 46 e, no Distrito Federal e na RIDE-DF, o SARS-CoV-2 ganha participação nas detecções, ao lado do rinovírus. A vacinação contra influenza segue abaixo da meta de 90% em crianças e idosos no DF e em todos os municípios da RIDE-DF. A dengue soma 35.064 casos prováveis no país nas SE 43 a 46, alta de 8,8%, com Goiás à frente em incidência e casos graves, e no DF os casos prováveis chegam a 4.687, com predomínio do DENV-3; a chikungunya se concentra em Mato Grosso do Sul e, na RIDE-DF, em Novo Gama. As Américas somam 59.672 casos confirmados de sarampo e 87 óbitos, e o Brasil confirma 80 casos em 2026, mantém o status de eliminação e não atinge a meta da segunda dose em nenhuma região. A epidemia de Ebola pelo vírus Bundibugyo na República Democrática do Congo chega a 12.021 casos e 5.904 óbitos, com 31 casos e 4 óbitos fora do país.",
+ "secoes": [
+  {
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "itens": 7
+  },
+  {
+   "nome": "Cobertura vacinal",
+   "risco": "Risco 2",
+   "itens": 1
+  },
+  {
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "itens": 4
+  },
+  {
+   "nome": "Mpox",
+   "risco": "Risco 4",
+   "itens": 3
+  },
+  {
+   "nome": "Sarampo",
+   "risco": "Risco 4",
+   "itens": 7
+  },
+  {
+   "nome": "Ebola",
+   "risco": "Risco 4",
+   "itens": 3
+  },
+  {
+   "nome": "Atualidades",
+   "risco": "",
+   "itens": 1
+  }
+ ],
+ "gerado_em": "2026-12-01T16:58:46+00:00"
+}

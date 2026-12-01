@@ -1,0 +1,1525 @@
+{
+ "edicao": "2026-47",
+ "se": "202647",
+ "origem": {
+  "design_id": "DAHcBvo2xoc",
+  "titulo": "SITREP SE 47/26",
+  "lido_em": "2026-12-01"
+ },
+ "elaboracao": {
+  "eixos": [
+   [
+    "Síndrome gripal",
+    "Sérgio Alves"
+   ],
+   [
+    "SRAG",
+    "Sérgio Alves"
+   ],
+   [
+    "Imunopreveníveis",
+    "Vitória Laila"
+   ],
+   [
+    "Arboviroses",
+    "Antônia Guimarães"
+   ],
+   [
+    "Ebola",
+    "Layane Rodrigues"
+   ],
+   [
+    "Atualidades",
+    "Bárbara Gripp"
+   ]
+  ],
+  "revisao": [
+   "Kamilla Araújo",
+   "Jonas Brant"
+  ]
+ },
+ "resumo": "A SE 47 de 2026 foi marcada pela aceleração da mpox e pela persistência do sarampo nas Américas. A mpox chegou a 299 casos confirmados e prováveis na SE 46, dez vezes o número da SE 38, e o Brasil soma 1.631 casos confirmados e um óbito no ano, com o Sudeste concentrando 69% dos casos; no Distrito Federal, 54 dos 71 casos do ano ocorreram nas SE 43 a 45, e a OPAS emitiu alerta epidemiológico em 24 de novembro diante do aumento de casos na Região e da detecção crescente do clado Ib. No cenário respiratório, a SRAG cresce no Rio de Janeiro e no Pará, o país soma 7.454 óbitos por SRAG até a SE 46 e, no Distrito Federal e na RIDE-DF, o SARS-CoV-2 ganha participação nas detecções, ao lado do rinovírus. A vacinação contra influenza segue abaixo da meta de 90% em crianças e idosos no DF e em todos os municípios da RIDE-DF. A dengue soma 35.064 casos prováveis no país nas SE 43 a 46, alta de 8,8%, com Goiás à frente em incidência e casos graves, e no DF os casos prováveis chegam a 4.687, com predomínio do DENV-3; a chikungunya se concentra em Mato Grosso do Sul e, na RIDE-DF, em Novo Gama. As Américas somam 59.672 casos confirmados de sarampo e 87 óbitos, e o Brasil confirma 80 casos em 2026, mantém o status de eliminação e não atinge a meta da segunda dose em nenhuma região. A epidemia de Ebola pelo vírus Bundibugyo na República Democrática do Congo chega a 12.021 casos e 5.904 óbitos, com 31 casos e 4 óbitos fora do país.",
+ "secoes": [
+  {
+   "id": "respiratorio",
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 5,
+     "titulo": "Vigilância sentinela de síndrome gripal identifica 51.043 vírus respiratórios no Brasil até a SE 46 de 2026, com predomínio de rinovírus",
+     "figura": "Identificação dos vírus respiratórios em unidades sentinela de síndrome gripal, por SE, Brasil, 2026",
+     "texto": "Até a SE 46 de 2026, a vigilância sentinela de síndrome gripal (SG) identificou 51.043 vírus respiratórios no Brasil. Os outros vírus respiratórios representaram 72% das identificações, com predomínio de rinovírus (59%) e vírus sincicial respiratório (VSR, 15%). Os vírus influenza corresponderam a 28%, com destaque para a influenza B (46%), seguida por influenza A (H3N2) (36%), influenza A não subtipada (17%) e influenza A (H1N1) (1,4%). Dados preliminares, sujeitos a alteração.",
+     "paineis": [
+      {
+       "r": [
+        95,
+        115,
+        665,
+        490
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "51.043",
+       "l": "vírus respiratórios identificados até a SE 46",
+       "d": ""
+      },
+      {
+       "v": "72%",
+       "l": "outros vírus respiratórios",
+       "d": "rinovírus 59%, VSR 15%"
+      },
+      {
+       "v": "28%",
+       "l": "influenza",
+       "d": "influenza B 46%, A (H3N2) 36%"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 6,
+     "titulo": "InfoGripe aponta crescimento de SRAG no Rio de Janeiro e no Pará na SE 46 de 2026, com incidência nacional pouco acima de 1 caso por 100 mil habitantes",
+     "figura": "Casos novos de SRAG por SE de primeiros sintomas e nível de atividade e tendência por UF, Brasil, SE 46 de 2026",
+     "texto": "Até a SE 46 de 2026, a incidência de síndrome respiratória aguda grave (SRAG) no Brasil apresentou elevação nos primeiros meses do ano, com pico em torno da SE 20, quando superou 3 casos por 100 mil habitantes. Seguiu-se um período de queda, com patamar pouco acima de 1 caso por 100 mil habitantes nas semanas mais recentes. No Rio de Janeiro, o aumento de SRAG está associado à covid-19, ao metapneumovírus e aos vírus influenza A e B. No Pará, o crescimento afeta principalmente crianças e adolescentes de até 14 anos. Os casos graves de covid-19 aumentam em diversos estados do Centro-Sul e na Bahia, embora permaneçam em níveis baixos. Brasília e Cuiabá apresentam nível de atividade de alerta, risco ou alto risco, sem tendência de crescimento. Os dados são preliminares e sujeitos a alteração.",
+     "paineis": [
+      {
+       "r": [
+        78,
+        120,
+        450,
+        365
+       ],
+       "p": "Casos novos de SRAG por SE de primeiros sintomas, Brasil"
+      },
+      {
+       "r": [
+        525,
+        120,
+        915,
+        478
+       ],
+       "p": "Nível de atividade e tendência de SRAG por UF, SE 46"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "> 3",
+       "l": "casos por 100 mil hab. no pico, em torno da SE 20",
+       "d": ""
+      },
+      {
+       "v": "~1",
+       "l": "caso por 100 mil hab. nas semanas recentes",
+       "d": ""
+      },
+      {
+       "v": "RJ e PA",
+       "l": "UFs com crescimento de SRAG",
+       "d": ""
+      }
+     ],
+     "fonte": "InfoGripe (Fiocruz)"
+    },
+    {
+     "slide": 7,
+     "titulo": "Brasil registra 7.454 óbitos por SRAG entre 171.392 casos confirmados até a SE 46 de 2026",
+     "figura": "Detecção de vírus respiratório em óbitos por SRAG, por SE e por faixa etária, Brasil, 2026",
+     "texto": "Até a SE 46 de 2026, foram confirmados 171.392 casos de SRAG no Brasil, com 7.454 óbitos e taxa de letalidade de 4,35%. A distribuição dos óbitos por faixa etária mostra maior concentração entre pessoas com 65 anos ou mais. Entre os vírus identificados nos óbitos, destacam-se o VSR, o rinovírus, a influenza A e a covid-19, o que evidencia o impacto dos vírus respiratórios na ocorrência de casos graves e mortes.",
+     "paineis": [
+      {
+       "r": [
+        55,
+        250,
+        525,
+        495
+       ],
+       "p": "Detecção de vírus respiratório em óbitos por SRAG, por SE"
+      },
+      {
+       "r": [
+        535,
+        95,
+        915,
+        460
+       ],
+       "p": "Detecção de vírus respiratório em óbitos por SRAG, por faixa etária"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "171.392",
+       "l": "casos de SRAG confirmados",
+       "d": ""
+      },
+      {
+       "v": "7.454",
+       "l": "óbitos por SRAG",
+       "d": ""
+      },
+      {
+       "v": "4,35%",
+       "l": "taxa de letalidade",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministério da Saúde, Informe SG/SRAG SE 46/2026"
+    },
+    {
+     "slide": 8,
+     "titulo": "Vigilância sentinela do Distrito Federal registra maior participação do SARS-CoV-2 entre as SE 40 e 47 de 2026",
+     "figura": "Distribuição dos vírus identificados pela vigilância sentinela do Distrito Federal, por SE, 2026",
+     "texto": "Na vigilância sentinela de síndrome gripal do Distrito Federal em 2026, o rinovírus é o agente mais frequente na maior parte do período. A influenza A, tanto a não subtipada quanto a A (H1N1)pdm09, predomina nas primeiras semanas do ano e perde espaço ao longo do primeiro semestre. A influenza B e o VSR têm participação variável, com aumentos pontuais em semanas intermediárias. Nas últimas semanas, sobretudo entre as SE 40 e 47, o SARS-CoV-2 passa a ocupar uma fatia maior dos casos. Quanto à amostragem, na SE 45 foram coletadas 78 amostras e processadas 75 (96%); na SE 46, coletadas 60 e processadas 42 (70%); e na SE 47, coletadas 19 e processadas 5 (26%). Os dados são preliminares e sujeitos a alteração.",
+     "paineis": [
+      {
+       "r": [
+        85,
+        120,
+        690,
+        512
+       ],
+       "apagar": [
+        [
+         40,
+         498,
+         175,
+         520
+        ]
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "75 de 78",
+       "l": "amostras processadas na SE 45",
+       "d": "96%"
+      },
+      {
+       "v": "42 de 60",
+       "l": "amostras processadas na SE 46",
+       "d": "70%"
+      },
+      {
+       "v": "5 de 19",
+       "l": "amostras processadas na SE 47",
+       "d": "26%"
+      }
+     ],
+     "fonte": "SIVEP-Gripe"
+    },
+    {
+     "slide": 9,
+     "titulo": "Distrito Federal acumula 5.616 casos e 68 óbitos por SRAG em 2026 até a SE 46, com retomada gradual da circulação do SARS-CoV-2",
+     "figura": "Vírus respiratórios detectados em casos de SRAG por SE de início dos sintomas e incidência por RA de residência, Distrito Federal, 2026",
+     "texto": "Em 2026, até a SE 46, o Distrito Federal acumula 5.616 casos de SRAG e 68 óbitos, segundo o Informativo nº 42 da SES-DF. Entre as SE 42 e 46 houve 412 casos, o que corresponde a uma incidência de 12,6 por 100 mil habitantes. A maior detecção viral do ano ocorreu na SE 15, em uma onda sustentada pelo vírus sincicial respiratório (VSR) entre as SE 13 e 24, com circulação concomitante de rinovírus. Desde a SE 29, as detecções se mantêm em patamar baixo e estável. Nas SE 42 a 46, o rinovírus predominou, com 125 das 307 detecções, seguido pelo SARS-CoV-2, com 85. As detecções semanais de SARS-CoV-2 subiram de 3 na SE 36 para 15 a 21 por semana no período, o que indica retomada gradual da circulação. Influenza A não subtipada, influenza B, adenovírus e VSR tiveram participação menor, e não houve identificação dos subtipos H1N1pdm09 ou H3N2. Por região administrativa (RA) de residência, a maior incidência foi no SCIA (49,5 por 100 mil), seguido de Paranoá (22,1), Ceilândia somada a Sol Nascente/Pôr do Sol (19,0), Riacho Fundo (17,1), Itapoã (17,0) e Santa Maria (16,6). Sobradinho II, Park Way, SIA e Varjão não registraram casos no período. Os dados das últimas semanas ainda estão sujeitos a atraso de notificação e de digitação.",
+     "paineis": [
+      {
+       "r": [
+        60,
+        210,
+        500,
+        495
+       ],
+       "p": "Vírus respiratórios detectados em casos de SRAG, segundo SE de início dos sintomas"
+      },
+      {
+       "r": [
+        515,
+        168,
+        935,
+        515
+       ],
+       "p": "Incidência de SRAG por RA de residência, SE 42 a 46"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "5.616",
+       "l": "casos de SRAG acumulados em 2026",
+       "d": ""
+      },
+      {
+       "v": "68",
+       "l": "óbitos por SRAG acumulados",
+       "d": ""
+      },
+      {
+       "v": "12,6",
+       "l": "casos por 100 mil hab. nas SE 42 a 46",
+       "d": "412 casos"
+      }
+     ],
+     "fonte": "SES-DF"
+    },
+    {
+     "slide": 10,
+     "titulo": "Águas Lindas de Goiás lidera os casos de SRAG na RIDE-DF nas SE 43 a 46 de 2026, e Novo Gama tem a maior incidência entre os municípios mais populosos",
+     "figura": "Ranking de municípios por casos de SRAG e incidência por 100 mil habitantes, RIDE-DF, SE 43 a 46 de 2026",
+     "texto": "Entre as SE 43 e 46 de 2026, com início dos sintomas até 19/11, os dez municípios do ranking da RIDE-DF em Goiás e Minas Gerais somaram 102 casos de SRAG entre residentes. A SE 46 ainda está incompleta por atraso de notificação. Águas Lindas de Goiás teve o maior número absoluto (18 casos, 7,3 por 100 mil habitantes), seguida por Novo Gama (16 casos, 14,9 por 100 mil), Planaltina (14 casos, 12,5), Valparaíso de Goiás (14 casos, 6,4), Luziânia (12 casos, 5,4) e Unaí (10 casos, 11,0). As maiores incidências foram em Alexânia e Simolândia, ambas com 17,7 por 100 mil, mas com apenas cinco casos e um caso, respectivamente, o que torna essas taxas instáveis. Entre os municípios mais populosos do Entorno imediato, Novo Gama e Planaltina tiveram a maior carga proporcional. Dados preliminares, sujeitos a alteração.",
+     "paineis": [
+      {
+       "r": [
+        30,
+        180,
+        525,
+        500
+       ],
+       "p": "Casos notificados e incidência por município"
+      },
+      {
+       "r": [
+        560,
+        165,
+        895,
+        500
+       ],
+       "p": "Incidência e casos de SRAG por município, SE 43 a 46"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "18",
+       "l": "casos em Águas Lindas de Goiás",
+       "d": "7,3 por 100 mil hab."
+      },
+      {
+       "v": "14,9",
+       "l": "casos por 100 mil hab. em Novo Gama",
+       "d": "16 casos"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 11,
+     "titulo": "RIDE-DF registra 45 detecções virais em casos de SRAG nas SE 43 a 46 de 2026, com predomínio de rinovírus",
+     "figura": "Número de detecções virais por município de residência e vírus, RIDE-DF, SE 43 a 46 de 2026",
+     "texto": "Nos casos de SRAG de residentes da RIDE-DF entre as SE 43 e 46 de 2026, houve 45 detecções virais. O rinovírus predominou, com 21 detecções (46,7%), seguido pelo SARS-CoV-2, com 9 (20,0%), pelo adenovírus, com 8 (17,8%), pelo VSR, com 6 (13,3%), e pela influenza A, com uma (2,2%), sem detecção de influenza B. Novo Gama concentrou o maior número de detecções (9), sendo quatro de SARS-CoV-2, e o vírus também foi identificado em Santo Antônio do Descoberto, Valparaíso de Goiás, Luziânia, Formosa e Unaí. O VSR apareceu em Águas Lindas de Goiás, Valparaíso de Goiás e Cidade Ocidental, com duas detecções em cada, e o único caso de influenza A foi de residente em Santo Antônio do Descoberto. O perfil acompanha o do Distrito Federal no mesmo período: predomínio de rinovírus e aumento da participação do SARS-CoV-2.",
+     "paineis": [
+      {
+       "r": [
+        505,
+        130,
+        945,
+        450
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "45",
+       "l": "detecções virais nas SE 43 a 46",
+       "d": ""
+      },
+      {
+       "v": "9",
+       "l": "detecções em Novo Gama",
+       "d": "4 de SARS-CoV-2"
+      }
+     ],
+     "fonte": "SES-GO e Ministério da Saúde",
+     "tabela": {
+      "titulo": "Total de detecções virais em casos de SRAG na RIDE-DF, SE 43 a 46 de 2026",
+      "cab": [
+       "Vírus",
+       "Detecções (n)",
+       "% das detecções"
+      ],
+      "linhas": [
+       [
+        "Rinovírus",
+        "21",
+        "46,7%"
+       ],
+       [
+        "SARS-CoV-2",
+        "9",
+        "20,0%"
+       ],
+       [
+        "Adenovírus",
+        "8",
+        "17,8%"
+       ],
+       [
+        "VSR",
+        "6",
+        "13,3%"
+       ],
+       [
+        "Influenza A",
+        "1",
+        "2,2%"
+       ],
+       [
+        "Influenza B",
+        "0",
+        "0,0%"
+       ],
+       [
+        "Total",
+        "45",
+        "100%"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "vacinal",
+   "nome": "Cobertura vacinal",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 12,
+     "titulo": "Somente as gestantes do Distrito Federal superam a meta de 90% de vacinação contra influenza em 2026, e nenhum município da RIDE-DF a atinge em crianças e idosos",
+     "figura": "Cobertura vacinal contra influenza em crianças de 6 meses a menores de 6 anos, gestantes e idosos, DF e RIDE-DF, 2026",
+     "texto": "Até 27 de novembro de 2026, a cobertura vacinal contra influenza nos 33 municípios da RIDE-DF, excluído o Distrito Federal, foi de 46,5% em crianças de 6 meses a menores de 6 anos, 82,3% em gestantes e 39,8% em pessoas com 60 anos ou mais. No Distrito Federal, os percentuais foram de 62,0%, 102,8% e 55,4%, respectivamente. Considerando a meta de 90%, somente as gestantes do Distrito Federal a superaram no consolidado. Percentual acima de 100% indica número de doses registradas superior à população estimada, o que remete a limitações do denominador. Na análise municipal da RIDE-DF, 14 dos 33 municípios alcançaram a meta em gestantes, e nenhum a atingiu em crianças ou idosos. Entre as crianças, sete municípios apresentaram cobertura de 21% a 40%, dezoito de 41% a 60% e oito de 61% a 80%. Entre os idosos, 17 municípios permaneceram na faixa de 21% a 40% e 16 na de 41% a 60%. O padrão evidencia heterogeneidade entre os grupos e os territórios, com acúmulo de suscetíveis nas faixas etárias extremas, que concentram maior risco de hospitalização e óbito por influenza.",
+     "paineis": [
+      {
+       "r": [
+        70,
+        105,
+        935,
+        502
+       ],
+       "apagar": [
+        [
+         70,
+         408,
+         905,
+         453
+        ]
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "46,5% e 62%",
+       "l": "crianças de 6 meses a menores de 6 anos",
+       "d": "RIDE-DF e DF"
+      },
+      {
+       "v": "82,3% e 102,8%",
+       "l": "gestantes",
+       "d": "RIDE-DF e DF"
+      },
+      {
+       "v": "39,8% e 55,4%",
+       "l": "idosos",
+       "d": "RIDE-DF e DF"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    }
+   ]
+  },
+  {
+   "id": "arboviroses",
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 13,
+     "titulo": "Brasil registra 35.064 casos prováveis de dengue nas SE 43 a 46 de 2026, alta de 8,8%, com Goiás à frente em incidência e casos graves",
+     "figura": "Incidência de casos prováveis, incidência de casos graves e letalidade em casos graves de dengue por UF, Brasil, SE 43 a 46 de 2026",
+     "texto": "Entre as SE 43 e 46 de 2026, o Brasil registrou 35.064 casos prováveis de dengue, 8,8% a mais que no período anterior, com incidência nacional de 16,4 casos por 100 mil habitantes. É um patamar baixo, típico do período interepidêmico que antecede a sazonalidade de verão. Os casos graves e com sinais de alarme somaram 305, queda de 1,6%. Goiás concentra 126 desses casos, cerca de 41,3% do país, e também tem a maior incidência de casos prováveis. Foi registrado um óbito no período, e 41 seguem em investigação, a maior parte em São Paulo, Minas Gerais e Goiás.",
+     "paineis": [
+      {
+       "r": [
+        35,
+        165,
+        322,
+        490
+       ],
+       "p": "Incidência de casos prováveis por 100 mil hab."
+      },
+      {
+       "r": [
+        345,
+        165,
+        640,
+        485
+       ],
+       "p": "Incidência de casos graves por 100 mil hab."
+      },
+      {
+       "r": [
+        645,
+        165,
+        925,
+        485
+       ],
+       "p": "Letalidade em casos graves de dengue (%)"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "35.064",
+       "l": "casos prováveis de dengue",
+       "d": "alta de 8,8%"
+      },
+      {
+       "v": "305",
+       "l": "casos graves",
+       "d": "queda de 1,6%"
+      },
+      {
+       "v": "1",
+       "l": "óbito",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 14,
+     "titulo": "Brasil registra 3.584 casos prováveis de chikungunya nas SE 43 a 46 de 2026, alta de 5,6%, com 1.671 casos em Mato Grosso do Sul",
+     "figura": "Estados com maiores incidências de casos prováveis de chikungunya, Brasil, SE 43 a 46 de 2026",
+     "texto": "Entre as SE 43 e 46 de 2026, o país registrou 3.584 casos prováveis de chikungunya, 5,6% a mais que no período anterior. Mato Grosso do Sul concentra 1.671 casos e incidência de 57,1 por 100 mil habitantes, cerca de 58% dos casos entre os cinco estados com maior incidência. O estado também registrou os dois óbitos confirmados no período. Para comparação, os demais estados com maior incidência (Bahia, Rio de Janeiro, Minas Gerais e Pernambuco) ficam abaixo de 3 casos por 100 mil habitantes. A chikungunya mata menos que a dengue, mas pesa sobre os serviços de saúde, porque uma parte expressiva dos pacientes evolui para a fase crônica, com dor articular que pode durar meses ou anos. Os óbitos se concentram em idosos, pessoas com comorbidades e recém-nascidos infectados durante o parto. Como Mato Grosso do Sul faz divisa com Goiás, Paraguai e Bolívia, há risco de a transmissão se espalhar para áreas vizinhas.",
+     "paineis": [
+      {
+       "r": [
+        500,
+        160,
+        890,
+        495
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "3.584",
+       "l": "casos prováveis de chikungunya",
+       "d": "alta de 5,6%"
+      },
+      {
+       "v": "57,1",
+       "l": "casos por 100 mil hab. em Mato Grosso do Sul",
+       "d": "1.671 casos, alta de 19,7%"
+      }
+     ],
+     "fonte": "Ministério da Saúde",
+     "tabela": {
+      "titulo": "Estados com maior incidência de casos prováveis de chikungunya, SE 43 a 46 de 2026",
+      "cab": [
+       "UF",
+       "Casos prováveis",
+       "Por 100 mil hab.",
+       "Variação*"
+      ],
+      "linhas": [
+       [
+        "Mato Grosso do Sul",
+        "1.671",
+        "57,1",
+        "alta de 19,7%"
+       ],
+       [
+        "Bahia",
+        "309",
+        "2,1",
+        "queda de 26,4%"
+       ],
+       [
+        "Rio de Janeiro",
+        "339",
+        "2,0",
+        "queda de 8,8%"
+       ],
+       [
+        "Minas Gerais",
+        "394",
+        "1,8",
+        "queda de 13,9%"
+       ],
+       [
+        "Pernambuco",
+        "174",
+        "1,8",
+        "queda de 19,4%"
+       ]
+      ],
+      "nota": "*Calculado em relação ao intervalo anterior."
+     }
+    },
+    {
+     "slide": 15,
+     "titulo": "Distrito Federal soma 4.687 casos prováveis de dengue em 2026 até a SE 46, alta de 16,7%, com DENV-3 em 94 de 156 amostras positivas",
+     "figura": "Incidência dos casos prováveis de dengue por 100 mil hab. e sorotipos circulantes por SE de coleta, Distrito Federal, 2026",
+     "texto": "Até a SE 46 de 2026, o Distrito Federal registrou 4.687 casos prováveis de dengue, 223 confirmados e 16 com sinais de alarme, sem óbitos. Os casos prováveis aumentaram 16,7% em relação à semana anterior, com 671 casos a mais e elevação nas SE 44 a 46, enquanto os confirmados e os casos com sinais de alarme tiveram queda. A transmissão é heterogênea: entre as SE 43 e 46, as maiores incidências ocorreram em regiões do norte e do leste, como Fercal, Sobradinho, Paranoá e São Sebastião. A incidência segue abaixo do canal endêmico, em cenário distinto do de 2024, ano da maior epidemia do DF. O DENV-3 respondeu por 94 das 156 amostras positivas por RT-PCR e, por ter circulado pouco nos últimos anos, encontra ampla população suscetível, o que representa risco de crescimento da transmissão com as chuvas e o calor.",
+     "paineis": [
+      {
+       "r": [
+        550,
+        140,
+        905,
+        390
+       ],
+       "p": "Incidência dos casos prováveis por 100 mil hab., SE 43 a 46"
+      },
+      {
+       "r": [
+        55,
+        288,
+        555,
+        497
+       ],
+       "p": "Sorotipos de dengue identificados por PCR, segundo a SE de coleta, SE 1 a 46 (N = 156)"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "4.687",
+       "l": "casos prováveis em 2026",
+       "d": "alta de 16,7% (671 casos)"
+      },
+      {
+       "v": "223",
+       "l": "casos confirmados",
+       "d": ""
+      },
+      {
+       "v": "16",
+       "l": "casos com sinais de alarme",
+       "d": ""
+      },
+      {
+       "v": "0",
+       "l": "óbitos",
+       "d": ""
+      }
+     ],
+     "fonte": "SES-DF"
+    },
+    {
+     "slide": 16,
+     "titulo": "Cocalzinho de Goiás e Formosa lideram a incidência de dengue, e Novo Gama a de chikungunya, na RIDE-DF nas SE 43 a 46 de 2026",
+     "figura": "",
+     "texto": "No acumulado de 2026, a RIDE-DF registra 6.655 casos prováveis de dengue (aumento de 8,6%) e 216 de chikungunya (aumento de 0,5%). Para a dengue, nas SE 43 a 46, as maiores incidências por 100 mil habitantes foram em Cocalzinho de Goiás (80,9), Formosa (79,8), Barro Alto (73,7), Goianésia (69,2), Valparaíso de Goiás (61,8) e Planaltina de Goiás (49,9). Valparaíso de Goiás teve o maior número absoluto de casos (135), seguido por Luziânia (103; incidência de 46,6), Formosa (97) e Águas Lindas de Goiás (89; incidência de 36,3). Os demais municípios apresentaram incidências inferiores a 21 por 100 mil habitantes, e dez não notificaram casos prováveis. Para a chikungunya, o cenário é mais concentrado: Novo Gama lidera com 104 casos e incidência de 96,6, bem acima de Goianésia (34,6), Cabeceira Grande (29,4), Abadiânia (28,2) e Santo Antônio do Descoberto (21,3). Novo Gama, que teve baixa incidência de dengue no período (14,9), merece atenção da vigilância e do controle vetorial.",
+     "paineis": [],
+     "indicadores": [
+      {
+       "v": "6.655",
+       "l": "casos prováveis de dengue em 2026",
+       "d": "alta de 8,6%"
+      },
+      {
+       "v": "216",
+       "l": "casos prováveis de chikungunya em 2026",
+       "d": "alta de 0,5%"
+      }
+     ],
+     "fonte": "Ministério da Saúde",
+     "tabela": {
+      "titulo": "Municípios da RIDE-DF com maiores incidências de casos prováveis por 100 mil hab., SE 43 a 46 de 2026",
+      "cab": [
+       "Agravo",
+       "Município",
+       "Casos",
+       "Incidência"
+      ],
+      "linhas": [
+       [
+        "Dengue",
+        "Cocalzinho de Goiás",
+        "22",
+        "80,9"
+       ],
+       [
+        "Dengue",
+        "Formosa",
+        "97",
+        "79,8"
+       ],
+       [
+        "Dengue",
+        "Barro Alto",
+        "8",
+        "73,7"
+       ],
+       [
+        "Dengue",
+        "Goianésia",
+        "54",
+        "69,2"
+       ],
+       [
+        "Dengue",
+        "Valparaíso de Goiás",
+        "135",
+        "61,8"
+       ],
+       [
+        "Dengue",
+        "Planaltina de Goiás",
+        "56",
+        "49,9"
+       ],
+       [
+        "Chikungunya",
+        "Novo Gama",
+        "104",
+        "96,6"
+       ],
+       [
+        "Chikungunya",
+        "Goianésia",
+        "27",
+        "34,6"
+       ],
+       [
+        "Chikungunya",
+        "Cabeceira Grande",
+        "2",
+        "29,4"
+       ],
+       [
+        "Chikungunya",
+        "Abadiânia",
+        "5",
+        "28,2"
+       ],
+       [
+        "Chikungunya",
+        "Santo Antônio do Descoberto",
+        "16",
+        "21,3"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "mpox",
+   "nome": "Mpox",
+   "risco": "Risco 4",
+   "risco_desc": "Humanos e primatas não humanos",
+   "itens": [
+    {
+     "slide": 17,
+     "titulo": "Brasil registra 299 casos confirmados e prováveis de mpox na SE 46 de 2026, dez vezes o número da SE 38",
+     "figura": "Casos confirmados e prováveis de mpox por SE, Brasil, 2026 (dados até 27/11)",
+     "texto": "Em 2026, com dados até 27 de novembro, o Brasil registrou 1.697 casos de mpox, dos quais 1.631 confirmados e 66 prováveis, além de 1.948 suspeitos e um óbito, o que corresponde a letalidade de 0,06% entre confirmados e prováveis. Da SE 1 à 37, a ocorrência média foi de aproximadamente 14 casos semanais, com elevação pontual na SE 8, quando houve 37 registros. A partir da SE 38 observou-se aumento sustentado, de 29 casos para 299 na SE 46, incremento de cerca de dez vezes em oito semanas. O período entre as SE 38 e 47 reúne 1.195 casos, cerca de 70% do total anual, e somente entre as SE 43 e 46 foram registrados 904 casos. Os 57 casos da SE 47 são parciais e não permitem inferir redução da transmissão, em razão do intervalo entre início dos sintomas, notificação, confirmação laboratorial e digitação. O volume de suspeitos indica possibilidade de revisão da série, sobretudo nas semanas mais recentes.",
+     "paineis": [
+      {
+       "r": [
+        340,
+        120,
+        895,
+        487
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "1.631",
+       "l": "casos confirmados",
+       "d": ""
+      },
+      {
+       "v": "66",
+       "l": "casos prováveis",
+       "d": ""
+      },
+      {
+       "v": "1.948",
+       "l": "casos suspeitos",
+       "d": ""
+      },
+      {
+       "v": "1",
+       "l": "óbito",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 18,
+     "titulo": "Sudeste concentra 69% dos casos confirmados e prováveis de mpox do Brasil nas SE 1 a 47 de 2026, com maior incidência no Rio de Janeiro",
+     "figura": "Incidência de casos confirmados e prováveis de mpox por UF, Brasil, SE 1 a 47 de 2026",
+     "texto": "Entre as SE 1 e 47 de 2026, o Brasil apresentou incidência de 0,79 caso confirmado ou provável de mpox por 100 mil habitantes. A Região Sudeste concentrou 1.163 casos, 69% do total, e incidência aproximada de 1,31 por 100 mil habitantes. São Paulo e Rio de Janeiro somaram 1.079 registros, 64% dos casos do país. As maiores incidências foram observadas no Rio de Janeiro, com 2,75 por 100 mil habitantes, no Ceará, com 2,37, e no Distrito Federal, com 2,36, valores cerca de três vezes superiores ao nacional. São Paulo, apesar do maior número absoluto, com 605 casos, apresentou incidência de 1,31, e Rondônia, de 1,14, com 20 registros. Essas cinco Unidades da Federação foram as únicas acima da incidência nacional. Acre, Alagoas, Amapá e Tocantins não registraram casos. Nas unidades com pequeno número de ocorrências, as taxas são instáveis.",
+     "paineis": [
+      {
+       "r": [
+        515,
+        100,
+        905,
+        495
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "0,79",
+       "l": "casos por 100 mil hab. no Brasil",
+       "d": ""
+      },
+      {
+       "v": "69%",
+       "l": "dos casos no Sudeste",
+       "d": "1.163 casos"
+      },
+      {
+       "v": "2,75",
+       "l": "casos por 100 mil hab. no Rio de Janeiro",
+       "d": "474 casos"
+      }
+     ],
+     "fonte": "Ministério da Saúde",
+     "tabela": {
+      "titulo": "Unidades da Federação com maior incidência de mpox, SE 1 a 47 de 2026",
+      "cab": [
+       "UF",
+       "Casos",
+       "Por 100 mil hab."
+      ],
+      "linhas": [
+       [
+        "Rio de Janeiro",
+        "474",
+        "2,75"
+       ],
+       [
+        "Ceará",
+        "220",
+        "2,37"
+       ],
+       [
+        "Distrito Federal",
+        "71",
+        "2,36"
+       ],
+       [
+        "São Paulo",
+        "605",
+        "1,31"
+       ],
+       [
+        "Rondônia",
+        "20",
+        "1,14"
+       ]
+      ]
+     }
+    },
+    {
+     "slide": 19,
+     "titulo": "Distrito Federal concentra 54 dos 71 casos confirmados de mpox de 2026 nas SE 43 a 45",
+     "figura": "Casos confirmados de mpox por SE, Distrito Federal, 2026 (dados até 23/11)",
+     "texto": "No Distrito Federal, até 23 de novembro de 2026, foram registrados 71 casos confirmados de mpox, 64 deles em residentes (90,1%). Houve predomínio do sexo masculino, com 97,2% dos registros, e concentração na faixa etária de 30 a 39 anos, com 56,7%. Entre as SE 1 e 38 ocorreram apenas cinco casos, de forma esporádica, nas SE 1, 9, 26, 28 e 32. A partir da SE 39 houve registros em semanas consecutivas, somando 66 casos até a SE 46, ou 93% do total anual. O aumento foi mais acentuado a partir da SE 43, com 19 casos, seguido de 21 na SE 44 e 14 na SE 45, intervalo de três semanas que concentrou 76% das ocorrências do ano. Os três casos da SE 46 e a SE 47, ainda em andamento, devem ser considerados dados preliminares, sujeitos a atraso de notificação e confirmação. A mudança do padrão esporádico para a detecção contínua e concentrada é compatível com intensificação da transmissão no período, cuja caracterização depende da investigação dos vínculos epidemiológicos, do local provável de infecção e da identificação dos clados circulantes.",
+     "paineis": [
+      {
+       "r": [
+        320,
+        120,
+        905,
+        492
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "71",
+       "l": "casos confirmados",
+       "d": ""
+      },
+      {
+       "v": "64",
+       "l": "residentes no DF",
+       "d": ""
+      },
+      {
+       "v": "97,2%",
+       "l": "do sexo masculino",
+       "d": ""
+      },
+      {
+       "v": "56,7%",
+       "l": "de 30 a 39 anos",
+       "d": ""
+      }
+     ],
+     "fonte": "SES-DF"
+    }
+   ]
+  },
+  {
+   "id": "sarampo",
+   "nome": "Sarampo",
+   "risco": "Risco 4",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 21,
+     "titulo": "Américas somam 59.672 casos confirmados de sarampo e 87 óbitos em 2026, com Guatemala e México à frente",
+     "figura": "Casos acumulados confirmados de sarampo e coeficiente de incidência por 100 mil habitantes, Américas, 2026",
+     "texto": "Em 2026, a Região das Américas acumula 59.672 casos confirmados de sarampo e 87 óbitos nos dados nacionais mais recentes, com letalidade aproximada de 0,15%. A Guatemala concentra 34.906 casos, cerca de 58% do total, e 53 óbitos. O México ocupa a segunda posição, com 14.161 casos e 23 óbitos, seguido pelos Estados Unidos, com 6.033 casos e nove óbitos, e pelo Peru, com 3.232 casos e um óbito. Esses quatro países respondem por cerca de 98% das confirmações. O Canadá registra 1.128 casos, a Bolívia, 127, e o Brasil, 80. As datas de atualização variam entre os países, o que limita comparações diretas e torna o consolidado provisório. Segundo a Organização Pan-Americana da Saúde (OPAS), até 13 de novembro a Região somava 58.213 casos e 82 óbitos, frente a 12.596 casos no mesmo período de 2025. A Região perdeu a verificação de área livre de transmissão endêmica em novembro de 2025, após o restabelecimento da transmissão no Canadá. Em novembro de 2026, Bolívia, Estados Unidos e México também perderam a condição de eliminação, pela persistência da circulação viral.",
+     "paineis": [
+      {
+       "r": [
+        535,
+        122,
+        905,
+        525
+       ],
+       "p": "Casos acumulados e incidência por 100 mil hab., 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "59.672",
+       "l": "casos confirmados nas Américas",
+       "d": ""
+      },
+      {
+       "v": "87",
+       "l": "óbitos",
+       "d": ""
+      },
+      {
+       "v": "58%",
+       "l": "dos casos na Guatemala",
+       "d": "34.906 casos"
+      }
+     ],
+     "fonte": "DGE/SSA, CDC, PA DOH, Minsa/DGE, PHAC, Ministério da Saúde, MSPAS, Minsalud e OPAS",
+     "tabela": {
+      "titulo": "Casos confirmados e óbitos por sarampo na Região das Américas, 2026",
+      "cab": [
+       "País",
+       "Confirmados",
+       "Última SE",
+       "Óbitos"
+      ],
+      "linhas": [
+       [
+        "Guatemala",
+        "34.906",
+        "46",
+        "53"
+       ],
+       [
+        "México",
+        "14.161",
+        "47",
+        "23"
+       ],
+       [
+        "Estados Unidos",
+        "6.033",
+        "47",
+        "9"
+       ],
+       [
+        "Peru",
+        "3.232",
+        "46",
+        "1"
+       ],
+       [
+        "Canadá",
+        "1.128",
+        "44",
+        "0"
+       ],
+       [
+        "Bolívia",
+        "127",
+        "42",
+        "1"
+       ],
+       [
+        "Brasil",
+        "80",
+        "46",
+        "0"
+       ],
+       [
+        "El Salvador",
+        "58",
+        "30",
+        "0"
+       ],
+       [
+        "Colômbia",
+        "19",
+        "43",
+        "0"
+       ],
+       [
+        "Belize",
+        "19",
+        "38",
+        "0"
+       ],
+       [
+        "Honduras",
+        "16",
+        "43",
+        "0"
+       ],
+       [
+        "Panamá",
+        "9",
+        "23",
+        "0"
+       ],
+       [
+        "Costa Rica",
+        "5",
+        "15",
+        "0"
+       ],
+       [
+        "Outros",
+        "5",
+        "-",
+        "0"
+       ],
+       [
+        "Total",
+        "59.672",
+        "-",
+        "87"
+       ]
+      ]
+     }
+    },
+    {
+     "slide": 22,
+     "titulo": "Estados Unidos acumulam 6.033 casos confirmados e 9 óbitos por sarampo em 2026, com 195 casos novos entre as SE 46 e 47",
+     "figura": "Casos confirmados de sarampo por semana de início do exantema, Estados Unidos, 2026",
+     "texto": "Os Estados Unidos registraram 6.033 casos confirmados de sarampo e nove óbitos em 2026, com dados até 24 de novembro, segundo os Centros de Controle e Prevenção de Doenças (CDC). A letalidade aproximada é de 0,15%. Em relação à atualização anterior, houve acréscimo de 195 casos, ou 3,4%. Do total, 97% estão associados a surtos, dos quais 43 foram iniciados em 2026. Casos associados a surtos que começaram em 2025 somam 1.385, o que demonstra a persistência de cadeias de transmissão entre os dois anos. Entre os casos confirmados, 96% eram não vacinados ou com situação vacinal não informada, e 11% (661) foram hospitalizados. A distribuição por semana de início do exantema mostra valores elevados em janeiro, com cerca de 300 casos no pico inicial, redução entre abril e junho e novo crescimento a partir de julho. Entre agosto e outubro, a maior parte das semanas superou 200 casos, com máximo próximo de 370 em outubro. A queda observada nas semanas mais recentes é preliminar, em razão do intervalo entre o início dos sintomas, a investigação, a confirmação e a notificação. Em 17 de novembro, o país perdeu a condição de eliminação do sarampo, após comprovação de transmissão endêmica por período igual ou superior a 12 meses.",
+     "paineis": [
+      {
+       "r": [
+        200,
+        235,
+        740,
+        505
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "6.033",
+       "l": "casos confirmados",
+       "d": "alta de 3,4% (195 casos)"
+      },
+      {
+       "v": "9",
+       "l": "óbitos",
+       "d": ""
+      },
+      {
+       "v": "96%",
+       "l": "não vacinados ou sem informação",
+       "d": ""
+      },
+      {
+       "v": "11%",
+       "l": "hospitalizados",
+       "d": "661 de 6.033"
+      }
+     ],
+     "fonte": "CDC"
+    },
+    {
+     "slide": 23,
+     "titulo": "Wisconsin e Minnesota têm os maiores aumentos de casos de sarampo nos Estados Unidos em novembro de 2026, e a Pensilvânia concentra 1.679 casos",
+     "figura": "Casos confirmados de sarampo por jurisdição, Estados Unidos, 2026",
+     "texto": "Em 2026, o sarampo atingiu 45 estados dos Estados Unidos, além do Distrito de Colúmbia. A Pensilvânia concentra o maior número de casos, com 1.679, cerca de 28% do total nacional. Wisconsin soma 920 casos, aproximadamente 15%, e os dois estados reúnem 43% das confirmações do país. Utah e Carolina do Sul também figuram entre as jurisdições com 500 a 999 casos. Em novembro, Wisconsin registrou 489 novos casos, aumento de 113%, o que significa que o total mais que dobrou no período. A Pensilvânia teve acréscimo de 246 casos, ou 17%, crescimento relativo menor sobre uma base já elevada. Minnesota passou de 80 para 228 casos, incremento de 148 registros, ou 185%, a maior variação proporcional entre os três. A comparação entre aumento absoluto e relativo indica fases distintas dos surtos, com expansão recente mais intensa em Wisconsin e Minnesota. Os valores do mês podem ser revisados pelos departamentos de saúde estaduais e diferem dos consolidados federais conforme a data de atualização e os critérios de confirmação adotados.",
+     "paineis": [
+      {
+       "r": [
+        500,
+        134,
+        930,
+        452
+       ],
+       "p": "Casos confirmados por jurisdição, 2026",
+       "apagar": [
+        [
+         550,
+         424,
+         930,
+         452
+        ]
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "1.679",
+       "l": "casos na Pensilvânia",
+       "d": "alta de 17% (246 casos)"
+      },
+      {
+       "v": "920",
+       "l": "casos em Wisconsin",
+       "d": "alta de 113% (489 casos)"
+      },
+      {
+       "v": "228",
+       "l": "casos em Minnesota",
+       "d": "alta de 185% (148 casos)"
+      }
+     ],
+     "fonte": "CDC"
+    },
+    {
+     "slide": 24,
+     "titulo": "México soma 14.161 casos confirmados e 23 óbitos por sarampo em 2026, 114% acima do total de 2025",
+     "figura": "Incidência de casos confirmados de sarampo por 100 mil habitantes e casos por SE, México, 2026",
+     "texto": "O México registrou 14.161 casos confirmados de sarampo e 23 óbitos em 2026, com letalidade aproximada de 0,16%. O total supera em 114% os 6.614 casos de 2025. Em relação à atualização anterior, houve acréscimo de 47 casos, ou 0,3%. A curva epidêmica apresentou crescimento nas primeiras semanas do ano, com pico próximo de 1.200 casos na SE 6, seguido de redução progressiva ao longo do primeiro semestre. No segundo semestre predominou transmissão em menor intensidade, com oscilações semanais e elevação isolada na SE 45, próxima de 270 casos, cuja interpretação requer verificação de eventual digitação retrospectiva ou de agregados localizados. Os dados da SE 47 são preliminares. A distribuição da incidência é heterogênea, com numerosos municípios sem casos e áreas de taxas elevadas, principalmente no noroeste e no centro-oeste do país, além de focos no sul. Em novembro de 2026, o país perdeu a condição de eliminação do sarampo em razão do restabelecimento da transmissão endêmica.",
+     "paineis": [
+      {
+       "r": [
+        30,
+        95,
+        495,
+        430
+       ],
+       "p": "Incidência por 100 mil habitantes"
+      },
+      {
+       "r": [
+        505,
+        98,
+        925,
+        395
+       ],
+       "p": "Casos confirmados por SE"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "14.161",
+       "l": "casos confirmados",
+       "d": "alta de 0,3% (47 casos)"
+      },
+      {
+       "v": "23",
+       "l": "óbitos",
+       "d": ""
+      },
+      {
+       "v": "114%",
+       "l": "acima do total de 2025",
+       "d": "6.614 casos"
+      }
+     ],
+     "fonte": "Gobierno de México"
+    },
+    {
+     "slide": 25,
+     "titulo": "Peru confirma 3.232 casos de sarampo e 1 óbito em 2026 até a SE 46, com redução de 87% em relação ao pico",
+     "figura": "Casos de sarampo por departamento e casos confirmados por SE, Peru, 2026",
+     "texto": "Até a SE 46 de 2026, o Peru confirmou 3.232 casos de sarampo e um óbito, com letalidade de 0,03%. A ocorrência foi esporádica até a SE 12 e apresentou crescimento a partir das SE 13 e 14, quando foram registrados 41 casos. Entre as SE 19 e 30, os valores bissemanais permaneceram entre 184 e 224 casos. Houve nova elevação a partir da SE 31, com máximo de 319 casos nas SE 35 e 36. Desde então, a série mostra redução sucessiva até 40 casos nas SE 45 e 46, diminuição de 87% em relação ao pico, ainda sujeita a revisão por atraso de notificação e confirmação. Puno é o departamento com maior carga, com mais de mil casos, enquanto Loreto, Madre de Dios e Arequipa estão na faixa de 201 a 999. Lima e Cusco apresentam entre 51 e 200 registros. A ocorrência em Loreto, Ucayali e Madre de Dios, departamentos que fazem fronteira com o Brasil, tem relevância para a vigilância na Região Norte, pela circulação de pessoas entre os dois países e pela possibilidade de importação do vírus.",
+     "paineis": [
+      {
+       "r": [
+        40,
+        100,
+        410,
+        485
+       ],
+       "p": "Número de casos por departamento (em vermelho, a fronteira com o Brasil)"
+      },
+      {
+       "r": [
+        420,
+        215,
+        930,
+        515
+       ],
+       "p": "Casos confirmados por SE"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "3.232",
+       "l": "casos confirmados",
+       "d": "alta de 3,72% (116 casos)"
+      },
+      {
+       "v": "1",
+       "l": "óbito",
+       "d": ""
+      },
+      {
+       "v": "87%",
+       "l": "de redução em relação ao pico",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministerio de Salud del Perú"
+    },
+    {
+     "slide": 26,
+     "titulo": "Brasil confirma 80 casos de sarampo em 2026 até a SE 47, frente a 38 em 2025, e mantém o status de eliminação",
+     "figura": "Casos confirmados de sarampo por mês e acumulado no ano, Brasil, 2026, e comparação com 2025",
+     "texto": "Em 2026, até a SE 47, o Brasil registra 80 casos confirmados de sarampo, frente a 38 em todo o ano de 2025, aumento de 111%, ainda que o ano esteja em curso. De janeiro a maio ocorreram cinco casos. A partir de junho houve intensificação, com 11 registros em junho, 11 em julho, 22 em agosto, mês de maior ocorrência, e 15 em setembro. Entre junho e setembro concentram-se 59 casos, ou 74% do total. Outubro e novembro somam 16 confirmações, valor parcial e sujeito a revisão. Do acumulado, 28 casos, equivalentes a 35%, integram surtos ativos. Há ainda 781 casos suspeitos em investigação, que podem ser confirmados ou descartados após análise laboratorial e epidemiológica. Apesar do aumento, o país mantém o status de eliminação, recuperado em 2024, pois não há evidência de transmissão endêmica, definida pela circulação contínua de uma mesma linhagem viral por 12 meses ou mais. A OPAS reconheceu a manutenção dessa condição em novembro de 2026, no mesmo período em que Bolívia, Estados Unidos e México perderam a verificação de eliminação.",
+     "paineis": [
+      {
+       "r": [
+        30,
+        190,
+        570,
+        502
+       ],
+       "p": "Casos por mês e acumulado no ano, 2026"
+      },
+      {
+       "r": [
+        600,
+        262,
+        890,
+        525
+       ],
+       "p": "Casos confirmados, 2025 e 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "80",
+       "l": "casos confirmados em 2026",
+       "d": "38 em 2025"
+      },
+      {
+       "v": "28",
+       "l": "casos em surtos ativos",
+       "d": ""
+      },
+      {
+       "v": "781",
+       "l": "casos em investigação",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 28,
+     "titulo": "Nenhuma região do Brasil atinge a meta de 95% na segunda dose da vacina contra o sarampo em 2026",
+     "figura": "",
+     "texto": "Em 2026, a cobertura da primeira dose contra o sarampo variou de 92,2% na Região Norte a 97,7% na Região Sul. A meta de 95% foi alcançada no Centro-Oeste, com 95%, no Sudeste, com 96,2%, e no Sul. O Nordeste, com 94,8%, ficou 0,2 ponto percentual abaixo, e o Norte, 2,8 pontos. Na segunda dose, nenhuma região atingiu a meta, com 73,4% no Norte, 77,8% no Centro-Oeste, 80,2% no Nordeste, 82,9% no Sudeste e 83,7% no Sul. A diferença entre as doses variou de 13,3 pontos no Sudeste a 18,8 no Norte, o que indica perda de seguimento do esquema e acúmulo de suscetíveis. Médias regionais podem ocultar municípios com baixa cobertura. Como estratégia diferenciada, foi adotada a dose zero para crianças indígenas de 6 a 11 meses nos Distritos Sanitários Especiais Indígenas (DSEIs) de fronteira com Peru e Bolívia, conforme a Nota Técnica 325/2026. Em São Paulo, Guarulhos e São Bernardo do Campo, a vacinação foi ampliada de forma indiscriminada para pessoas de 6 meses a 59 anos, a partir de agosto. Santo André passou a aplicar a dose zero em setembro, após a confirmação de um caso. A dose zero não substitui as doses previstas aos 12 e 15 meses.",
+     "paineis": [],
+     "indicadores": [
+      {
+       "v": "92,2% a 97,7%",
+       "l": "cobertura da 1ª dose por região",
+       "d": ""
+      },
+      {
+       "v": "73,4% a 83,7%",
+       "l": "cobertura da 2ª dose por região",
+       "d": "meta de 95%"
+      }
+     ],
+     "fonte": "Ministério da Saúde",
+     "tabela": {
+      "titulo": "Cobertura vacinal contra o sarampo por região, Brasil, 2026",
+      "cab": [
+       "Região",
+       "1ª dose",
+       "2ª dose"
+      ],
+      "calor": true,
+      "linhas": [
+       [
+        "Norte",
+        "92,2%",
+        "73,4%"
+       ],
+       [
+        "Nordeste",
+        "94,8%",
+        "80,2%"
+       ],
+       [
+        "Centro-Oeste",
+        "95,0%",
+        "77,8%"
+       ],
+       [
+        "Sudeste",
+        "96,2%",
+        "82,9%"
+       ],
+       [
+        "Sul",
+        "97,7%",
+        "83,7%"
+       ]
+      ],
+      "nota": "Meta de cobertura: 95%."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ebola",
+   "nome": "Ebola",
+   "risco": "Risco 4",
+   "risco_desc": "Humanos, primatas não humanos e animais silvestres",
+   "itens": [
+    {
+     "slide": 29,
+     "titulo": "República Democrática do Congo acumula 12.021 casos confirmados e 5.904 óbitos por Ebola até 25 de novembro de 2026",
+     "figura": "Casos confirmados de Ebola por SE, República Democrática do Congo, SE 19 a 47 de 2026",
+     "texto": "A epidemia de Ebola na República Democrática do Congo (RDC), causada pelo vírus Bundibugyo ebolavirus, foi declarada em 15 de maio de 2026 e permanece em evolução. Até 25 de novembro de 2026, foram registrados 12.021 casos confirmados e 5.904 óbitos, o que corresponde a uma letalidade de aproximadamente 49,1%. A epidemia atingiu oito províncias, com maior concentração de casos em Ituri e Nord-Kivu, o que evidencia a ampla disseminação territorial. No período, 1.092 pacientes permaneciam hospitalizados em isolamento, enquanto 3.332 pessoas infectadas haviam se recuperado. A visita diária aos contatos alcançou 81%, com média de 14 dias (17/11), abaixo da meta operacional de 95%, o que indica desafios no rastreamento e no acompanhamento das pessoas expostas. A persistência da transmissão comunitária, associada às dificuldades de acesso aos serviços de saúde e à insegurança nas áreas afetadas, representa um obstáculo à interrupção das cadeias de transmissão. Em 18 de novembro, a Organização Mundial da Saúde (OMS) manteve a classificação do evento como Emergência de Saúde Pública de Importância Internacional (ESPII).",
+     "paineis": [
+      {
+       "r": [
+        400,
+        145,
+        955,
+        470
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "12.021",
+       "l": "casos confirmados",
+       "d": "alta de 3,5%"
+      },
+      {
+       "v": "5.904",
+       "l": "óbitos",
+       "d": "alta de 4,0%"
+      },
+      {
+       "v": "1.092",
+       "l": "hospitalizados em isolamento",
+       "d": "alta de 3,4%"
+      },
+      {
+       "v": "81%",
+       "l": "dos contatos com visita diária",
+       "d": "média de 14 dias (17/11)"
+      }
+     ],
+     "fonte": "MSPHP-RDC e OMS (DON630)"
+    },
+    {
+     "slide": 30,
+     "titulo": "Ituri e Nord-Kivu concentram 11.321 dos 12.021 casos de Ebola na República Democrática do Congo até 25 de novembro de 2026",
+     "figura": "Áreas afetadas pelo surto de Ebola por zona de saúde, República Democrática do Congo, até 25/11/2026",
+     "texto": "A distribuição territorial da epidemia evidencia concentração expressiva de casos nas províncias de Ituri e Nord-Kivu, que, juntas, contabilizam 11.321 casos confirmados, aproximadamente 94,2% do total nacional. Ituri apresenta a maior carga da doença, com 8.140 casos e 3.843 óbitos, distribuídos em 28 das 36 zonas de saúde. Nord-Kivu registra 3.181 casos e 1.779 óbitos e apresenta a maior letalidade entre as províncias com maior número de notificações (55,9%). Outras seis províncias também têm registros, o que demonstra a dispersão geográfica do evento. No total, 69 das 178 zonas de saúde do país foram afetadas, o que reforça a complexidade da resposta e a necessidade de intensificar a vigilância, a investigação de casos e as medidas de controle, especialmente nas províncias com maior concentração de transmissão.",
+     "paineis": [
+      {
+       "r": [
+        560,
+        138,
+        880,
+        492
+       ],
+       "p": "Áreas afetadas por zona de saúde"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "49,1%",
+       "l": "taxa de letalidade nacional",
+       "d": ""
+      },
+      {
+       "v": "69 de 178",
+       "l": "zonas de saúde afetadas",
+       "d": ""
+      }
+     ],
+     "fonte": "MSPHP-RDC e OMS (DON630)",
+     "tabela": {
+      "titulo": "Casos, óbitos e letalidade por Ebola por província, República Democrática do Congo, até 25/11/2026",
+      "cab": [
+       "Província",
+       "Casos confirmados",
+       "Óbitos",
+       "Letalidade",
+       "Zonas afetadas"
+      ],
+      "linhas": [
+       [
+        "Ituri",
+        "8.140",
+        "3.843",
+        "47,2%",
+        "28 de 36"
+       ],
+       [
+        "Nord-Kivu",
+        "3.181",
+        "1.779",
+        "55,9%",
+        "18 de 34"
+       ],
+       [
+        "Haut-Uélé",
+        "561",
+        "240",
+        "42,8%",
+        "8 de 13"
+       ],
+       [
+        "Tshopo",
+        "111",
+        "35",
+        "31,5%",
+        "7 de 23"
+       ],
+       [
+        "Bas-Uélé",
+        "13",
+        "4",
+        "30,8%",
+        "4 de 11"
+       ],
+       [
+        "Nord-Ubangi",
+        "10",
+        "1",
+        "10,0%",
+        "2 de 11"
+       ],
+       [
+        "Sud-Kivu",
+        "3",
+        "1",
+        "33,3%",
+        "1 de 34"
+       ],
+       [
+        "Sud-Ubangi",
+        "2",
+        "1",
+        "50,0%",
+        "1 de 16"
+       ],
+       [
+        "Total RDC",
+        "12.021",
+        "5.904",
+        "49,1%",
+        "69 de 178"
+       ]
+      ]
+     }
+    },
+    {
+     "slide": 31,
+     "titulo": "Quênia, Nigéria, Uganda e França somam 31 casos e 4 óbitos por Ebola fora da República Democrática do Congo até 26 de novembro de 2026",
+     "figura": "Países com casos de Ebola fora da República Democrática do Congo, até 26/11/2026",
+     "texto": "Até 26 de novembro de 2026, foram contabilizados 31 casos confirmados da doença pelo vírus Ebola fora da República Democrática do Congo (RDC), em quatro países, com quatro óbitos, registrados no Quênia e na Uganda, segundo o MSPHP-RDC e a OMS. Na Uganda, os 20 casos foram confirmados entre maio e junho, com dois óbitos, e o fim do surto foi declarado pelo Ministério da Saúde em 28/07 e pela OMS em 27/08. Há ainda um óbito entre casos prováveis. No Quênia, foram nove casos, um importado e oito secundários, além de dois óbitos. O caso índice transitou pela Uganda em 03/10, o último caso novo ocorreu em 19/10 e o segundo óbito, em 23/10. A ocorrência de casos secundários evidencia cadeias de transmissão local após a introdução do vírus, e a contagem de 42 dias para o encerramento foi iniciada em 11/11. Na Nigéria, houve um caso importado, sem óbito, evacuado para a Suíça e com alta em 11/11. Os 62 contatos identificados concluíram o período de 21 dias de monitoramento, o que reduz o risco de transmissão local associado a esse episódio. Na França, um médico que retornou da RDC foi confirmado em 24/06 e recebeu alta em 04/07, sem transmissão secundária.",
+     "paineis": [
+      {
+       "r": [
+        55,
+        100,
+        545,
+        412
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "31",
+       "l": "casos confirmados fora da RDC",
+       "d": ""
+      },
+      {
+       "v": "4",
+       "l": "óbitos",
+       "d": "Quênia e Uganda"
+      },
+      {
+       "v": "4",
+       "l": "países afetados",
+       "d": ""
+      }
+     ],
+     "fonte": "MSPHP-RDC e OMS",
+     "tabela": {
+      "titulo": "Casos de Ebola fora da República Democrática do Congo, até 26/11/2026",
+      "cab": [
+       "País",
+       "Casos",
+       "Óbitos",
+       "Situação"
+      ],
+      "linhas": [
+       [
+        "Uganda",
+        "20",
+        "2",
+        "Surto encerrado (Ministério da Saúde em 28/07, OMS em 27/08)"
+       ],
+       [
+        "Quênia",
+        "9",
+        "2",
+        "1 importado e 8 secundários; contagem de 42 dias iniciada em 11/11"
+       ],
+       [
+        "Nigéria",
+        "1",
+        "0",
+        "Caso importado, evacuado para a Suíça; alta em 11/11"
+       ],
+       [
+        "França",
+        "1",
+        "0",
+        "Médico que retornou da RDC; alta em 04/07"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "atualidades",
+   "nome": "Atualidades",
+   "risco": "",
+   "risco_desc": "",
+   "itens": [
+    {
+     "slide": 20,
+     "titulo": "OPAS emite alerta epidemiológico em 24 de novembro de 2026 diante do aumento de casos de mpox nas Américas",
+     "figura": "",
+     "texto": "Em novembro de 2026, a Organização Pan-Americana da Saúde (OPAS) emitiu alerta epidemiológico diante do aumento de casos de mpox nas Américas, observado a partir da SE 39, principalmente no Brasil. Entre janeiro e novembro, 13 países notificaram 3.269 casos confirmados e quatro óbitos. O Brasil registrou 1.631 casos e um óbito em 2026, com elevação das notificações desde setembro. No acumulado desde 2022, as Américas somam 76.084 casos e 202 óbitos, distribuídos em 31 países e territórios. A infecção pelo HIV se destaca no perfil de mortalidade: entre 114 óbitos com situação sorológica conhecida, 111 (97%) ocorreram em pessoas vivendo com HIV. Outro ponto de atenção é a detecção crescente do clado Ib na Região, o que torna a vigilância genômica essencial para acompanhar mudanças na transmissão. A OPAS orienta fortalecer a vigilância epidemiológica e genômica, com detecção e investigação oportuna dos casos, ampliar a capacidade laboratorial e reforçar a prevenção e o controle, incluindo a vacinação das populações sob maior risco. Pessoas com exantema sem causa definida ou sintomas compatíveis devem procurar atendimento e testagem, especialmente após contato próximo com um possível caso. A vacinação complementa as demais medidas preventivas, sem substituí-las.",
+     "paineis": [],
+     "indicadores": [
+      {
+       "v": "3.269",
+       "l": "casos confirmados nas Américas em 2026",
+       "d": "4 óbitos"
+      },
+      {
+       "v": "1.631",
+       "l": "casos no Brasil em 2026",
+       "d": "1 óbito"
+      },
+      {
+       "v": "97%",
+       "l": "dos óbitos com HIV entre os de sorologia conhecida",
+       "d": "111 de 114"
+      }
+     ],
+     "fonte": "OPAS"
+    }
+   ]
+  }
+ ]
+}
