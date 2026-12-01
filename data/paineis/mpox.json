@@ -2,7 +2,7 @@
  "nome": "Mpox no Brasil, 2026",
  "sigla": "MPOX",
  "descricao": "Casos de mpox notificados em 2026, por classificação final, segundo o Painel de Mpox do Ministério da Saúde (e-SUS Sinan). Notificações até 30/11/2026 (SE 48).",
- "atualizado_em": "2026-11-30T18:40:09.732281",
+ "atualizado_em": "2026-12-01T08:06:33.739766",
  "fonte_dados": "Ministério da Saúde, Painel de Mpox (CNIE)",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -14836,6 +14836,62 @@
        "size": 11
       },
       "showarrow": false,
+      "text": "<b>SP</b> 695",
+      "x": -47.74825269004179,
+      "y": -22.54
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>RO</b> 20",
+      "x": -61.5361549604237,
+      "y": -10.83
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>SC</b> 29",
+      "x": -48.514786313799824,
+      "y": -27.65
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>MA</b> 38",
+      "x": -43.94469344303988,
+      "y": -5.65
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
       "text": "<b>PB</b> 25",
       "x": -35.648664983380115,
       "y": -7.17
@@ -14850,9 +14906,23 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>MG</b> 91",
-      "x": -43.847663870412276,
-      "y": -18.58
+      "text": "<b>PE</b> 20",
+      "x": -36.77420802586027,
+      "y": -8.37
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>CE</b> 285",
+      "x": -38.200542743485975,
+      "y": -5.32
      },
      {
       "bgcolor": "rgba(255,255,255,.85)",
@@ -14892,48 +14962,6 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>SP</b> 695",
-      "x": -47.74825269004179,
-      "y": -22.54
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>RO</b> 20",
-      "x": -61.5361549604237,
-      "y": -10.83
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>CE</b> 285",
-      "x": -38.200542743485975,
-      "y": -5.32
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
       "text": "<b>PR</b> 23",
       "x": -50.280724535622134,
       "y": -24.59
@@ -14948,9 +14976,9 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>BA</b> 21",
-      "x": -41.29578611030641,
-      "y": -13.44
+      "text": "<b>MG</b> 91",
+      "x": -43.847663870412276,
+      "y": -18.58
      },
      {
       "bgcolor": "rgba(255,255,255,.85)",
@@ -14976,37 +15004,9 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>MA</b> 38",
-      "x": -43.94469344303988,
-      "y": -5.65
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>PE</b> 20",
-      "x": -36.77420802586027,
-      "y": -8.37
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>SC</b> 29",
-      "x": -48.514786313799824,
-      "y": -27.65
+      "text": "<b>BA</b> 21",
+      "x": -41.29578611030641,
+      "y": -13.44
      }
     ],
     "font": {

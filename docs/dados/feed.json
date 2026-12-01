@@ -1,5 +1,66 @@
 [
  {
+  "t": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima",
+   "HIV/aids e IST"
+  ],
+  "p": 13.0,
+  "se": "2026-48",
+  "r": "Chegamos ao final do ano. Dezembro é um mês dedicado a reflexões e uma oportunidade para fazer um balanço do que aconteceu em 2026. Iniciamos esta edição do Hoje é Dia falando da mobilização mais importante do mês. O Dezembro Vermelho começa no dia 1º, com o…",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
+  "u": "https://www.metropoles.com/minas-gerais/casos-de-covid-mpox-e-sarna-humana-avancam-e-acendem-alerta-em-minas",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "Escabiose",
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Ato cobra avanços no combate ao HIV/Aids",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7547000-ato-cobra-avancos-no-combate-ao-hiv-aids.html",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Defesa Civil alerta: condição de ALERTA para tempestades com granizo e vento que atuam nas proximidades de Getúlio Vargas",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-granizo-e-vento-que-atuam-nas-proximidades-de-getulio-vargas",
   "d": "2026-11-30",
@@ -39,6 +100,24 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
+ },
+ {
+  "t": "Paraíba registra aumento de 68% nos casos confirmados de Mpox em cinco dias",
+  "u": "https://g1.globo.com/pb/paraiba/videos-jpb2/video/paraiba-registra-aumento-de-68-nos-casos-confirmados-de-mpox-em-cinco-dias-15295460.ghtml",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Historic low in measles deaths, but immunization gaps threaten progress",
@@ -223,6 +302,78 @@
   "c": "monitoramento"
  },
  {
+  "t": "Mpox: Matias Barbosa confirma um caso e investiga outros três",
+  "u": "https://g1.globo.com/google/amp/mg/zona-da-mata/noticia/2026/11/30/mpox-matias-barbosa-confirma-um-caso-e-investiga-outros-tres.ghtml",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Piauí registra 5 casos de mpox; prevenção segue essencial contra a doença",
+  "u": "https://g1.globo.com/google/amp/pi/piaui/videos-pitv-2-edicao/video/piaui-registra-5-casos-de-mpox-prevencao-segue-essencial-contra-a-doenca-15295413.ghtml",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Segundo caso de Mpox em Vitória da Conquista",
+  "u": "https://g1.globo.com/google/amp/ba/bahia/videos-batv-vitoria-da-conquista/video/segundo-caso-de-mpox-em-vitoria-da-conquista-15295482.ghtml",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
+  "u": "https://www.cnnbrasil.com.br/saude/quase-60-mil-pessoas-usaram-prep-em-sp-grupo-e-prioritario-para-vacinacao-contra-mpox/",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Saúde vai liberar mosquitos 'infectados' para reforçar combate à dengue em Uberaba",
   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/30/saude-vai-liberar-mosquitos-infectados-para-reforcar-combate-a-dengue-em-uberaba.ghtml",
   "d": "2026-11-30",
@@ -252,6 +403,61 @@
    "Emergências e desastres"
   ],
   "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "PAHO calls for heightened vigilance against zoonotic influenza during the seasonal migration of wild birds",
+  "u": "https://www.paho.org/en/news/30-11-2026-paho-calls-heightened-vigilance-against-zoonotic-influenza-during-seasonal",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Notícias",
+  "e": "Américas",
+  "a": [
+   "Saúde Única: zoonoses e eventos em animais",
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "PAHO calls for heightened vigilance against zoonotic influenza during the seasonal migration of wild birds Oscar Reyes 30 Nov 2026",
+  "i": "animal",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Bambuí suspende aulas e Formiga libera alunos de presença obrigatória após casos de sarna humana",
+  "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/11/30/bambui-suspende-aulas-e-formiga-libera-alunos-de-presenca-obrigatoria-apos-casos-de-sarna-humana.ghtml",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
+  "u": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 5.5,
   "se": "2026-48",
   "r": "",
   "i": "desastre",

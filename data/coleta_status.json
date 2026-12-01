@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 40,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "WHO calls for equitable access to HIV services and innovations to end AIDS",
    "Historic low in measles deaths, but immunization gaps threaten progress",
-   "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-   "Global Clinical Trials Forum strengthens collaboration to advance implementation of resolution WHA75.8"
+   "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research"
   ]
  },
  "opas-alertas": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,17 +30,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 1,
   "exemplos": [
+   "PAHO calls for heightened vigilance against zoonotic influenza during the seasonal migration of wild birds",
    "Historic low in measles deaths, but immunization gaps threaten progress",
-   "PAHO calls for stronger surveillance amid increase in mpox cases in the Americas",
-   "PAHO calls for stronger health sector response to violence against women and girls"
+   "PAHO calls for stronger surveillance amid increase in mpox cases in the Americas"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,9 +60,9 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Joint animal and public health risk assessment of Shamonda virus in the European Union",
    "Threat assessment brief – Importation of Ebola disease cases caused by Bundibugyo virus to Kenya and Nigeria",
@@ -70,9 +70,9 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Shamonda: EFSA and ECDC assess animal- and public health risks",
    "One Region, three HIV epidemics: Why the European Region needs more than one response",
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 2357,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,13 +100,13 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "erro": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "fiocruz": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 0,
   "exemplos": [
    "Fiocruz contribui na ampliação da produção de antirretrovirais para o SUS",
    "Fiocruz mobiliza homens pelo fim da violência contra as mulheres no Festival Laço Branco",
@@ -114,9 +114,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
    "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
@@ -124,57 +124,57 @@
   ]
  },
  "ses-go": {
-  "em": "2026-11-30T21:27:58+00:00",
-  "lidos": 10,
-  "novos": 10,
-  "exemplos": [
-   "Escala Hetrin – Dezembro",
-   "Escala Heapa – Dezembro",
-   "Extrato do Contrato n.º 109/2026 – SES/GO"
-  ]
- },
- "agencia-brasil-geral": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 2,
   "exemplos": [
-   "Dia do Evangélico: entenda a data e saiba onde é feriado",
-   "SP: fiação de linha de trem pega fogo e causa pânico entre passageiros",
-   "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão"
+   "Aviso de Licitação do P.E. n.º 234/2026",
+   "Aviso de Licitação do P.E. n.º 233/2026",
+   "Escala Hetrin – Dezembro"
+  ]
+ },
+ "agencia-brasil-geral": {
+  "em": "2026-12-01T10:53:51+00:00",
+  "lidos": 10,
+  "novos": 3,
+  "exemplos": [
+   "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+   "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+   "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos"
   ]
  },
  "g1-busca": {
-  "em": "2026-11-30T21:27:58+00:00",
-  "lidos": 429,
-  "novos": 6,
+  "em": "2026-12-01T10:53:51+00:00",
+  "lidos": 460,
+  "novos": 5,
   "exemplos": [
    "Uberaba registra nova notificação de caso suspeito de mpox",
-   "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas",
-   "Botucatu confirma segundo caso de Mpox em menos de uma semana; outros dois estão sob investigação"
+   "Casos de Mpox confirmados no PI: infectologista explica sintomas, transmissão e vacinação",
+   "Mpox: Matias Barbosa confirma um caso e investiga outros três"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-11-30T21:27:58+00:00",
-  "lidos": 54,
-  "novos": 0,
+  "em": "2026-12-01T10:53:51+00:00",
+  "lidos": 56,
+  "novos": 1,
   "exemplos": [
    "Paciente com Mpox foge de hospital, mas é encontrado em Divinópolis (MG)",
-   "Divinópolis decreta emergência após 57 casos de sarna humana em escolas",
-   "Santa Luzia reforça uso de máscaras após casos de Covid na Grande BH"
+   "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
+   "Divinópolis decreta emergência após 57 casos de sarna humana em escolas"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 26,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
-   "Anvisa aprova novo remédio para câncer de pulmão avançado",
-   "Anvisa aprova primeira caneta de semaglutida sintética para perda de peso",
-   "Roncar toda noite é normal? Kalil e especialistas explicam apneia do sono"
+   "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
+   "Hérnia de disco: já é possível operar e voltar mais rápido à rotina?",
+   "Anvisa aprova novo remédio para câncer de pulmão avançado"
   ]
  },
  "cnn-saude": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
@@ -184,17 +184,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-11-30T21:27:58+00:00",
-  "lidos": 34,
+  "em": "2026-12-01T10:53:51+00:00",
+  "lidos": 37,
   "novos": 1,
   "exemplos": [
-   "The CDC stays quiet on flu as an early season catches many Americans off-guard",
-   "Unusually strong storm supercharged by El Niño threatens to flood Southern California",
-   "When and where storms could slow your post-Thanksgiving travel"
+   "The government says Iowa detonation results exceeded expectations. Now what?",
+   "6.8-magnitude earthquake strikes southern Mexico",
+   "The CDC stays quiet on flu as an early season catches many Americans off-guard"
   ]
  },
  "inmet": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -204,27 +204,27 @@
   ]
  },
  "cemaden": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "erro": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "defesa-civil-busca": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 38,
-  "novos": 6,
+  "novos": 0,
   "exemplos": [
-   "Reconhecida emergência em duas cidades mineiras afetadas por desastres",
-   "Novacap abre licitação de R$ 39 milhões para obras de drenagem em Arniqueira",
-   "Coronel Argemiro Santos assume a Coordenadoria Municipal de Defesa Civil de Rio Branco"
+   "Grupos de trabalho detalham monitoramento do Plano Nacional de Proteção e Defesa Civil",
+   "Coronel Argemiro Santos assume a Coordenadoria Municipal de Defesa Civil de Rio Branco",
+   "Reconhecida emergência na cidade sul-mato-grossense de Porto Murtinho, castigada por fortes chuvas"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-11-30T21:27:58+00:00",
+  "em": "2026-12-01T10:53:51+00:00",
   "lidos": 20,
-  "novos": 16,
+  "novos": 12,
   "exemplos": [
-   "Motorista embriagado foge após acidente, mas é preso na divisa do DF",
-   "Plano Piloto terá desligamento de energia nesta segunda (30/11)",
-   "Justiça confirma indenização a consumidor após abordagem abusiva"
+   "BRB firma acordo de confidencialidade com Caixa para avaliar parceria",
+   "Policias civis envolvidos na morte de vigilante no Gama são denunciados",
+   "Greve na BsBus deixa 210 mil passageiros sem ônibus em 8 regiões do DF"
   ]
  }
 }
