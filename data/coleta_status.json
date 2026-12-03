@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,19 +10,19 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 40,
-  "novos": 4,
+  "novos": 6,
   "exemplos": [
-   "Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis",
-   "Financing medical countermeasures during health emergencies: WHO convenes high-level roundtable in Bangkok",
-   "From readiness to response: The 4th Annual i-MCM-Net Global Partners Forum"
+   "WHO teams come together to strengthen One Health coordination",
+   "WHO releases Self-Care Wheel to bring evidence-based health guidance closer to people.",
+   "Ending violence against women means including women with disabilities"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 15,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Epidemiological Alert - Emergence of multiple carbapenemase-producing Enterobacterales in Latin America and the Caribbea",
    "Epidemiological Alert - Mpox in the Americas Region - 24 November 2026",
@@ -30,9 +30,9 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem",
    "PAHO calls for heightened vigilance against zoonotic influenza during the seasonal migration of wild birds",
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 2357,
   "novos": 0,
   "exemplos": [
@@ -90,9 +90,9 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
    "CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health",
    "Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda",
@@ -100,95 +100,119 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 15,
-  "novos": 10,
+  "novos": 9,
   "exemplos": [
-   "Ministério da Saúde debate estratégias para fortalecer a proteção de dados pessoais no SUS",
-   "Simpósio Internacional destaca avanços da Rede Nacional de Dados em Saúde e uso das informações por gestores, profission",
-   "2º Simpósio Transformação Digital no SUS acentua papel da saúde digital como política de estado e projeto ético para red"
+   "Alerta Lilás: Ministério da Saúde reforça atuação do SUS na prevenção ao feminicídio",
+   "Mais Médicos Especialistas supera meta de 2026 e alcança mais de 2 mil profissionais atendendo pelo SUS",
+   "Preparação do SUS para emergências climáticas é destaque em congresso de gestores de saúde em Goiás"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 8,
   "exemplos": [
-   "Na COP31, Fiocruz apresenta estratégias para antecipar riscos climáticos e proteger a saúde",
-   "Projeto da Fiocruz analisa trajetória do DataSUS e seu papel estratégico no SUS",
-   "Fiocruz contribui na ampliação da produção de antirretrovirais para o SUS"
+   "Oficina mapeia riscos socioambientais no território de Manguinhos (RJ)",
+   "IdeiaSUS Fiocruz destaca experiências que ampliam o acesso à prevenção e ao cuidado com HIV/Aids nos territórios",
+   "Fiocruz participa do 5º Fórum Aberto de Ciências da América Latina e do Caribe"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 1,
   "exemplos": [
+   "Vacinação contra HPV é ampliada para maiores de 45 com HIV",
    "Taxa de aids cai na maioria dos estados brasileiros",
-   "Aids: em 40 anos, Brasil registra queda em infecções, casos e mortes",
-   "Brasil terá campanha permanente para prevenir casos de engasgo"
+   "Aids: em 40 anos, Brasil registra queda em infecções, casos e mortes"
   ]
  },
  "ses-go": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
   "novos": 10,
   "exemplos": [
-   "Escala HEJ – Dezembro",
-   "Escala Hecad – Dezembro",
-   "Extrato do Convênio nº 03/2025 – SES/GO"
+   "Vigilância em Saúde marca presença no IV Congresso COSEMS Goiás",
+   "Aviso de Licitação do P.E. n.º 237/2026",
+   "Aviso de Licitação do P.E. n.º 236/2026"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 8,
   "exemplos": [
-   "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados",
-   "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul",
-   "Chacina em Natal pode estar ligada a guerra entre facções criminosas"
+   "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h",
+   "Mega-Sena sorteia prêmio de R$ 96 milhões nesta quinta-feira",
+   "RJ: vereador e policiais são presos por envolvimento com milícia"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20sarampo%20OR%20%22febre%20amarela%22%20OR%20%22raiva%20humana%22%20OR%20botulismo%20OR%20c%C3%B3lera%20OR%20mpox%20OR%20coqueluche%20OR%20difteria%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 512,
+  "novos": 26,
+  "exemplos": [
+   "Uberaba registra nova notificação de caso suspeito de mpox",
+   "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
+   "Mpox: Matias Barbosa confirma um caso e investiga outros três"
+  ]
  },
  "metropoles-busca": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20dengue%20OR%20chikungunya%20OR%20zika%20OR%20influenza%20OR%20%22gripe%20avi%C3%A1ria%22%20OR%20SRAG%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 51,
+  "novos": 1,
+  "exemplos": [
+   "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
+   "Divinópolis decreta emergência após 57 casos de sarna humana em escolas",
+   "Com avanço de Covid e sarna, Divinópolis cancela programação de Natal"
+  ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 26,
   "novos": 1,
   "exemplos": [
-   "Espanha aprova financiamento de Mounjaro, mas apenas para diabetes; entenda",
-   "Veja 3 exercícios fáceis para fortalecer os ossos durante o envelhecimento",
-   "Brasil registra queda inédita de casos, infecções e mortes por Aids"
+   "Hemorio faz campanha de doação de sangue no Rio nesta quinta-feira (3)",
+   "Brasil inicia produção para teste de soro inédito contra veneno de abelhas",
+   "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "lidos": 23,
-  "novos": 0,
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 24,
+  "novos": 1,
   "exemplos": [
-   "25-year-old dies after collapsing during Philadelphia Marathon, the second such death this month",
-   "I climbed a mountain to strengthen my bones. I came down free of my mother’s fear",
-   "After she awoke from a coma, she had a message for her children: You need the surgery next"
+   "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
+   "The CDC stays quiet on flu as an early season catches many Americans off-guard",
+   "25-year-old dies after collapsing during Philadelphia Marathon, the second such death in a month"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20health%20alert%20OR%20health%20advisory%20OR%20congenital%20OR%20suspected%20case%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 53,
+  "novos": 3,
+  "exemplos": [
+   "If you were born before 1989, you may be at higher risk of measles",
+   "6.8-magnitude earthquake strikes southern Mexico",
+   "When and where storms could slow your post-Thanksgiving travel"
+  ]
  },
  "inmet": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Read timed out. (read timeout=30)"
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 10,
+  "novos": 3,
+  "exemplos": [
+   "Previsão para quinta-feira (3), sexta-feira (4) e sábado (5)",
+   "Frente fria provoca mudanças no tempo, mas não deve configurar um episódio de ZCAS",
+   "Recorde no El Niño 1+2"
+  ]
  },
  "cemaden": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 8,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
    "Estado do Clima, Extremos de Clima e Desastres no Brasil",
@@ -196,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-02T09:00:32+00:00",
-  "lidos": 38,
-  "novos": 3,
+  "em": "2026-12-03T11:32:24+00:00",
+  "lidos": 30,
+  "novos": 2,
   "exemplos": [
+   "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
    "Reconhecida emergência na cidade sul-mato-grossense de Porto Murtinho, castigada por fortes chuvas",
-   "Novacap abre licitação de R$ 39 milhões para obras de drenagem em Arniqueira",
-   "Coronel Argemiro Santos assume a Coordenadoria Municipal de Defesa Civil de Rio Branco"
+   "Reconhecida emergência em 21 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-02T09:00:32+00:00",
+  "em": "2026-12-03T11:32:24+00:00",
   "lidos": 20,
-  "novos": 18,
+  "novos": 20,
   "exemplos": [
-   "Justiça determina retorno dos ônibus da BsBus sob pena de multa de R$ 100 mil por dia",
-   "Múcio Botelho diz que vai atuar em projetos para segurança pública",
-   "Novas regras preocupam, mas comércio espera Natal aquecido"
+   "Homem desaparecido há dois meses foi assaltado e morto; corpo é encontrado",
+   "Rodoviários encerram greve e ônibus voltam a circular nesta quinta-feira",
+   "Campanhas de solidariedade mobilizam voluntários no Natal"
   ]
  }
 }

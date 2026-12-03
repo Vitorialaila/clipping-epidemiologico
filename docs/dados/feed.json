@@ -1,5 +1,530 @@
 [
  {
+  "t": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
+  "u": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "DF",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta para chuva persistente e risco de alagamentos no estado de São Paulo",
+  "u": "https://capivari.sp.gov.br/portal/defesa-civil-alerta-para-chuva-persistente-e-risco-de-alagamentos-no-estado-de-sao-paulo-2/",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Capivari",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Prefeitura de Porto Ferreira investiga possível surto de sarna humana",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-2-edicao/video/prefeitura-de-porto-ferreira-investiga-possivel-surto-de-sarna-humana-15302177.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Mato Grosso do Sul registra mais de 100 surtos de sarna humana em pouco mais de um mês",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/02/mato-grosso-do-sul-registra-mais-de-100-surtos-de-sarna-humana-em-pouco-mais-de-um-mes.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Sobe para 59 número de cidades de MG que tiveram surto de sarna humana em 2026",
+  "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/02/sobe-para-59-numero-de-cidades-de-mg-que-tiveram-surto-de-sarna-humana-em-2026.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Guareí suspende aulas em escola de educação infantil após surto de casos de Covid-19",
+  "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/02/guarei-suspende-aulas-em-escola-de-educacao-infantil-apos-surto-de-casos-de-covid-19.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Bauru confirma caso de mpox em homem de cerca de 40 anos; outros cinco são descartados",
+  "u": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/bauru-confirma-caso-de-mpox-em-homem-de-cerca-de-40-anos-outros-cinco-sao-descartados-15300969.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos confirmados de Covid-19 sobem em novembro em Campinas e Piracicaba",
+  "u": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/casos-confirmados-de-covid-19-sobem-em-novembro-em-campinas-e-piracicaba-15302138.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mato Grosso confirma 3º caso de Mpox em uma semana",
+  "u": "https://g1.globo.com/google/amp/mt/mato-grosso/noticia/2026/12/02/mato-grosso-confirma-3o-caso-de-mpox-em-uma-semana.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Feira de Santana confirma caso de Mpox; veja sintomas e como se prevenir",
+  "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/02/casos-mpox-feira-de-santana.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Subiu pra 300 o número de casos de mpox no Ceará",
+  "u": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/subiu-pra-300-o-numero-de-casos-de-mpox-no-ceara-15302296.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Goiás confirma 12 casos de mpox em 2026; sete cidades têm diagnósticos",
+  "u": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/goias-confirma-12-casos-de-mpox-em-2026-sete-cidades-tem-diagnosticos-15301446.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022",
+  "u": "https://www.cnnbrasil.com.br/saude/mpox-no-brasil-2026-e-o-segundo-ano-com-mais-casos-desde-2022/",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de Ibatiba alerta para risco de chuvas intensas nesta quinta-feira (3)",
+  "u": "https://www.ibatiba.es.gov.br/noticia/ler/3261/defesa-civil-de-ibatiba-alerta-para-risco-de-chuvas-intensas-nesta-quinta-feira-3",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Cidade de MG pede ao MEC para antecipar o fim do ano letivo após aumento de casos de sarna humana",
+  "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/02/cidade-de-mg-pede-ao-mec-para-antecipar-o-fim-do-ano-letivo-apos-aumento-de-casos-de-sarna-humana.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 8.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Zika na gestação compromete crescimento infantil",
+  "u": "https://agencia.fiocruz.br/zika-na-gestacao-compromete-crescimento-infantil",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Zika"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "Zika na gestação compromete crescimento infantil",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "MPF recomenda criação de 'comissão da verdade da Covid' para apurar violação de direitos humanos na pandemia no Brasil",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/02/mpf-recomenda-criacao-de-comissao-para-apurar-violacoes-de-direitos-humanos-na-gestao-da-pandemia-de-covid-19-no-brasil.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Cidade na Bahia registra aumento de quase 300% nos casos de Covid-19 em novembro",
+  "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/02/aumento-casos-de-covid-19-na-ba.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "MS reativa centro de emergência após 33 mortes por chikungunya",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/02/ms-reativa-centro-de-emergencia-apos-33-mortes-por-chikungunya.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Chikungunya"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mortes por dengue disparam no Ceará",
+  "u": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/mortes-por-dengue-disparam-no-ceara-15302291.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Itumbiara registra mais de 2 mil casos de dengue em 2026",
+  "u": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/itumbiara-registra-mais-de-2-mil-casos-de-dengue-em-2026-15301502.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Resumão diário #2253: PF investiga diretor da Anvisa por suposto esquema com canetas emagrecedoras; MP mira esquema do PCC e prefeituras de SP; Dengue dispara no mundo; A última rodada do Brasileirão e mais",
+  "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/02/resumao-diario-2253-pf-investiga-diretor-da-anvisa-por-suposto-esquema-com-canetas-emagrecedoras-mp-mira-esquema-do-pcc-e-prefeituras-de-sp-dengue-dispara-no-mundo-a-ultima-rodada-do-brasileirao-e-mais.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "SC está entre os cinco estados que registraram crescimento dos casos de Covid-19",
+  "u": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/sc-esta-entre-os-cinco-estados-que-registraram-crescimento-dos-casos-de-covid-19-15299436.ghtml",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Recorde no El Niño 1+2",
+  "u": "https://portal.inmet.gov.br/noticias/recorde-no-el-niño-1-2",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ministério da Saúde amplia vacinação contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-amplia-vacinacao-contra-hpv-para-pessoas-acima-de-45-anos-que-vivem-com-hiv-ou-usam-prep",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 7.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Vacinação contra HPV é ampliada para maiores de 45 com HIV",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 7.0,
+  "se": "2026-48",
+  "r": "O Ministério da Saúde ampliou a vacinação contra o papilomavírus humano (HPV) para todos maiores de 45 anos que vivem com HIV, aids ou usem a profilaxia pré-exposição ao HIV (PrEP). Antes, o imunizante contra o HPV era ofertada para crianças de 9 a 14 anos…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "IdeiaSUS Fiocruz destaca experiências que ampliam o acesso à prevenção e ao cuidado com HIV/Aids nos territórios",
+  "u": "https://agencia.fiocruz.br/ideiasus-fiocruz-destaca-experiencias-que-ampliam-o-acesso-prevencao-e-ao-cuidado-com-hivaids-nos",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 6.5,
+  "se": "2026-48",
+  "r": "IdeiaSUS Fiocruz destaca experiências que ampliam o acesso à prevenção e ao cuidado com HIV/Aids nos territórios Para marcar o Dia Mundial de Prevenção e Controle do HIV/Aids (1º/12) e os 30 anos da lei que assegurou tratamento gratuito para HIV/Aids no…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ford alerts 700,000 SUV owners of carbon monoxide poisoning risk after 2 deaths",
+  "u": "https://www.cnn.com/2026/12/02/business/ford-suvs-carbon-monoxide-risk",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Intoxicações"
+  ],
+  "p": 6.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "quimico",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "New COVID-19 variants driving up cases in the US",
+  "u": "https://edition.cnn.com/2026/12/02/health/video/cncpm-new-covid-19-variant-rising-cases-united-states",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 4.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Defesa Civil mantém alerta até domingo (6) no estado de São Paulo com previsão de chuvas, ventos e granizo",
   "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/",
   "d": "2026-12-01",
@@ -38,6 +563,24 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
+ },
+ {
+  "t": "Bauru confirma primeiro caso de Mpox no ano e centro-oeste paulista chega a três registros da doença",
+  "u": "https://g1.globo.com/google/amp/sp/bauru-marilia/noticia/2026/12/01/bauru-confirma-primeiro-caso-de-mpox-no-ano-e-centro-oeste-paulista-chega-a-tres-registros-da-doenca.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
@@ -98,6 +641,78 @@
   "c": "monitoramento"
  },
  {
+  "t": "Casos de mpox na Paraíba aumentam quase 70% em cinco dias",
+  "u": "https://g1.globo.com/pb/paraiba/videos-jpb1/video/casos-de-mpox-na-paraiba-aumentam-quase-70-em-cinco-dias-15297270.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Novo caso de Mpox confirmado no PI: Sesapi confirma quinto paciente na cidade de Altos",
+  "u": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/novo-caso-de-mpox-confirmado-no-pi-sesapi-confirma-quinto-paciente-na-cidade-de-altos-15296951.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Painel El Niño: Boletim de novembro é divulgado",
+  "u": "https://portal.inmet.gov.br/noticias/painel-el-niño-boletim-de-novembro-é-divulgado",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Varginha tem aumento de casos de sarna humana; doença atinge 19 escolas",
+  "u": "https://g1.globo.com/google/amp/mg/sul-de-minas/noticia/2026/12/01/varginha-tem-aumento-de-casos-de-sarna-humana-doenca-atinge-19-escolas.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 8.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Sistema passa a monitorar fumaça e poluição em terras indígenas",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sistema-passa-a-monitorar-fumaca-e-poluicao-em-terras-indigenas",
   "d": "2026-12-01",
@@ -132,6 +747,78 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Jovem de 23 anos morre por complicações de Covid-19 em Adamantina",
+  "u": "https://g1.globo.com/google/amp/sp/presidente-prudente-e-regiao/noticia/2026/12/01/morte-covid-19-adamantina.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Covid-19: Uberaba registra 276 novos casos em apenas uma semana",
+  "u": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberaba/video/covid-19-uberaba-registra-276-novos-casos-em-apenas-uma-semana-15298009.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Novo sistema ajuda a localizar focos de maior risco da dengue",
+  "u": "https://g1.globo.com/pr/parana/videos-bom-dia-parana/video/novo-sistema-ajuda-a-localizar-focos-de-maior-risco-da-dengue-15296329.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "LIRAa aponta aumento de focos do mosquito da dengue em Governador Valadares",
+  "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/01/liraa-aponta-aumento-de-focos-do-mosquito-da-dengue-em-governador-valadares.ghtml",
+  "d": "2026-12-01",
+  "df": "01 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade",
@@ -1505,6 +2192,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Sob influência do El Niño safra gaúcha enfrenta excesso de chuva no Norte e estiagem no Sul",
+  "u": "https://portal.inmet.gov.br/noticias/sob-influência-do-el-niño-safra-gaúcha-enfrenta-excesso-de-chuva-no-norte-e-estiagem-no-sul",
+  "d": "2026-11-27",
+  "df": "27 nov 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-47",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Nav. ed. pt Giro Saude 27 de novembro",
