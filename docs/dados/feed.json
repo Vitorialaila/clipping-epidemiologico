@@ -1,5 +1,83 @@
 [
  {
+  "t": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548850-mpox-e-covid-19-infectologista-alerta-para-sintomas-transmissao-e-vacinacao.html",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Mpox",
+   "COVID-19"
+  ],
+  "p": 15.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Amazonas têm 31 casos confirmados de sarampo na tríplice fronteira; mais de 90% dos pacientes não eram vacinados",
+  "u": "https://g1.globo.com/google/amp/am/amazonas/noticia/2026/12/04/amazonas-tem-31-casos-confirmados-de-sarampo-na-triplice-fronteira-mais-de-90percent-dos-pacientes-nao-eram-vacinados.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "DF segue em aviso amarelo de tempestade nesta sexta-feira (4)",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549066-df-segue-em-aviso-amarelo-de-tempestade-nesta-sexta-feira-4.html",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/04/casos-de-mpox-em-criancas-como-diferenciar-sintomas-dos-de-catapora-herpes-e-doenca-mao-pe-boca.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "Doença mão-pé-boca"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Rio de Janeiro confirma segunda morte por mpox no Brasil em 2026",
   "u": "https://www.metropoles.com/brasil/rio-de-janeiro-confirma-segunda-morte-por-mpox-no-brasil-em-2026",
   "d": "2026-12-04",
@@ -16,6 +94,96 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "RJ registra 4 casos de Mpox em crianças de até 9 anos; sintomas podem ser confundidos com outras doenças",
+  "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/rj-registra-quase-30-casos-de-mpox-em-criancas-de-ate-9-anos-sintomas-podem-ser-confundidos-com-outras-doencas.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-48",
+  "r": "O Ministério da Saúde entregou nesta quinta-feira (3), em Manaus, a fábrica de oxigênio medicinal Gases da Amazônia, que amplia em 80% a oferta do insumo em relação à demanda média atual do estado. Dados do ministério indicam que, atualmente, o Amazonas…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Araras investiga 167 casos suspeitos de sarna humana em seis dias",
+  "u": "https://g1.globo.com/google/amp/sp/sao-carlos-regiao/videos-bom-dia-cidade/video/araras-investiga-167-casos-suspeitos-de-sarna-humana-em-seis-dias-15307400.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Sidrolândia suspende aulas presenciais da rede municipal após avanço de casos de sarna",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/sidrolandia-suspende-aulas-presenciais-da-rede-municipal-apos-avanco-de-casos-de-sarna.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Nav. ed. pt Giro Saude 04 de dezembro de 2026",
+  "u": "https://agencia.fiocruz.br/nav-ed-pt-giro-saude-04-de-dezembro-de-2026",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 5.0,
+  "se": "2026-48",
+  "r": "Nav. ed. pt Giro Saude 04 de dezembro de 2026 Tipo de caixa Duplo horizontal Título Giro Saúde: 4 de dezembro Imagem Chamada Novo episódio do podcast destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
@@ -78,6 +246,24 @@
   "c": "monitoramento"
  },
  {
+  "t": "Primeiro caso de mpox em Parnaíba acende alerta para período de férias",
+  "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS1PMTY0eXhGYWVjbE5QWEUzZXVyZzRWZFhQQ1pORXMteGlwYjVwblJydVRSVHQ5QlhHTUVRcTVBUTZ5YUtmc0l1eFo4NnI0VTFXRWZZYTJLMXJ2VWFqdzJ1YnhDdUtxMjhuM2ZHaXNHbWlmRFZXby1Gd0JaTmFSaWw5RUFmQWNDY3ZaMFV2UjJKWDhDWjJ0bWUwOXQ3cE9rTnVyTER5Tkw3dUNBcWhSN1NtXzZtdGxxQ0lFR2lvMXRITEZfRnByWUVZUVI3Zk4ycXgxdnV1bFFiQdIB6AFBVV95cUxOMDUteE81Tmo4bWxWNXlNazRCbEpveVc3ZDVUMl95X01heTF2LXFZOENMaHp3NjVNbFBCdW9FcFRiS2lOZ0k0eXEwZWJSTHUwX2xvRFVFazhxbFBrTjNIdjV0M3Ezem1jY19mZzMwakQ5Qk1SelVGUlFFMFlaa0dlaG9vbF9USjVnSEQwNXBXdHYyY3Q2dWczSGhtOV8yeUczT05TMnNLd2U3YXhMOVZfbGlRWkt5YVViS1M2V2JqbXhFUzFwWDAya2FSUmc3NUk0UjN3VkNUT1BaQkFldVU0WVZFQThuZ0dS?oc=5",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 13.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
   "u": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
   "d": "2026-12-03",
@@ -96,6 +282,96 @@
    "Distrito Federal"
   ],
   "c": "alerta"
+ },
+ {
+  "t": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade",
+  "u": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/03/mpox-em-alagoinhas.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: morador do CE de 25 anos é internado após caso confirmado no Piauí",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/03/mpox-caso-confirmado-piaui.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox na Paraíba: Número de casos confirmados chega a 42; João Pessoa tem aumento de 20% em quatro dias",
+  "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaEZET3h6cWVzM01jUVkyVE9OSkRMV1lVbzBsRnlKTDNVTk9ZQWtrXzF2Y0ZiSFBTWlBMMkMzVV83U1hGWHZqQVNLYnNXU2wxRnRUSE84aExEMU5hZlZlT1hxSktFRUQtbzFNOG9OTkN4dGhpc2RJQloxWVdaMTh0WGJnZXlIZDBiWVhCRHlQS2hlM2szTk12bVEwcWo2M01Td0t5c1hna19SaVpDYy1paWJtM2xLWU1JcGxEb1lNM0tSUDhoTzVnWmhfZ1VOUUhrVUlhSUtsOUpWMjNJR2JfdmRPa0VIeFhGNGhlRk1XdlZlTlBoSkHSAYQCQVVfeXFMUFRzVUpPTHRfbmdUNVBmd3ZMNkdWNmhXUTBpTWUzSnZSR3BTNmlfNXVwbnYyajRSRWUxb19HSDVITC1DWXMtRFRlNkZRWGdicE1NXzg5TGpBdlF1YXVtSWF5SURRSHp6dl9USUxKV2t4UTZsUDhBRUR2ZVhMRzJwUW1seTU3alMySlNScUZSQlBhdzEwSzQ2U2I2TXlOQmdmcW9kT2dRT08yYzFQRlUwV01kWmdoaGVuTG1VMUxrbTZmMVFJRWcxU053RU5kZ3Mya0o2WUk2TDI4d0ZTeWRkb2xTc2dnMVdwVnh0bkRST29WYUVNc3FHNW5ETnZQWFVGZ0xJUS0?oc=5",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Suspeita de mpox em criança é investigada em hospital de Teresina, diz FMS; PI tem cinco casos confirmados",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/03/suspeita-mpox-crianca-teresina-diz-fms.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Surto de sarna humana é investigado após 380 notificações no interior de SP",
+  "u": "https://g1.globo.com/google/amp/sp/sao-carlos-regiao/noticia/2026/12/03/surto-de-sarna-humana-e-investigado-apos-380-notificacoes-no-interior-de-sp.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "InfoGripe: SRAG apresenta nível de alerta com sinal de aumento no RJ, MG e PA",
@@ -132,6 +408,78 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Campo Grande confirma 12 casos de mpox; 8 suspeitos aguardam exame",
+  "u": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/03/campo-grande-confirma-12-casos-de-mpox-8-suspeitos-aguardam-exame.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Secretaria de Saúde do Estado confirma terceiro caso de Mpox no estado",
+  "u": "https://g1.globo.com/mt/mato-grosso/videos-bom-dia-mt/video/secretaria-de-saude-do-estado-confirma-terceiro-caso-de-mpox-no-estado-15303906.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Amazonas confirma mais duas infecções ao longo de novembro de Mpox",
+  "u": "https://g1.globo.com/am/amazonas/videos-jam-1-edicao/video/amazonas-confirma-mais-duas-infeccoes-ao-longo-de-novembro-de-mpox-15305547.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Caso de Mpox registrado em Parnaíba será contabilizado como positivo no Ceará",
+  "u": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/caso-de-mpox-registrado-em-parnaiba-sera-contabilizado-como-positivo-no-ceara-15305040.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Fiocruz e MS lançam sistema de monitoramento da qualidade do ar em territórios indígenas",
@@ -186,6 +534,60 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Saúde de SP aponta vínculo entre 20 casos suspeitos de leptospirose e corrida com lama em Atibaia; caso é investigado",
+  "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/03/saude-de-sp-aponta-vinculo-entre-20-casos-de-leptospirose-e-corrida-com-lama-em-atibaia-caso-e-investigado.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Esporotricose: Porto Alegre confirma 507 em humanos e mais de mil animais atendidos; doença tem gatos entre os principais afetados",
+  "u": "https://g1.globo.com/google/amp/rs/rio-grande-do-sul/noticia/2026/12/03/esporotricose-porto-alegre-humanos-animais-atendidos-doenca-gatos.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Micoses endêmicas"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "fungo",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Bebê de 1 ano e 6 meses morre por dengue em Sorocaba",
+  "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/03/morte-dengue-sorocaba.ghtml",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Covid-19 e gripe crescem nos EUA com avanço de nova variante",
