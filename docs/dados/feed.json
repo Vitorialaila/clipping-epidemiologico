@@ -1,5 +1,83 @@
 [
  {
+  "t": "Rio de Janeiro confirma segunda morte por mpox no Brasil em 2026",
+  "u": "https://www.metropoles.com/brasil/rio-de-janeiro-confirma-segunda-morte-por-mpox-no-brasil-em-2026",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Américas",
+  "a": [
+   "Zika",
+   "Dengue",
+   "Chikungunya"
+  ],
+  "p": 15.5,
+  "se": "2026-48",
+  "r": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been…",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "COVID-19",
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 14.5,
+  "se": "2026-48",
+  "r": "Os casos de covid-19 estão aumentando no país, com a maior incidência entre crianças menores de dois anos e a mortalidade mais elevada entre os idosos. Os dados estão no boletim Infogripe divulgado nesta quinta-feira (3) pela Fundação Oswaldo Cruz (Fiocruz)…",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta para possibilidade de chuvas intensas, ventos fortes e granizo",
+  "u": "https://www.treslagoas.ms.gov.br/defesa-civil-alerta-para-possibilidade-de-chuvas-intensas-ventos-fortes-e-granizo/",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Três Lagoas",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
   "u": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
   "d": "2026-12-03",
@@ -20,6 +98,152 @@
   "c": "alerta"
  },
  {
+  "t": "InfoGripe: SRAG apresenta nível de alerta com sinal de aumento no RJ, MG e PA",
+  "u": "https://agencia.fiocruz.br/infogripe-srag-apresenta-nivel-de-alerta-com-sinal-de-aumento-no-rj-mg-e-pa",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "InfoGripe: SRAG apresenta nível de alerta com sinal de aumento no RJ, MG e PA",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de Ibatiba alerta para risco de chuvas intensas nesta sexta-feira (4)",
+  "u": "https://www.ibatiba.es.gov.br/noticia/ler/3266/defesa-civil-de-ibatiba-alerta-para-risco-de-chuvas-intensas-nesta-sexta-feira-4",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Fiocruz e MS lançam sistema de monitoramento da qualidade do ar em territórios indígenas",
+  "u": "https://agencia.fiocruz.br/fiocruz-e-ms-lancam-sistema-de-monitoramento-da-qualidade-do-ar-em-territorios-indigenas",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "Fiocruz e MS lançam sistema de monitoramento da qualidade do ar em territórios indígenas",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Governo confirma relação de prova na lama com 20 suspeitas de leptospirose",
+  "u": "https://www.metropoles.com/sao-paulo/governo-confirma-relacao-de-prova-na-lama-com-20-suspeitas-de-leptospirose",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Chuvas ganham força na Região Norte e podem contribuir para reduzir condições favoráveis às queimadas",
+  "u": "https://portal.inmet.gov.br/noticias/chuvas-ganham-força-na-região-norte-e-podem-contribuir-para-reduzir-condições-favoráveis-às-queimadas",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19 e gripe crescem nos EUA com avanço de nova variante",
+  "u": "https://www.cnnbrasil.com.br/saude/covid-19-e-gripe-crescem-nos-eua-com-avanco-de-nova-variante/",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Américas",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "p": 7.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs - Penobscot County, Maine, 2023-2026",
+  "u": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "CDC",
+  "fn": "CDC | MMWR",
+  "e": "Internacional",
+  "a": [
+   "Hepatites virais",
+   "HIV/aids e IST"
+  ],
+  "p": 6.0,
+  "se": "2026-48",
+  "r": "This report describes community interventions during an outbreak of HIV infections among people who inject drugs in Maine.",
+  "i": "virus",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
+  "d": "2026-12-03",
+  "df": "03 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 5.5,
+  "se": "2026-48",
+  "r": "Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3). Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h07 em uma academia que funcionava no mesmo prédio, localizado no bairro Santa…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Defesa Civil alerta para chuva persistente e risco de alagamentos no estado de São Paulo",
   "u": "https://capivari.sp.gov.br/portal/defesa-civil-alerta-para-chuva-persistente-e-risco-de-alagamentos-no-estado-de-sao-paulo-2/",
   "d": "2026-12-02",
@@ -37,6 +261,25 @@
   "i": "desastre",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Reconhecida emergência na cidade tocantinense de Guaraí, atingida por alagamento",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-na-cidade-tocantinense-de-guarau-atingida-por-alagamento",
+  "d": "2026-12-02",
+  "df": "02 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "www.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Prefeitura de Porto Ferreira investiga possível surto de sarna humana",
@@ -15520,45 +15763,5 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
- },
- {
-  "t": "Communicable disease threats report, 29 August - 4 September, week 36",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-29-august-4-september-week-36",
-  "d": "2026-09-04",
-  "df": "04 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Influenza por novo subtipo",
-   "Febres hemorrágicas virais",
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 6.0,
-  "se": "2026-35",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 29 August - 4 September, and includes updates on Ebola, SARS-CoV-2 variant classification, West Nile virus, Crimean-Congo haemorrhagic fever, dengue, chikungunya, vibrio…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Communicable disease threats report, 29 August - 4 September 2026, week 36",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-29-august-4-september-2026-week-36",
-  "d": "2026-09-04",
-  "df": "04 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Influenza por novo subtipo",
-   "Febres hemorrágicas virais",
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 6.0,
-  "se": "2026-35",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 29 August - 4 September, and includes updates on Ebola, SARS-CoV-2 variant classification, West Nile virus, Crimean-Congo haemorrhagic fever, dengue, chikungunya, vibrio…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
  }
 ]

@@ -1,8 +1,8 @@
 {
  "nome": "Mpox no Brasil, 2026",
  "sigla": "MPOX",
- "descricao": "Casos de mpox notificados em 2026, por classificação final, segundo o Painel de Mpox do Ministério da Saúde (e-SUS Sinan). Notificações até 01/12/2026 (SE 48).",
- "atualizado_em": "2026-12-03T08:46:04.253998",
+ "descricao": "Casos de mpox notificados em 2026, por classificação final, segundo o Painel de Mpox do Ministério da Saúde (e-SUS Sinan). Notificações até 03/12/2026 (SE 48).",
+ "atualizado_em": "2026-12-04T04:58:17.858880",
  "fonte_dados": "Ministério da Saúde, Painel de Mpox (CNIE)",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -11,7 +11,7 @@
  "aba": "Mpox",
  "kpis": [
   {
-   "valor": "2.050",
+   "valor": "2.205",
    "rotulo": "casos confirmados em 2026"
   },
   {
@@ -19,12 +19,12 @@
    "rotulo": "casos prováveis"
   },
   {
-   "valor": "1.948",
+   "valor": "2.053",
    "rotulo": "casos suspeitos em investigação"
   },
   {
-   "valor": "81",
-   "rotulo": "confirmados no DF (7 prováveis)"
+   "valor": "95",
+   "rotulo": "confirmados no DF (6 prováveis)"
   },
   {
    "valor": "23",
@@ -2485,7 +2485,7 @@
      "mode": "lines",
      "name": "100 ou mais",
      "showlegend": true,
-     "text": "<b>Ceará</b><br>288 casos confirmados ou prováveis",
+     "text": "<b>Ceará</b><br>316 casos confirmados ou prováveis",
      "x": [
       -38.829,
       -38.442,
@@ -2967,19 +2967,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#6F8FBF",
+     "fillcolor": "#2B5A97",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "5 a 19",
-     "legendrank": 2,
+     "legendgroup": "20 a 99",
+     "legendrank": 3,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "5 a 19",
+     "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Goiás</b><br>17 casos confirmados ou prováveis",
+     "text": "<b>Goiás</b><br>20 casos confirmados ou prováveis",
      "x": [
       -48.653,
       -48.737,
@@ -3668,7 +3668,7 @@
      "mode": "lines",
      "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Maranhão</b><br>41 casos confirmados ou prováveis",
+     "text": "<b>Maranhão</b><br>42 casos confirmados ou prováveis",
      "x": [
       -45.67,
       -45.624,
@@ -4689,7 +4689,7 @@
      "mode": "lines",
      "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Minas Gerais</b><br>93 casos confirmados ou prováveis",
+     "text": "<b>Minas Gerais</b><br>98 casos confirmados ou prováveis",
      "x": [
       -42.896,
       -42.824,
@@ -5582,7 +5582,7 @@
      "mode": "lines",
      "name": "5 a 19",
      "showlegend": false,
-     "text": "<b>Mato Grosso do Sul</b><br>9 casos confirmados ou prováveis",
+     "text": "<b>Mato Grosso do Sul</b><br>14 casos confirmados ou prováveis",
      "x": [
       -52.274,
       -52.177,
@@ -6099,7 +6099,7 @@
      "mode": "lines",
      "name": "1 a 4",
      "showlegend": false,
-     "text": "<b>Mato Grosso</b><br>2 casos confirmados ou prováveis",
+     "text": "<b>Mato Grosso</b><br>3 casos confirmados ou prováveis",
      "x": [
       -58.568,
       -58.478,
@@ -6738,7 +6738,7 @@
      "mode": "lines",
      "name": "5 a 19",
      "showlegend": false,
-     "text": "<b>Pará</b><br>11 casos confirmados ou prováveis",
+     "text": "<b>Pará</b><br>12 casos confirmados ou prováveis",
      "x": [
       -45.556,
       -45.584,
@@ -7709,7 +7709,7 @@
      "mode": "lines",
      "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Paraíba</b><br>37 casos confirmados ou prováveis",
+     "text": "<b>Paraíba</b><br>47 casos confirmados ou prováveis",
      "x": [
       -36.121,
       -36.07,
@@ -8485,7 +8485,7 @@
      "mode": "lines",
      "name": "5 a 19",
      "showlegend": false,
-     "text": "<b>Piauí</b><br>5 casos confirmados ou prováveis",
+     "text": "<b>Piauí</b><br>6 casos confirmados ou prováveis",
      "x": [
       -40.572,
       -40.358,
@@ -9449,7 +9449,7 @@
      "mode": "lines",
      "name": "100 ou mais",
      "showlegend": false,
-     "text": "<b>Rio de Janeiro</b><br>636 casos confirmados ou prováveis",
+     "text": "<b>Rio de Janeiro</b><br>653 casos confirmados ou prováveis",
      "x": [
       -43.191,
       -43.266,
@@ -9778,7 +9778,7 @@
      "mode": "lines",
      "name": "5 a 19",
      "showlegend": false,
-     "text": "<b>Rio Grande do Norte</b><br>11 casos confirmados ou prováveis",
+     "text": "<b>Rio Grande do Norte</b><br>14 casos confirmados ou prováveis",
      "x": [
       -36.048,
       -35.938,
@@ -10570,7 +10570,7 @@
      "mode": "lines",
      "name": "1 a 4",
      "showlegend": false,
-     "text": "<b>Roraima</b><br>2 casos confirmados ou prováveis",
+     "text": "<b>Roraima</b><br>3 casos confirmados ou prováveis",
      "x": [
       -58.095,
       -58.199,
@@ -11073,7 +11073,7 @@
      "mode": "lines",
      "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Rio Grande do Sul</b><br>27 casos confirmados ou prováveis",
+     "text": "<b>Rio Grande do Sul</b><br>31 casos confirmados ou prováveis",
      "x": [
       -50.498,
       -50.562,
@@ -11990,7 +11990,7 @@
      "mode": "lines",
      "name": "20 a 99",
      "showlegend": false,
-     "text": "<b>Santa Catarina</b><br>32 casos confirmados ou prováveis",
+     "text": "<b>Santa Catarina</b><br>33 casos confirmados ou prováveis",
      "x": [
       -52.124,
       -52.144,
@@ -12756,7 +12756,7 @@
      "mode": "lines",
      "name": "100 ou mais",
      "showlegend": false,
-     "text": "<b>São Paulo</b><br>726 casos confirmados ou prováveis",
+     "text": "<b>São Paulo</b><br>787 casos confirmados ou prováveis",
      "x": [
       -44.768,
       -44.809,
@@ -14006,19 +14006,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#2B5A97",
+     "fillcolor": "#0A3570",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "20 a 99",
-     "legendrank": 3,
+     "legendgroup": "100 ou mais",
+     "legendrank": 4,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "20 a 99",
+     "name": "100 ou mais",
      "showlegend": false,
-     "text": "<b>Distrito Federal</b><br>88 casos confirmados ou prováveis",
+     "text": "<b>Distrito Federal</b><br>101 casos confirmados ou prováveis",
      "x": [
       -45.969,
       -45.903,
@@ -14836,37 +14836,9 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>RS</b> 27",
-      "x": -52.22131598817413,
-      "y": -30.42
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>PE</b> 20",
-      "x": -36.77420802586027,
-      "y": -8.37
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>PR</b> 24",
-      "x": -50.280724535622134,
-      "y": -24.59
+      "text": "<b>GO</b> 20",
+      "x": -48.77676615989434,
+      "y": -15.95
      },
      {
       "bgcolor": "rgba(255,255,255,.85)",
@@ -14892,62 +14864,6 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>DF</b> 88",
-      "x": -46.37043275872987,
-      "y": -15.79
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>MG</b> 93",
-      "x": -43.847663870412276,
-      "y": -18.58
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>CE</b> 288",
-      "x": -38.200542743485975,
-      "y": -5.32
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>SP</b> 726",
-      "x": -47.74825269004179,
-      "y": -22.54
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
       "text": "<b>RO</b> 20",
       "x": -61.5361549604237,
       "y": -10.83
@@ -14962,21 +14878,7 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>PB</b> 37",
-      "x": -35.648664983380115,
-      "y": -7.17
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>SC</b> 32",
+      "text": "<b>SC</b> 33",
       "x": -48.514786313799824,
       "y": -27.65
      },
@@ -14990,7 +14892,7 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>MA</b> 41",
+      "text": "<b>MA</b> 42",
       "x": -43.94469344303988,
       "y": -5.65
      },
@@ -15004,9 +14906,121 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>RJ</b> 636",
+      "text": "<b>PB</b> 47",
+      "x": -35.648664983380115,
+      "y": -7.17
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>PR</b> 24",
+      "x": -50.280724535622134,
+      "y": -24.59
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>SP</b> 787",
+      "x": -47.74825269004179,
+      "y": -22.54
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>CE</b> 316",
+      "x": -38.200542743485975,
+      "y": -5.32
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>DF</b> 101",
+      "x": -46.37043275872987,
+      "y": -15.79
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>RJ</b> 653",
       "x": -40.82034120443117,
       "y": -22.07
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>RS</b> 31",
+      "x": -52.22131598817413,
+      "y": -30.42
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>MG</b> 98",
+      "x": -43.847663870412276,
+      "y": -18.58
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>PE</b> 20",
+      "x": -36.77420802586027,
+      "y": -8.37
      }
     ],
     "font": {
@@ -15024,7 +15038,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Casos confirmados e prováveis por UF de residência</b><br><sup>notificados até 01/12/2026</sup>"
+     "text": "<b>Casos confirmados e prováveis por UF de residência</b><br><sup>notificados até 03/12/2026</sup>"
     },
     "margin": {
      "l": 10,
@@ -15078,15 +15092,15 @@
       17,
       20,
       22,
-      26,
-      27,
-      37,
+      30,
+      28,
       31,
-      81,
-      85,
-      284,
-      623,
-      709
+      47,
+      90,
+      95,
+      311,
+      638,
+      772
      ],
      "y": [
       "Rondônia",
@@ -15094,10 +15108,10 @@
       "Paraná",
       "Rio Grande do Sul",
       "Santa Catarina",
-      "Paraíba",
       "Maranhão",
-      "Distrito Federal",
+      "Paraíba",
       "Minas Gerais",
+      "Distrito Federal",
       "Ceará",
       "Rio de Janeiro",
       "São Paulo"
@@ -15116,15 +15130,15 @@
       "20",
       "22",
       "24",
-      "27",
-      "32",
-      "37",
-      "41",
-      "88",
-      "93",
-      "288",
-      "636",
-      "726"
+      "31",
+      "33",
+      "42",
+      "47",
+      "98",
+      "101",
+      "316",
+      "653",
+      "787"
      ],
      "textposition": "outside",
      "x": [
@@ -15133,13 +15147,13 @@
       2,
       1,
       5,
+      11,
       0,
-      10,
-      7,
       8,
-      4,
-      13,
-      17
+      6,
+      5,
+      15,
+      15
      ],
      "y": [
       "Rondônia",
@@ -15147,10 +15161,10 @@
       "Paraná",
       "Rio Grande do Sul",
       "Santa Catarina",
-      "Paraíba",
       "Maranhão",
-      "Distrito Federal",
+      "Paraíba",
       "Minas Gerais",
+      "Distrito Federal",
       "Ceará",
       "Rio de Janeiro",
       "São Paulo"
@@ -15936,7 +15950,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>UFs com mais casos</b><br><sup>confirmados e prováveis, notificados até 01/12/2026</sup>"
+     "text": "<b>UFs com mais casos</b><br><sup>confirmados e prováveis, notificados até 03/12/2026</sup>"
     },
     "margin": {
      "l": 10,
@@ -15957,7 +15971,7 @@
      "zeroline": false,
      "range": [
       0,
-      871.1999999999999
+      944.4
      ]
     },
     "yaxis": {
@@ -16093,7 +16107,7 @@
       14,
       14,
       33,
-      26,
+      27,
       17,
       15,
       15,
@@ -16104,8 +16118,8 @@
       13,
       13,
       18,
-      14,
-      11,
+      17,
+      12,
       4,
       8,
       14,
@@ -16124,15 +16138,15 @@
       10,
       29,
       31,
-      52,
+      53,
       55,
-      80,
+      82,
       123,
       221,
-      331,
-      391,
-      262,
-      4,
+      335,
+      396,
+      340,
+      64,
       0
      ],
      "type": "bar"
@@ -16279,7 +16293,7 @@
       1,
       1,
       0,
-      1,
+      0,
       1,
       0,
       0,
@@ -16288,11 +16302,11 @@
       0,
       0,
       3,
-      5,
+      6,
       8,
-      11,
-      17,
-      4,
+      10,
+      15,
+      7,
       0
      ],
      "type": "bar"
@@ -17076,7 +17090,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Casos confirmados e prováveis por semana de notificação, 2026</b><br><sup>semanas de segunda a domingo, como no painel do MS; notificados até 01/12/2026; a semana 49, em tom claro, está incompleta</sup>"
+     "text": "<b>Casos confirmados e prováveis por semana de notificação, 2026</b><br><sup>semanas de segunda a domingo, como no painel do MS; notificados até 03/12/2026; a semana 49, em tom claro, está incompleta</sup>"
     },
     "margin": {
      "l": 50,
