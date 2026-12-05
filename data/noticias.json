@@ -1,5 +1,32 @@
 [
  {
+  "id": "db85a69fce2d6c",
+  "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+  "url": "https://www.metropoles.com/distrito-federal/saude-investiga-surto-de-diarreia-apos-lanche-coletivo-em-escola-do-df",
+  "fonte_id": "metropoles-busca",
+  "fonte": "Metrópoles",
+  "sigla": "Metrópoles",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 13.0,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "DF",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "alerta",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · surto · DF e RIDE"
+ },
+ {
   "id": "62d2f458e7a1dd",
   "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
   "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
@@ -48,6 +75,79 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · casos de Mpox · Brasil"
+ },
+ {
+  "id": "5ca26b7ef82ed8",
+  "titulo": "Após surto de virose causado por parasita, abastecimento de água volta ao normal em Itapeva",
+  "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/05/apos-surto-de-virose-causado-por-parasita-abastecimento-de-agua-volta-ao-normal-em-itapeva.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "atencao",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · surto · Brasil"
+ },
+ {
+  "id": "a8398051a3a90d",
+  "titulo": "Presidente Epitácio emite alerta após casos de Covid-19 quase dobrarem em uma semana",
+  "url": "https://g1.globo.com/google/amp/sp/presidente-prudente-e-regiao/noticia/2026/12/05/presidente-epitacio-emite-alerta-apos-casos-de-covid-19-quase-dobrarem-em-uma-semana.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "emite alerta"
+  ],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · casos de Covid-19 · Brasil"
+ },
+ {
+  "id": "58b331aff9c489",
+  "titulo": "Prefeitura de Pirapora confirma caso de Mpox em paciente que esteve em Belo Horizonte",
+  "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/05/prefeitura-de-pirapora-confirma-caso-de-mpox-em-paciente-que-esteve-em-belo-horizonte.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
  },
  {
   "id": "725a3bf4ca39bc",
@@ -200,6 +300,167 @@
   "se": "2026-48",
   "descricao": "",
   "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4b1b476bbd12b9",
+  "titulo": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "O Projeto Mais Médicos Especialistas (PMM-E) bateu a marca de 2.036 profissionais em atuação em 730 estabelecimentos do Sistema Único de Saúde (SUS) localizadas em regiões historicamente desassistidas em 425 municípios dos 26 estados mais o Distrito Federal. O número foi alcançado após a terceira chamada pública do projeto e superou a meta de fechar o ano de 2026 com 2 mil médicos especialistas trabalhando em áreas estratégicas.",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0e679be9567618",
+  "titulo": "Médicos aprovados que recusarem Planaltina ou Brazlândia vão para o fim da fila",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549748-medicos-aprovados-que-recusarem-planaltina-ou-brazlandia-vao-para-o-fim-da-fila.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "bddd5f36e4a227",
+  "titulo": "Maratona tecnológica reúne mulheres no DF em busca de soluções inovadoras",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549805-maratona-tecnologica-reune-mulheres-no-df-em-busca-de-solucoes-inovadoras.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "1119492ebf5a84",
+  "titulo": "Mulheres são presas por cárcere privado em comunidade terapêutica de Valparaíso",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549792-mulheres-sao-presas-por-carcere-privado-em-comunidade-terapeutica-de-valparaiso.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "78ee5daad47597",
+  "titulo": "GDF recorre na Justiça da decisão de diminuir velocidade do Eixão",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549799-gdf-recorre-na-justica-da-decisao-de-diminuir-velocidade-do-eixao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2e480e791944f4",
+  "titulo": "Colisão entre dois veículos deixa uma mulher ferida em São Sebastião",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549757-colisao-entre-dois-veiculos-deixa-uma-mulher-ferida-em-sao-sebastiao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c7435220860f72",
+  "titulo": "PF testa tecnologia antidrones no Mané Garrincha para a Copa do Mundo",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549762-pf-testa-tecnologia-antidrones-no-mane-garrincha-para-a-copa-do-mundo.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T23:15:25+00:00",
   "municipios": [
    "Distrito Federal"
   ],

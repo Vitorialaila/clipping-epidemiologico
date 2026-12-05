@@ -1,5 +1,25 @@
 [
  {
+  "t": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+  "u": "https://www.metropoles.com/distrito-federal/saude-investiga-surto-de-diarreia-apos-lanche-coletivo-em-escola-do-df",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "DF",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 13.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "agua",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
   "t": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
   "d": "2026-12-05",
@@ -33,6 +53,60 @@
    "Saúde ambiental e clima"
   ],
   "p": 10.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Após surto de virose causado por parasita, abastecimento de água volta ao normal em Itapeva",
+  "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/05/apos-surto-de-virose-causado-por-parasita-abastecimento-de-agua-volta-ao-normal-em-itapeva.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Presidente Epitácio emite alerta após casos de Covid-19 quase dobrarem em uma semana",
+  "u": "https://g1.globo.com/google/amp/sp/presidente-prudente-e-regiao/noticia/2026/12/05/presidente-epitacio-emite-alerta-apos-casos-de-covid-19-quase-dobrarem-em-uma-semana.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Prefeitura de Pirapora confirma caso de Mpox em paciente que esteve em Belo Horizonte",
+  "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/05/prefeitura-de-pirapora-confirma-caso-de-mpox-em-paciente-que-esteve-em-belo-horizonte.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
   "se": "2026-48",
   "r": "",
   "i": "virus",
