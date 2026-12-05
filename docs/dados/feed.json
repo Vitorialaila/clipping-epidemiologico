@@ -1,5 +1,45 @@
 [
  {
+  "t": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+  "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "DF",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
+  "t": "Temporal alaga Poços de Caldas, produção de helicóptero encerrada e casos de Mpox: veja as mais lidas da semana no g1 Sul de Minas",
+  "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/05/top-3-as-mais-lidas-da-semana-em-dezembro.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548850-mpox-e-covid-19-infectologista-alerta-para-sintomas-transmissao-e-vacinacao.html",
   "d": "2026-12-04",
@@ -370,6 +410,24 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
+ },
+ {
+  "t": "Cidade do interior de SP registra primeira morte por Covid-19 em 2026 após disparada de casos",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/04/cidade-do-interior-de-sp-registra-primeira-morte-por-covid-19-em-2026-apos-disparada-de-casos.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Epidemiological Update  Arenavirus Hemorrhagic  Fevers in the Americas Region - 4 December 2026",

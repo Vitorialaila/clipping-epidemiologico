@@ -1,5 +1,55 @@
 [
  {
+  "id": "62d2f458e7a1dd",
+  "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+  "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 12.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · cinco casos · DF e RIDE"
+ },
+ {
+  "id": "6cdcd635df7a21",
+  "titulo": "Temporal alaga Poços de Caldas, produção de helicóptero encerrada e casos de Mpox: veja as mais lidas da semana no g1 Sul de Minas",
+  "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/05/top-3-as-mais-lidas-da-semana-em-dezembro.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Mpox",
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos de Mpox · Brasil"
+ },
+ {
   "id": "725a3bf4ca39bc",
   "titulo": "Sabine Platner, gerente executiva do Goethe-Zentrum Brasília, morre aos 62 anos",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549670-sabine-platner-gerente-executiva-do-goethe-zentrum-brasilia-morre-aos-62-anos.html",
@@ -12,6 +62,144 @@
   "se": "2026-48",
   "descricao": "",
   "coletado_em": "2026-12-05T07:42:09+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ccc79254dc6e34",
+  "titulo": "Embrapa avança em pesquisas para cultivar canola no Cerrado brasileiro",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549426-embrapa-avanca-em-pesquisas-para-cultivar-canola-no-cerrado-brasileiro.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "af257dc33dd5be",
+  "titulo": "Instituições do DF promovem campanhas de Natal para pessoas vulneráveis",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549476-instituicoes-do-df-promovem-campanhas-de-natal-para-pessoas-vulneraveis.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "357976070814ad",
+  "titulo": "Colisão entre veículos deixa homem preso às ferragens na BR 040",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549733-colisao-entre-veiculos-deixa-homem-preso-as-ferragens-na-br-040.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d78b41169103e8",
+  "titulo": "Homem é preso em flagrante após invadir quarto de criança na Candangolândia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549725-homem-e-preso-em-flagrante-apos-invadir-quarto-de-crianca-na-candangolandia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "32aa0fe7710503",
+  "titulo": "Brasília tem sábado chuvoso e temperaturas de até 28ºC",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549692-brasilia-tem-sabado-chuvoso-e-temperaturas-de-ate-28c.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "5c1e39f8710016",
+  "titulo": "Matriarcas de terreiro fazem da fé trincheira de resistência cultural",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7545013-matriarcas-de-terreiro-fazem-da-fe-trincheira-de-resistencia-cultural.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
   "municipios": [
    "Distrito Federal"
   ],
@@ -516,6 +704,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Saúde ambiental e clima · estudo, orientação ou relato retrospectivo · DF e RIDE"
+ },
+ {
+  "id": "1d79b911bac4d0",
+  "titulo": "Cidade do interior de SP registra primeira morte por Covid-19 em 2026 após disparada de casos",
+  "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/04/cidade-do-interior-de-sp-registra-primeira-morte-por-covid-19-em-2026-apos-disparada-de-casos.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-04",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · morte · Brasil"
  },
  {
   "id": "056ca11ec2aebf",
@@ -1823,6 +2034,27 @@
   "pontuacao": 0.0,
   "agravos": [],
   "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3bd9d6086c1c5f",
+  "titulo": "Partners strengthen collaboration for more resilient health product markets",
+  "url": "https://www.who.int/news/item/04-12-2026-partners-strengthen-collaboration-for-more-resilient-health-product-markets",
+  "fonte_id": "oms-noticias",
+  "fonte": "OMS | Notícias",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-04",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-05T17:12:24+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Internacional",
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": ""
