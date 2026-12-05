@@ -21,6 +21,45 @@
   "c": "monitoramento"
  },
  {
+  "t": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 14.5,
+  "se": "2026-48",
+  "r": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549519-vacinas-contra-covid-sarampo-e-outras-estarao-disponiveis-sabado-5-11.html",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Sarampo",
+   "COVID-19"
+  ],
+  "p": 13.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Amazonas têm 31 casos confirmados de sarampo na tríplice fronteira; mais de 90% dos pacientes não eram vacinados",
   "u": "https://g1.globo.com/google/amp/am/amazonas/noticia/2026/12/04/amazonas-tem-31-casos-confirmados-de-sarampo-na-triplice-fronteira-mais-de-90percent-dos-pacientes-nao-eram-vacinados.ghtml",
   "d": "2026-12-04",
@@ -35,6 +74,43 @@
   "se": "2026-48",
   "r": "",
   "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Rio de Janeiro registra segunda morte por mpox",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-48",
+  "r": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou nesta sexta-feira (4) um segundo óbito pelo vírus mpox no estado. É também a segunda morte registrada pela doença no país em 2026. Segundo a secretaria, a segunda vítima era um homem, na…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "São Paulo registra 1.871 casos de covid-19 desde o início do ano",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19",
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 11.0,
+  "se": "2026-48",
+  "r": "O estado de São Paulo registrou 1.871 casos de Síndrome Respiratória Aguda Grave (SRAG) causados pela covid-19 e 240 óbitos, de janeiro a 2 de dezembro deste ano. O resultado é quase 3 vezes menor que o registrado no ano passado: 5.174 casos e 864 mortes. Os…",
+  "i": "respiratorio",
   "m": [],
   "c": "alerta"
  },
@@ -78,6 +154,24 @@
   "c": "alerta"
  },
  {
+  "t": "Rio Preto cria sistema com estações climáticas para prever surtos de dengue",
+  "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/videos-tem-noticias-2-edicao/video/rio-preto-cria-sistema-com-estacoes-climaticas-para-prever-surtos-de-dengue-15309953.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 10.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Rio de Janeiro confirma segunda morte por mpox no Brasil em 2026",
   "u": "https://www.metropoles.com/brasil/rio-de-janeiro-confirma-segunda-morte-por-mpox-no-brasil-em-2026",
   "d": "2026-12-04",
@@ -112,6 +206,42 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta para risco de tempestades em Campo Grande até segunda-feira – CGNotícias",
+  "u": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/defesa-civil-alerta-para-risco-de-tempestades-em-campo-grande-ate-segunda-feira/",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campo Grande",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Dengue pode voltar a ter aumento de casos em MG em 2027, alerta secretário de saúde",
+  "u": "https://g1.globo.com/google/amp/mg/sul-de-minas/noticia/2026/12/04/dengue-sarna-humana-mpox-tuberculose-covid-19-secretario-comenta-cenario-da-saude-em-mg.ghtml",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 8.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
@@ -166,6 +296,97 @@
   "i": "saude",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Nova rodada de chuvas e tempestades atinge Sudeste, Centro-Oeste e Sul neste fim de semana",
+  "u": "https://portal.inmet.gov.br/noticias/nova-rodada-de-chuvas-e-tempestades-atinge-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Super El Niño: entenda os possíveis impactos na saúde dos brasilienses",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549521-super-el-nino-entenda-os-possiveis-impactos-na-saude-dos-brasilienses.html",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Epidemiological Update  Arenavirus Hemorrhagic  Fevers in the Americas Region - 4 December 2026",
+  "u": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Alertas e atualizações epidemiológicas",
+  "e": "Américas",
+  "a": [],
+  "p": 7.0,
+  "se": "2026-48",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "GiroSaúde destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos",
+  "u": "https://agencia.fiocruz.br/girosaude-destaca-tripla-reducao-de-hivaids-no-brasil-e-campanha-permanente-de-prevencao-de",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST",
+   "Zika"
+  ],
+  "p": 7.0,
+  "se": "2026-48",
+  "r": "GiroSaúde destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos O episódio do podcast Giro Saúde desta semana fala sobre o registro inédito de queda em infecções pelo HIV, casos de Aids e mortalidade no Brasil e sobre a…",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Fiocruz concede título de Pesquisador Emérito a Carlos Morel",
+  "u": "https://agencia.fiocruz.br/fiocruz-concede-titulo-de-pesquisador-emerito-carlos-morel",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Doença de Chagas aguda"
+  ],
+  "p": 6.0,
+  "se": "2026-48",
+  "r": "Fiocruz concede título de Pesquisador Emérito a Carlos Morel A Fiocruz realiza, na próxima sexta-feira (11/12), às 10h, a cerimônia de outorga do título de Pesquisador Emérito ao cientista Carlos Medicis Morel. A solenidade será realizada no auditório do…",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Nav. ed. pt Giro Saude 04 de dezembro de 2026",
@@ -247,7 +468,7 @@
  },
  {
   "t": "Primeiro caso de mpox em Parnaíba acende alerta para período de férias",
-  "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS1PMTY0eXhGYWVjbE5QWEUzZXVyZzRWZFhQQ1pORXMteGlwYjVwblJydVRSVHQ5QlhHTUVRcTVBUTZ5YUtmc0l1eFo4NnI0VTFXRWZZYTJLMXJ2VWFqdzJ1YnhDdUtxMjhuM2ZHaXNHbWlmRFZXby1Gd0JaTmFSaWw5RUFmQWNDY3ZaMFV2UjJKWDhDWjJ0bWUwOXQ3cE9rTnVyTER5Tkw3dUNBcWhSN1NtXzZtdGxxQ0lFR2lvMXRITEZfRnByWUVZUVI3Zk4ycXgxdnV1bFFiQdIB6AFBVV95cUxOMDUteE81Tmo4bWxWNXlNazRCbEpveVc3ZDVUMl95X01heTF2LXFZOENMaHp3NjVNbFBCdW9FcFRiS2lOZ0k0eXEwZWJSTHUwX2xvRFVFazhxbFBrTjNIdjV0M3Ezem1jY19mZzMwakQ5Qk1SelVGUlFFMFlaa0dlaG9vbF9USjVnSEQwNXBXdHYyY3Q2dWczSGhtOV8yeUczT05TMnNLd2U3YXhMOVZfbGlRWkt5YVViS1M2V2JqbXhFUzFwWDAya2FSUmc3NUk0UjN3VkNUT1BaQkFldVU0WVZFQThuZ0dS?oc=5",
+  "u": "https://g1.globo.com/pi/piaui/videos-pitv-2-edicao/video/primeiro-caso-de-mpox-em-parnaiba-acende-alerta-para-periodo-de-ferias-15306143.ghtml",
   "d": "2026-12-03",
   "df": "03 dez 2026",
   "f": "G1",
@@ -321,7 +542,7 @@
  },
  {
   "t": "Mpox na Paraíba: Número de casos confirmados chega a 42; João Pessoa tem aumento de 20% em quatro dias",
-  "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaEZET3h6cWVzM01jUVkyVE9OSkRMV1lVbzBsRnlKTDNVTk9ZQWtrXzF2Y0ZiSFBTWlBMMkMzVV83U1hGWHZqQVNLYnNXU2wxRnRUSE84aExEMU5hZlZlT1hxSktFRUQtbzFNOG9OTkN4dGhpc2RJQloxWVdaMTh0WGJnZXlIZDBiWVhCRHlQS2hlM2szTk12bVEwcWo2M01Td0t5c1hna19SaVpDYy1paWJtM2xLWU1JcGxEb1lNM0tSUDhoTzVnWmhfZ1VOUUhrVUlhSUtsOUpWMjNJR2JfdmRPa0VIeFhGNGhlRk1XdlZlTlBoSkHSAYQCQVVfeXFMUFRzVUpPTHRfbmdUNVBmd3ZMNkdWNmhXUTBpTWUzSnZSR3BTNmlfNXVwbnYyajRSRWUxb19HSDVITC1DWXMtRFRlNkZRWGdicE1NXzg5TGpBdlF1YXVtSWF5SURRSHp6dl9USUxKV2t4UTZsUDhBRUR2ZVhMRzJwUW1seTU3alMySlNScUZSQlBhdzEwSzQ2U2I2TXlOQmdmcW9kT2dRT08yYzFQRlUwV01kWmdoaGVuTG1VMUxrbTZmMVFJRWcxU053RU5kZ3Mya0o2WUk2TDI4d0ZTeWRkb2xTc2dnMVdwVnh0bkRST29WYUVNc3FHNW5ETnZQWFVGZ0xJUS0?oc=5",
+  "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/03/mpox-na-paraiba-numero-de-casos-confirmados-chega-a-42-joao-pessoa-tem-aumento-de-20percent-em-quatro-dias.ghtml",
   "d": "2026-12-03",
   "df": "03 dez 2026",
   "f": "G1",
@@ -1996,6 +2217,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Reconhecida emergência em quatro cidades sergipanas afetadas pela estiagem",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-quatro-cidades-sergipanas-afetadas-pela-estiagem",
+  "d": "2026-11-30",
+  "df": "30 nov 2026",
+  "f": "Defesa Civil",
+  "fn": "GOV.BR",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
@@ -15662,24 +15901,6 @@
   "i": "virus",
   "m": [],
   "c": "atencao"
- },
- {
-  "t": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
-  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619",
-  "d": "2026-10-08",
-  "df": "08 out 2026",
-  "f": "OMS",
-  "fn": "OMS | Disease Outbreak News",
-  "e": "Internacional",
-  "a": [
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 14.5,
-  "se": "2026-40",
-  "r": "On 5 October 2026, WHO was informed about a laboratory-confirmed imported case of Bundibugyo virus disease (BVD) in Kenya with travel history from the Democratic Republic of the Congo. The patient travelled from the Democratic Republic of the Congo to Kenya…",
-  "i": "virus",
-  "m": [],
-  "c": "alerta"
  },
  {
   "t": "InfoGripe alerta para a importância da vacinação contra Covid-19 e VSR",

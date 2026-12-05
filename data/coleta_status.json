@@ -1,16 +1,16 @@
 {
  "oms-don": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 30,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
    "Arboviral diseases (chikungunya, dengue, Zika) - Global",
-   "Influenza A(H5N1) - United States of America",
-   "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic"
+   "Influenza A(H5N1) - United States of America"
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,27 +20,27 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Epidemiological Update  Arenavirus Hemorrhagic  Fevers in the Americas Region - 4 December 2026",
    "Epidemiological Alert - Emergence of multiple carbapenemase-producing Enterobacterales in Latin America and the Caribbea",
-   "Epidemiological Alert - Mpox in the Americas Region - 24 November 2026",
-   "Epidemiological Alert:  Collection and consumption of wild mushrooms in the Americas Region - 17 November 2026"
+   "Epidemiological Alert - Mpox in the Americas Region - 24 November 2026"
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem",
-   "PAHO calls for heightened vigilance against zoonotic influenza during the seasonal migration of wild birds",
-   "Historic low in measles deaths, but immunization gaps threaten progress"
+   "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futura",
+   "New syphilis infections continue to rise in the Americas, reaching 3.6 million in 2025, according to PAHO estimates",
+   "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 2360,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,59 +100,53 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 15,
-  "novos": 1,
+  "novos": 6,
   "exemplos": [
-   "Ministério da Saúde certifica 12 estados e 104 municípios por avanços na eliminação da transmissão vertical de infecções",
-   "Padilha inaugura fábrica de oxigênio em Manaus (AM) e anuncia mobilização da Força Nacional do SUS no Pará",
-   "Inaep reúne Comitês de Ética em Pesquisa e apresenta avanços na avaliação ética de pesquisas com seres humanos"
+   "Programa Vivências no SUS amplia formação e chega a três estados com modalidade docente",
+   "População Yanomami ganha nova Unidade Básica de Saúde em Barcelos (AM)",
+   "Hackathon SUS anuncia startups vencedoras com projetos voltados ao cuidado oncológico"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 3,
   "exemplos": [
+   "Fiocruz concede título de Pesquisador Emérito a Carlos Morel",
    "Nav. ed. pt Giro Saude 04 de dezembro de 2026",
-   "Fiocruz debate políticas públicas de acessibilidade e direitos das pessoas com deficiência",
-   "Fiocruz debate produção e acesso a tecnologias em saúde no Reino Unido e na Suíça"
+   "GiroSaúde destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 2,
   "exemplos": [
-   "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
-   "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
-   "Santarém tem nova UBS para fortalecer assistência em meio a queimadas"
+   "Rio de Janeiro registra segunda morte por mpox",
+   "São Paulo registra 1.871 casos de covid-19 desde o início do ano",
+   "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus"
   ]
  },
  "ses-go": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 10,
-  "novos": 8,
-  "exemplos": [
-   "Experiência de Goiás com Centro de Comando da Saúde é compartilhada com auditores do TCU",
-   "Escala Cremic – Dezembro",
-   "Extrato do 1º Termo Aditivo ao Convênio n.º 010/2021 – SES/GO"
-  ]
+  "em": "2026-12-04T23:55:09+00:00",
+  "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 1,
   "exemplos": [
+   "Abin vê disputa por IA e terras raras como desafio para o Brasil",
    "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
-   "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
-   "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada"
+   "Em dez anos, população do país se tornou mais feminina, urbana e idosa"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 619,
-  "novos": 18,
+  "em": "2026-12-04T23:55:09+00:00",
+  "lidos": 632,
+  "novos": 2,
   "exemplos": [
    "Cidade no interior de SP intensifica medidas após 167 casos suspeitos de sarna humana em seis dias",
    "Araras investiga 167 casos suspeitos de sarna humana em seis dias",
@@ -160,27 +154,21 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 58,
-  "novos": 0,
-  "exemplos": [
-   "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
-   "Governo confirma relação de prova na lama com 20 suspeitas de leptospirose",
-   "Com avanço de Covid e sarna, Divinópolis cancela programação de Natal"
-  ]
+  "em": "2026-12-04T23:55:09+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20%22caso%20suspeito%22%20OR%20%22casos%20suspeitos%22%20OR%20%22%C3%B3bito%20suspeito%22%20OR%20%22suspeita%20de%20meningite%22%20OR%20%22suspeita%20de%20sarampo%22%20OR%20%22suspeita%20de%20raiv"
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
+   "Nature Medicine reúne 11 pesquisas mais promissoras até 2027",
    "Anvisa proíbe venda de body splash falsificado do influenciador Enaldinho",
-   "Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil",
-   "Uso da PrEP amplia a autonomia das mulheres na prevenção ao HIV"
+   "Sociedade imediatista favorece aumento da ansiedade, alerta médico a Kalil"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -190,27 +178,27 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 50,
-  "novos": 1,
+  "em": "2026-12-04T23:55:09+00:00",
+  "lidos": 53,
+  "novos": 0,
   "exemplos": [
    "Over 100 aftershocks felt after 5.0 earthquake strikes off the coast near Los Angeles",
    "6.8-magnitude earthquake strikes southern Mexico",
-   "Floodwaters create chaos for drivers in California"
+   "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market"
   ]
  },
  "inmet": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
-   "Chuvas ganham força na Região Norte e podem contribuir para reduzir condições favoráveis às queimadas",
-   "Previsão para quinta-feira (3), sexta-feira (4) e sábado (5)",
-   "Frente fria provoca mudanças no tempo, mas não deve configurar um episódio de ZCAS"
+   "Nova rodada de chuvas e tempestades atinge Sudeste, Centro-Oeste e Sul neste fim de semana",
+   "SISDAGRO apresenta novos mapas de previsão da favorabilidade meteorológica à ferrugem asiática da soja",
+   "Chuvas ganham força na Região Norte e podem contribuir para reduzir condições favoráveis às queimadas"
   ]
  },
  "cemaden": {
-  "em": "2026-12-04T16:59:19+00:00",
+  "em": "2026-12-04T23:55:09+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +208,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 25,
-  "novos": 0,
+  "em": "2026-12-04T23:55:09+00:00",
+  "lidos": 26,
+  "novos": 2,
   "exemplos": [
    "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
-   "Reconhecida emergência em sete cidades gaúchas afetadas por desastres",
-   "Defesa Civil renova alerta para chuvas persistentes em todo o Estado de São Paulo até terça-feira (1º)"
+   "Reconhecida emergência em quatro cidades sergipanas afetadas pela estiagem",
+   "Reconhecida emergência em 21 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-04T16:59:19+00:00",
-  "lidos": 20,
-  "novos": 18,
+  "em": "2026-12-04T23:55:09+00:00",
+  "lidos": 21,
+  "novos": 11,
   "exemplos": [
-   "Baixo aprendizado pressiona GDF a traçar novas rotas na educação",
-   "Guitarrista do Angra concilia metal e empreendedorismo no DF",
-   "Fios caídos sobre veículos: bombeiros explicam como evitar choque elétrico"
+   "Justiça aceita denúncia e torna réu PM que atirou contra colegas em van",
+   "Duas apostas no DF acertam quina na Mega-Sena; loteria acumula",
+   "Com doença em estágio avançado, livreiro Ivan Presença precisa de ajuda"
   ]
  }
 }
