@@ -1,0 +1,692 @@
+{
+ "titulo": "Clipping Epidemiológico",
+ "subtitulo": "Sala de Situação de Saúde - UnB | Residência de Vigilância em Saúde",
+ "instituicoes": [
+  "Sala de Situação de Saúde - UnB",
+  "Residência de Vigilância em Saúde"
+ ],
+ "rodape": "",
+ "se_codigo": "2026-48",
+ "se_numero": "48",
+ "se_ano": 2026,
+ "rotulo": "SE 48/2026",
+ "periodo": "29 de novembro a 5 de dezembro de 2026",
+ "data_geracao": "6 de dezembro de 2026",
+ "gerado_em": "2026-12-06T13:42:35+00:00",
+ "panorama": "",
+ "principal": {
+  "ancora": "n1",
+  "titulo": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+  "titulo_original": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+  "resumo": "Between 1 January and 30 September 2026, approximately 2.5 million dengue cases, including 859 185 confirmed cases, 10 884 severe cases, and 1503 deaths, were reported globally. Although cumulative global dengue activity in 2026 remains below the levels observed during the large epidemics of 2024 and 2025, outbreaks continue to be reported in several countries, particularly in Africa, Asia and the Americas. During the same period, 327 086 chikungunya cases, including 83 660 confirmed cases and 98 deaths, were reported from 38 countries and territories.",
+  "local": "",
+  "agravo": "Zika",
+  "escopo": "Américas",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "data": "2026-12-03",
+  "data_fmt": "03 dez 2026",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+  "dominio": "who.int",
+  "nota_ia": null,
+  "pontuacao": 15.5,
+  "n": 1,
+  "paises": [],
+  "uf": "",
+  "icone": "mosquito",
+  "visual": {
+   "tipo": "icone"
+  }
+ },
+ "secoes": [
+  {
+   "escopo": "DF",
+   "nome": "Distrito Federal",
+   "itens": [
+    {
+     "ancora": "n2",
+     "titulo": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
+     "titulo_original": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
+     "resumo": "Doenças infecciosas como a mpox e a covid-19 foram tema do CB.Saúde, parceria do Correio Braziliense com a TV Brasília. Às jornalistas Sibele Negromonte e Mila Ferreira, a infectologista Talita Resende, coordenadora do serviço de infecção hospitalar do Hospital Anchieta Ceilândia, ressaltou a importância da vacinação, além de falar sobre principais sintomas e transmissibilidade. Confira, a seguir, os principais pontos. Por que devemos ficar atentos aos novos casos de mpox? É importante termos atenção por causa da transmissibilidade.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-04",
+     "data_fmt": "04 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548850-mpox-e-covid-19-infectologista-alerta-para-sintomas-transmissao-e-vacinacao.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 15.0,
+     "n": 2,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n2.svg"
+     }
+    },
+    {
+     "ancora": "n4",
+     "titulo": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+     "titulo_original": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+     "resumo": "Os casos de covid-19 estão aumentando no país, com a maior incidência entre crianças menores de dois anos e a mortalidade mais elevada entre os idosos. Os dados estão no boletim Infogripe divulgado nesta quinta-feira (3) pela Fundação Oswaldo Cruz (Fiocruz). O aumento de casos graves da doença se concentra no Distrito Federal e em dez estados: No Rio de Janeiro, o aumento de SRAG continua sendo impulsionado pela covid-19, influenza A e metapneumovírus. Em Minas Gerais, o crescimento de SRAG tem sido impulsionado essencialmente pela covid-19.",
+     "local": "Brasil",
+     "agravo": "COVID-19",
+     "escopo": "DF",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-12-03",
+     "data_fmt": "03 dez 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 4,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "respiratorio",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n4.svg"
+     }
+    },
+    {
+     "ancora": "n6",
+     "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+     "titulo_original": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+     "resumo": "Alunos, responsáveis e funcionários da escola teriam passado mal após consumir alimentos de um lanche fornecido nessa sexta-feira (4/12) A Secretaria de Saúde do Distrito Federal (SES-DF) investiga um possível surto de intoxicação alimentar que atingiu dezenas de alunos e funcionários de uma escola particular em Vicente Pires (DF). O grupo teria passado mal após consumir salgados durante um lanche coletivo realizado na manhã dessa sexta-feira (4/12). Alguns apresentaram sintomas graves.",
+     "local": "Brasil",
+     "agravo": "Doenças transmitidas por alimentos e água",
+     "escopo": "DF",
+     "fonte": "Metrópoles",
+     "sigla": "Metrópoles",
+     "data": "2026-12-05",
+     "data_fmt": "05 dez 2026",
+     "url": "https://www.metropoles.com/distrito-federal/saude-investiga-surto-de-diarreia-apos-lanche-coletivo-em-escola-do-df",
+     "dominio": "metropoles.com",
+     "nota_ia": null,
+     "pontuacao": 13.0,
+     "n": 6,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "agua",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n6.svg"
+     }
+    },
+    {
+     "ancora": "n7",
+     "titulo": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
+     "titulo_original": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
+     "resumo": "Ação de vacinação contra o sarampo, tétano, Covid-19 e outras doenças será realizada em 30 locais de atendimento no DF neste sábado (5/12). Entre os endereços estão Água Quente, Sobradinho II, Planaltina, Samambaia, Guará e Ceilândia. A Secretaria de Saúde (SES) orienta que as pessoas levem um documento de identificação e, se for possível, a caderneta de vacinação. As equipes da Secretaria de Saúde estão preparadas para orientar sobre as vacinas indicadas para cada pessoa, de acordo com a faixa etária e os grupos prioritários. Fique por dentro das notÃcias que importam para vocÃª!",
+     "local": "",
+     "agravo": "Sarampo",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-04",
+     "data_fmt": "04 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549519-vacinas-contra-covid-sarampo-e-outras-estarao-disponiveis-sabado-5-11.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 13.0,
+     "n": 7,
+     "paises": [
+      "BRA",
+      "IRN"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n7.svg"
+     }
+    },
+    {
+     "ancora": "n8",
+     "titulo": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+     "titulo_original": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+     "resumo": "Chegamos ao final do ano. Dezembro é um mês dedicado a reflexões e uma oportunidade para fazer um balanço do que aconteceu em 2026. Iniciamos esta edição do Hoje é Dia falando da mobilização mais importante do mês. O Dezembro Vermelho começa no dia 1º, com o Dia Mundial de Combate à Aids. A campanha mundial de prevenção e controle da doença é celebrada com iluminação vermelha em monumentos de vários países do mundo.",
+     "local": "Brasil",
+     "agravo": "Saúde ambiental e clima",
+     "escopo": "DF",
+     "fonte": "Agência Brasil | Geral",
+     "sigla": "Agência Brasil",
+     "data": "2026-12-01",
+     "data_fmt": "01 dez 2026",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 13.0,
+     "n": 8,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "clima",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n8.svg"
+     }
+    },
+    {
+     "ancora": "n9",
+     "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+     "titulo_original": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+     "resumo": "Adicione o g1 como Fonte Preferida no Google O Distrito Federal registrou queda no ritmo de contágio da Mpox durante a 47ª semana epidemiológica, contabilizada de 22 a 28 de novembro, segundo balanaço divulgado pela Secretaria de Saúde. Foram contabilzados apenas cinco casos da doença, uma redução foi de 72% com relação a semana anterior (15 a 21), que registrou 18 casos. 🔎Semana epidemiológica é uma distribuição utilizada pela Vigilância Sanitária para acompanhamento de doenças no Brasil. A marcação considera calendário semanal de domingo a sábado.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-05",
+     "data_fmt": "05 dez 2026",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 9,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n9.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Brasil",
+   "nome": "Brasil",
+   "itens": [
+    {
+     "ancora": "n5",
+     "titulo": "Defesa Civil alerta para possibilidade de chuvas intensas, ventos fortes e granizo",
+     "titulo_original": "Defesa Civil alerta para possibilidade de chuvas intensas, ventos fortes e granizo",
+     "resumo": "A Defesa Civil alerta a população de Três Lagoas e região para a possibilidade de chuvas intensas, ventos fortes e queda de granizo em Mato Grosso do Sul. O aviso foi emitido pelo Instituto Nacional de Meteorologia (INMET) e teve início às 9h22 de quarta-feira (2), com validade até as 00h55 de quinta-feira (3). De acordo com o alerta, há previsão de chuva entre 30 e 60 milímetros por hora ou de 50 a 100 milímetros por dia, acompanhada de ventos intensos, que podem atingir velocidades entre 60 e 100 km/h, além da possibilidade de queda de granizo.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "Prefeitura Três Lagoas",
+     "sigla": "Defesa Civil",
+     "data": "2026-12-03",
+     "data_fmt": "03 dez 2026",
+     "url": "https://www.treslagoas.ms.gov.br/defesa-civil-alerta-para-possibilidade-de-chuvas-intensas-ventos-fortes-e-granizo/",
+     "dominio": "treslagoas.ms.gov.br",
+     "nota_ia": null,
+     "pontuacao": 13.5,
+     "n": 5,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "MS",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n5.svg"
+     }
+    },
+    {
+     "ancora": "n10",
+     "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+     "titulo_original": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+     "resumo": "Adicione o g1 como Fonte Preferida no Google Este sábado (28) foi de mobilização nacional contra a dengue em 11 estados brasileiros. Agentes de saúde percorreram casas, vistoriaram terrenos e orientaram moradores sobre como eliminar possíveis criadouros do Aedes aegypti, mosquito transmissor da dengue, zika e chikungunya. A preocupação das autoridades é com a possível intensificação do fenômeno climático El Niño, que pode favorecer condições para a proliferação do mosquito e aumentar o risco de transmissão das doenças nos próximos meses.",
+     "local": "Brasil",
+     "agravo": "Saúde ambiental e clima",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-11-29",
+     "data_fmt": "29 nov 2026",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 11.0,
+     "n": 10,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "BA",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n10.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Internacional",
+   "nome": "Internacional",
+   "itens": [
+    {
+     "ancora": "n3",
+     "titulo": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "titulo_original": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "resumo": "An additional 937 confirmed cases, including 531 confirmed deaths, have been reported in the Democratic Republic of the Congo since the previous Disease Outbreak News was published on 20 November 2026. As of 2 December, cumulative confirmed cases had reached 12 550, including 6209 confirmed deaths and 3512 recoveries. The crude case fatality ratio was 49.5%. A total of 1194 patients are in isolation or treatment centres. Confirmed cases have been identified in 69 of 178 health zones across eight provinces: Ituri, Nord Kivu, Haut-Uélé, Tshopo, Sud Kivu, Bas-Uélé, Sud-Ubangi and Nord-Ubangi.",
+     "local": "República do Congo",
+     "agravo": "Doença pelo vírus Ebola",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-12-04",
+     "data_fmt": "04 dez 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 3,
+     "paises": [
+      "COG"
+     ],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE48-2026/n3.svg"
+     }
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "ancora": "n1",
+   "titulo": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "titulo_original": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "resumo": "Between 1 January and 30 September 2026, approximately 2.5 million dengue cases, including 859 185 confirmed cases, 10 884 severe cases, and 1503 deaths, were reported globally. Although cumulative global dengue activity in 2026 remains below the levels observed during the large epidemics of 2024 and 2025, outbreaks continue to be reported in several countries, particularly in Africa, Asia and the Americas. During the same period, 327 086 chikungunya cases, including 83 660 confirmed cases and 98 deaths, were reported from 38 countries and territories.",
+   "local": "",
+   "agravo": "Zika",
+   "escopo": "Américas",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-03",
+   "data_fmt": "03 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 15.5,
+   "n": 1,
+   "paises": [],
+   "uf": "",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "icone"
+   }
+  },
+  {
+   "ancora": "n2",
+   "titulo": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
+   "titulo_original": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
+   "resumo": "Doenças infecciosas como a mpox e a covid-19 foram tema do CB.Saúde, parceria do Correio Braziliense com a TV Brasília. Às jornalistas Sibele Negromonte e Mila Ferreira, a infectologista Talita Resende, coordenadora do serviço de infecção hospitalar do Hospital Anchieta Ceilândia, ressaltou a importância da vacinação, além de falar sobre principais sintomas e transmissibilidade. Confira, a seguir, os principais pontos. Por que devemos ficar atentos aos novos casos de mpox? É importante termos atenção por causa da transmissibilidade.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-04",
+   "data_fmt": "04 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548850-mpox-e-covid-19-infectologista-alerta-para-sintomas-transmissao-e-vacinacao.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 15.0,
+   "n": 2,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n2.svg"
+   }
+  },
+  {
+   "ancora": "n3",
+   "titulo": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "titulo_original": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "resumo": "An additional 937 confirmed cases, including 531 confirmed deaths, have been reported in the Democratic Republic of the Congo since the previous Disease Outbreak News was published on 20 November 2026. As of 2 December, cumulative confirmed cases had reached 12 550, including 6209 confirmed deaths and 3512 recoveries. The crude case fatality ratio was 49.5%. A total of 1194 patients are in isolation or treatment centres. Confirmed cases have been identified in 69 of 178 health zones across eight provinces: Ituri, Nord Kivu, Haut-Uélé, Tshopo, Sud Kivu, Bas-Uélé, Sud-Ubangi and Nord-Ubangi.",
+   "local": "República do Congo",
+   "agravo": "Doença pelo vírus Ebola",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-04",
+   "data_fmt": "04 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 3,
+   "paises": [
+    "COG"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n3.svg"
+   }
+  },
+  {
+   "ancora": "n4",
+   "titulo": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+   "titulo_original": "Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
+   "resumo": "Os casos de covid-19 estão aumentando no país, com a maior incidência entre crianças menores de dois anos e a mortalidade mais elevada entre os idosos. Os dados estão no boletim Infogripe divulgado nesta quinta-feira (3) pela Fundação Oswaldo Cruz (Fiocruz). O aumento de casos graves da doença se concentra no Distrito Federal e em dez estados: No Rio de Janeiro, o aumento de SRAG continua sendo impulsionado pela covid-19, influenza A e metapneumovírus. Em Minas Gerais, o crescimento de SRAG tem sido impulsionado essencialmente pela covid-19.",
+   "local": "Brasil",
+   "agravo": "COVID-19",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-03",
+   "data_fmt": "03 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 4,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n4.svg"
+   }
+  },
+  {
+   "ancora": "n5",
+   "titulo": "Defesa Civil alerta para possibilidade de chuvas intensas, ventos fortes e granizo",
+   "titulo_original": "Defesa Civil alerta para possibilidade de chuvas intensas, ventos fortes e granizo",
+   "resumo": "A Defesa Civil alerta a população de Três Lagoas e região para a possibilidade de chuvas intensas, ventos fortes e queda de granizo em Mato Grosso do Sul. O aviso foi emitido pelo Instituto Nacional de Meteorologia (INMET) e teve início às 9h22 de quarta-feira (2), com validade até as 00h55 de quinta-feira (3). De acordo com o alerta, há previsão de chuva entre 30 e 60 milímetros por hora ou de 50 a 100 milímetros por dia, acompanhada de ventos intensos, que podem atingir velocidades entre 60 e 100 km/h, além da possibilidade de queda de granizo.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "Prefeitura Três Lagoas",
+   "sigla": "Defesa Civil",
+   "data": "2026-12-03",
+   "data_fmt": "03 dez 2026",
+   "url": "https://www.treslagoas.ms.gov.br/defesa-civil-alerta-para-possibilidade-de-chuvas-intensas-ventos-fortes-e-granizo/",
+   "dominio": "treslagoas.ms.gov.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 5,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "MS",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n5.svg"
+   }
+  },
+  {
+   "ancora": "n6",
+   "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+   "titulo_original": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
+   "resumo": "Alunos, responsáveis e funcionários da escola teriam passado mal após consumir alimentos de um lanche fornecido nessa sexta-feira (4/12) A Secretaria de Saúde do Distrito Federal (SES-DF) investiga um possível surto de intoxicação alimentar que atingiu dezenas de alunos e funcionários de uma escola particular em Vicente Pires (DF). O grupo teria passado mal após consumir salgados durante um lanche coletivo realizado na manhã dessa sexta-feira (4/12). Alguns apresentaram sintomas graves.",
+   "local": "Brasil",
+   "agravo": "Doenças transmitidas por alimentos e água",
+   "escopo": "DF",
+   "fonte": "Metrópoles",
+   "sigla": "Metrópoles",
+   "data": "2026-12-05",
+   "data_fmt": "05 dez 2026",
+   "url": "https://www.metropoles.com/distrito-federal/saude-investiga-surto-de-diarreia-apos-lanche-coletivo-em-escola-do-df",
+   "dominio": "metropoles.com",
+   "nota_ia": null,
+   "pontuacao": 13.0,
+   "n": 6,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "agua",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n6.svg"
+   }
+  },
+  {
+   "ancora": "n7",
+   "titulo": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
+   "titulo_original": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
+   "resumo": "Ação de vacinação contra o sarampo, tétano, Covid-19 e outras doenças será realizada em 30 locais de atendimento no DF neste sábado (5/12). Entre os endereços estão Água Quente, Sobradinho II, Planaltina, Samambaia, Guará e Ceilândia. A Secretaria de Saúde (SES) orienta que as pessoas levem um documento de identificação e, se for possível, a caderneta de vacinação. As equipes da Secretaria de Saúde estão preparadas para orientar sobre as vacinas indicadas para cada pessoa, de acordo com a faixa etária e os grupos prioritários. Fique por dentro das notÃcias que importam para vocÃª!",
+   "local": "",
+   "agravo": "Sarampo",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-04",
+   "data_fmt": "04 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549519-vacinas-contra-covid-sarampo-e-outras-estarao-disponiveis-sabado-5-11.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 13.0,
+   "n": 7,
+   "paises": [
+    "BRA",
+    "IRN"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n7.svg"
+   }
+  },
+  {
+   "ancora": "n8",
+   "titulo": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+   "titulo_original": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+   "resumo": "Chegamos ao final do ano. Dezembro é um mês dedicado a reflexões e uma oportunidade para fazer um balanço do que aconteceu em 2026. Iniciamos esta edição do Hoje é Dia falando da mobilização mais importante do mês. O Dezembro Vermelho começa no dia 1º, com o Dia Mundial de Combate à Aids. A campanha mundial de prevenção e controle da doença é celebrada com iluminação vermelha em monumentos de vários países do mundo.",
+   "local": "Brasil",
+   "agravo": "Saúde ambiental e clima",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Geral",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-01",
+   "data_fmt": "01 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 13.0,
+   "n": 8,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "clima",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n8.svg"
+   }
+  },
+  {
+   "ancora": "n9",
+   "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+   "titulo_original": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+   "resumo": "Adicione o g1 como Fonte Preferida no Google O Distrito Federal registrou queda no ritmo de contágio da Mpox durante a 47ª semana epidemiológica, contabilizada de 22 a 28 de novembro, segundo balanaço divulgado pela Secretaria de Saúde. Foram contabilzados apenas cinco casos da doença, uma redução foi de 72% com relação a semana anterior (15 a 21), que registrou 18 casos. 🔎Semana epidemiológica é uma distribuição utilizada pela Vigilância Sanitária para acompanhamento de doenças no Brasil. A marcação considera calendário semanal de domingo a sábado.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-05",
+   "data_fmt": "05 dez 2026",
+   "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 9,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n9.svg"
+   }
+  },
+  {
+   "ancora": "n10",
+   "titulo": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+   "titulo_original": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+   "resumo": "Adicione o g1 como Fonte Preferida no Google Este sábado (28) foi de mobilização nacional contra a dengue em 11 estados brasileiros. Agentes de saúde percorreram casas, vistoriaram terrenos e orientaram moradores sobre como eliminar possíveis criadouros do Aedes aegypti, mosquito transmissor da dengue, zika e chikungunya. A preocupação das autoridades é com a possível intensificação do fenômeno climático El Niño, que pode favorecer condições para a proliferação do mosquito e aumentar o risco de transmissão das doenças nos próximos meses.",
+   "local": "Brasil",
+   "agravo": "Saúde ambiental e clima",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-11-29",
+   "data_fmt": "29 nov 2026",
+   "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 11.0,
+   "n": 10,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "BA",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE48-2026/n10.svg"
+   }
+  }
+ ],
+ "outras": [
+  {
+   "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+   "fonte": "Agência Brasil",
+   "data_fmt": "29 nov 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Primeiro caso de mpox em Parnaíba acende alerta para período de férias",
+   "fonte": "G1",
+   "data_fmt": "03 dez 2026",
+   "url": "https://g1.globo.com/pi/piaui/videos-pitv-2-edicao/video/primeiro-caso-de-mpox-em-parnaiba-acende-alerta-para-periodo-de-ferias-15306143.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta para chuva persistente e risco de alagamentos no estado de São Paulo",
+   "fonte": "Defesa Civil",
+   "data_fmt": "02 dez 2026",
+   "url": "https://capivari.sp.gov.br/portal/defesa-civil-alerta-para-chuva-persistente-e-risco-de-alagamentos-no-estado-de-sao-paulo-2/",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil mantém alerta até domingo (6) no estado de São Paulo com previsão de chuvas, ventos e granizo",
+   "fonte": "Defesa Civil",
+   "data_fmt": "01 dez 2026",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades com granizo e vento que atuam nas proximidades de Getúlio Vargas",
+   "fonte": "Defesa Civil",
+   "data_fmt": "30 nov 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-granizo-e-vento-que-atuam-nas-proximidades-de-getulio-vargas",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Saúde confirma 96 casos de mpox no DF; número representa aumento de 35,2%",
+   "fonte": "Metrópoles",
+   "data_fmt": "03 dez 2026",
+   "url": "https://www.metropoles.com/distrito-federal/saude-confirma-96-casos-de-mpox-no-df-numero-representa-aumento-de-352",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Fiocruz participa de Dia D contra a dengue, Zika e chikungunya do Ministério da Saúde no Rio de Janeiro e em Rondônia",
+   "fonte": "Fiocruz",
+   "data_fmt": "30 nov 2026",
+   "url": "https://agencia.fiocruz.br/fiocruz-participa-de-dia-d-contra-dengue-zika-e-chikungunya-do-ministerio-da-saude-no-rio-de",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
+   "fonte": "Agência Brasil",
+   "data_fmt": "29 nov 2026",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Amazonas têm 31 casos confirmados de sarampo na tríplice fronteira; mais de 90% dos pacientes não eram vacinados",
+   "fonte": "G1",
+   "data_fmt": "04 dez 2026",
+   "url": "https://g1.globo.com/google/amp/am/amazonas/noticia/2026/12/04/amazonas-tem-31-casos-confirmados-de-sarampo-na-triplice-fronteira-mais-de-90percent-dos-pacientes-nao-eram-vacinados.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Rio de Janeiro registra segunda morte por mpox",
+   "fonte": "Agência Brasil",
+   "data_fmt": "04 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade",
+   "fonte": "G1",
+   "data_fmt": "03 dez 2026",
+   "url": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/03/mpox-em-alagoinhas.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Mpox: morador do CE de 25 anos é internado após caso confirmado no Piauí",
+   "fonte": "G1",
+   "data_fmt": "03 dez 2026",
+   "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/03/mpox-caso-confirmado-piaui.ghtml",
+   "escopo": "Brasil"
+  }
+ ],
+ "total_coletado": 463,
+ "fontes": [
+  "Africa CDC",
+  "Agência Brasil",
+  "Agência Fiocruz de Notícias",
+  "CDC",
+  "CNN",
+  "CNN Brasil",
+  "Cemaden",
+  "Correio Braziliense",
+  "Defesa Civil",
+  "Defesa Civil Nacional",
+  "ECDC",
+  "G1",
+  "INMET",
+  "Metrópoles",
+  "Ministério da Saúde",
+  "OMS",
+  "OPAS",
+  "SES-GO"
+ ],
+ "ia": false,
+ "contagem_escopo": {
+  "DF": 6,
+  "Brasil": 2,
+  "Américas": 1,
+  "Internacional": 1
+ },
+ "mapa": "edicoes/img/SE48-2026/mapa-semana.svg",
+ "mapa_escuro": "edicoes/img/SE48-2026/mapa-semana-escuro.svg",
+ "pdf": "edicoes/clipping-SE48-2026.pdf"
+}
