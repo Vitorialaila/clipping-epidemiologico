@@ -150,6 +150,29 @@
   "motivo": "Mpox (notificação imediata) · confirma · Brasil"
  },
  {
+  "id": "1a503cfff054c4",
+  "titulo": "Maranhão registra mais de 9 mil casos suspeitos de dengue em 2026",
+  "url": "https://g1.globo.com/ma/maranhao/videos-jmtv-2-edicao/video/maranhao-registra-mais-de-9-mil-casos-suspeitos-de-dengue-em-2026-15311896.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Dengue"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Dengue (notificação semanal) · 9 mil casos · Brasil"
+ },
+ {
   "id": "725a3bf4ca39bc",
   "titulo": "Sabine Platner, gerente executiva do Goethe-Zentrum Brasília, morre aos 62 anos",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549670-sabine-platner-gerente-executiva-do-goethe-zentrum-brasilia-morre-aos-62-anos.html",
@@ -461,6 +484,123 @@
   "se": "2026-48",
   "descricao": "",
   "coletado_em": "2026-12-05T23:15:25+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9a52818de37554",
+  "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médica assistente. Bolsonaro foi internado no dia 20 de novembro , após sentir fortes dores abdominais em sua casa, onde cumpre prisão domiciliar. Três dias depois, uma nova bateria de exames identificou uma pneumonia broncoaspirativa bilateral, motivo pelo qual seguiu internado.",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6ae31e9fe4a35f",
+  "titulo": "Um século de história e afeto: Luiza Dias Marques celebra 100 anos rodeada pela família",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549851-um-seculo-de-historia-e-afeto-luiza-dias-marques-celebra-100-anos-rodeada-pela-familia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "14ed494cb54964",
+  "titulo": "MPDFT pede investigação sobre abordagem policial a ambulante em Brazlândia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549854-mpdft-pede-investigacao-sobre-abordagem-policial-a-ambulante-em-brazlandia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [
+   "investigacao"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f97b4ae2f540ee",
+  "titulo": "Grupo é investigado por jogar ovos em pessoas em situação de rua durante live no TikTok",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549843-grupo-e-investigado-por-jogar-ovos-em-pessoas-em-situacao-de-rua-durante-live-no-tiktok.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e48709b501dc89",
+  "titulo": "TJDFT suspende expediente na segunda e na terça-feira por feriado forense",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549836-tjdft-suspende-expediente-na-segunda-e-na-terca-feira-por-feriado-forense.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-05",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
   "municipios": [
    "Distrito Federal"
   ],
@@ -1081,6 +1221,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "HIV/aids e IST (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "9151a058c2e02d",
+  "titulo": "Welcome to El Niño winter, where the temps are mild and snow is scarce",
+  "url": "https://www.cnn.com/2026/12/04/weather/super-el-nino-late-snow-climate",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-04",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-06T03:58:03+00:00",
+  "municipios": [],
+  "pontuacao": 4.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · internacional"
  },
  {
   "id": "6b06c728b5aa67",

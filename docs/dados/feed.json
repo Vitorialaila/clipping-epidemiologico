@@ -114,6 +114,24 @@
   "c": "alerta"
  },
  {
+  "t": "Maranhão registra mais de 9 mil casos suspeitos de dengue em 2026",
+  "u": "https://g1.globo.com/ma/maranhao/videos-jmtv-2-edicao/video/maranhao-registra-mais-de-9-mil-casos-suspeitos-de-dengue-em-2026-15311896.ghtml",
+  "d": "2026-12-05",
+  "df": "05 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Mpox e covid-19: infectologista alerta para sintomas, transmissão e vacinação",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7548850-mpox-e-covid-19-infectologista-alerta-para-sintomas-transmissao-e-vacinacao.html",
   "d": "2026-12-04",
@@ -571,6 +589,24 @@
   "se": "2026-48",
   "r": "Nav. ed. pt Giro Saude 04 de dezembro de 2026 Tipo de caixa Duplo horizontal Título Giro Saúde: 4 de dezembro Imagem Chamada Novo episódio do podcast destaca tripla redução de HIV/Aids no Brasil e campanha permanente de prevenção de engasgos",
   "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Welcome to El Niño winter, where the temps are mild and snow is scarce",
+  "u": "https://www.cnn.com/2026/12/04/weather/super-el-nino-late-snow-climate",
+  "d": "2026-12-04",
+  "df": "04 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 4.5,
+  "se": "2026-48",
+  "r": "",
+  "i": "clima",
   "m": [],
   "c": "monitoramento"
  },
