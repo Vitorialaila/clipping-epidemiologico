@@ -1,5 +1,25 @@
 [
  {
+  "t": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549947-secretaria-de-saude-investiga-surto-de-diarreia-apos-lanche-em-escola-de-vicente-pires.html",
+  "d": "2026-12-06",
+  "df": "06 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 13.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "agua",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
   "t": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
   "u": "https://www.metropoles.com/saude/surto-de-gripe-aviaria-e-o-maior-da-historia-diz-biomedica-virologista",
   "d": "2026-12-06",
@@ -15,6 +35,24 @@
   "se": "2026-49",
   "r": "",
   "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
+  "u": "https://g1.globo.com/google/amp/sp/santos-regiao/mais-saude/noticia/2026/12/06/mpox-praia-grande-divulga-orientacoes-apos-aumento-de-casos-da-doenca.ghtml",
+  "d": "2026-12-06",
+  "df": "06 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "alerta"
  },
@@ -35,6 +73,42 @@
   "i": "animal",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Cães e gatos também podem ser infectados pela doença de chagas",
+  "u": "https://g1.globo.com/google/amp/ap/amapa/videos-jornal-do-amapa-2-edicao/video/caes-e-gatos-tambem-podem-ser-infectados-pela-doenca-de-chagas-15312418.ghtml",
+  "d": "2026-12-06",
+  "df": "06 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doença de Chagas aguda"
+  ],
+  "p": 8.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Com 5,6 mil casos de dengue em 2026, Rio Preto é a 2ª cidade com mais registros da doença em SP",
+  "u": "https://g1.globo.com/google/amp/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/com-56-mil-casos-de-dengue-em-2026-rio-preto-e-a-2a-cidade-com-mais-registros-da-doenca-em-sp.ghtml",
+  "d": "2026-12-06",
+  "df": "06 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",

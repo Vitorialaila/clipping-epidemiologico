@@ -1,5 +1,32 @@
 [
  {
+  "id": "5457ba03b62c69",
+  "titulo": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549947-secretaria-de-saude-investiga-surto-de-diarreia-apos-lanche-em-escola-de-vicente-pires.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 13.0,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "DF",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "alerta",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · surto · DF e RIDE"
+ },
+ {
   "id": "0c188baa01caaf",
   "titulo": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
   "url": "https://www.metropoles.com/saude/surto-de-gripe-aviaria-e-o-maior-da-historia-diz-biomedica-virologista",
@@ -26,6 +53,31 @@
   "motivo": "Influenza por novo subtipo (notificação imediata) · Surto · Brasil"
  },
  {
+  "id": "600a2f74ff9f01",
+  "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
+  "url": "https://g1.globo.com/google/amp/sp/santos-regiao/mais-saude/noticia/2026/12/06/mpox-praia-grande-divulga-orientacoes-apos-aumento-de-casos-da-doenca.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "aumento de casos"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · aumento de casos · Brasil"
+ },
+ {
   "id": "ede8c59ce6d476",
   "titulo": "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
   "url": "https://www.metropoles.com/minas-gerais/mg-soma-16-mortes-e-tem-2o-ano-mais-letal-por-febre-maculosa-em-uma-decada",
@@ -47,6 +99,52 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Febre maculosa e riquetsioses (notificação imediata) · mortes · Brasil"
+ },
+ {
+  "id": "7122cb55a99e40",
+  "titulo": "Cães e gatos também podem ser infectados pela doença de chagas",
+  "url": "https://g1.globo.com/google/amp/ap/amapa/videos-jornal-do-amapa-2-edicao/video/caes-e-gatos-tambem-podem-ser-infectados-pela-doenca-de-chagas-15312418.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [],
+  "pontuacao": 8.5,
+  "agravos": [
+   "Doença de Chagas aguda"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Doença de Chagas aguda (notificação imediata) · infectados · Brasil"
+ },
+ {
+  "id": "3cbcb83ea18ce5",
+  "titulo": "Com 5,6 mil casos de dengue em 2026, Rio Preto é a 2ª cidade com mais registros da doença em SP",
+  "url": "https://g1.globo.com/google/amp/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/com-56-mil-casos-de-dengue-em-2026-rio-preto-e-a-2a-cidade-com-mais-registros-da-doenca-em-sp.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Dengue"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Dengue (notificação semanal) · 5,6 mil casos · Brasil"
  },
  {
   "id": "e92e66310ea19c",
@@ -153,6 +251,188 @@
   "se": "2026-49",
   "descricao": "",
   "coletado_em": "2026-12-06T13:27:04+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "479ac2580437a1",
+  "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "Uma aposta simples feita na Casa Lotérica Estrela da Manhã, na cidade de Brejo Santo (CE) , acertou as seis dezenas do Concurso 3.095 da Mega-Sena sorteadas neste domingo (6). O ganhador receberá o prêmio de R$ 128.180.747,88.",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e54435a9fb9cd4",
+  "titulo": "PMDF resgata duas crianças trancadas em carro durante festa em Samambaia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549934-pmdf-resgata-duas-criancas-trancadas-em-carro-durante-festa-em-samambaia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d7052796140efe",
+  "titulo": "Motociclista morre após colisão com veículo em Sobradinho neste domingo (6/12)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549948-motociclista-morre-apos-colisao-com-veiculo-em-sobradinho-neste-domingo-6-12.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "80b733a0b18395",
+  "titulo": "Motorista embriagado é preso após atropelar criança de 3 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549952-motorista-embriagado-e-preso-apos-atropelar-crianca-de-3-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "bc9ff949c7fd2b",
+  "titulo": "Sete pessoas são flagradas cortando árvores em área de conservação",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549943-sete-pessoas-sao-flagradas-cortando-arvores-em-area-de-conservacao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9e81493260ea23",
+  "titulo": "Foragido por dois homicídios é preso após fuga por telhados em Santa Maria",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549939-foragido-por-dois-homicidios-e-preso-apos-fuga-por-telhados-em-santa-maria.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6e5d2a8bb670c8",
+  "titulo": "Homem faz disparos no meio da rua e é preso pela PM no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549932-homem-faz-disparos-no-meio-da-rua-e-e-preso-pela-pm-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c402ea2a9cf1bc",
+  "titulo": "Ação da PM impede agressão com garrafa e termina com dois detidos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549899-acao-da-pm-impede-agressao-com-garrafa-e-termina-com-dois-detidos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-06T21:51:51+00:00",
   "municipios": [
    "Distrito Federal"
   ],

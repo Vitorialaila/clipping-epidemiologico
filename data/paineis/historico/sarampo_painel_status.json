@@ -1,19 +1,19 @@
 {
- "quando": "2026-12-06T10:42",
+ "quando": "2026-12-06T19:07",
  "ok": true,
  "motivo": "ok",
  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-exantematicas",
- "dados_ate": "2026-11-19",
- "casos": 78,
+ "dados_ate": "2026-12-01",
+ "casos": 77,
  "ufs": {
   "AM": 11,
-  "BA": 3,
+  "BA": 2,
   "PR": 3,
   "RJ": 3,
   "Sem informação": 16,
   "SP": 41,
   "TO": 1
  },
- "em_investigacao": 781,
- "atualizado": "2026-11-29"
+ "em_investigacao": 718,
+ "atualizado": "2026-12-06"
 }

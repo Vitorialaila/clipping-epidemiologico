@@ -1,8 +1,8 @@
 {
  "nome": "Sarampo no Brasil, 2026",
  "sigla": "SARAMPO_BR",
- "descricao": "Casos confirmados de sarampo no Brasil em 2026, segundo o Ministério da Saúde. Dados até 19/11/2026 (SE 46).",
- "atualizado_em": "2026-12-06T10:42:48.166682",
+ "descricao": "Casos confirmados de sarampo no Brasil em 2026, segundo o Ministério da Saúde. Dados até 01/12/2026 (SE 48).",
+ "atualizado_em": "2026-12-06T19:07:15.507496",
  "fonte_dados": "Ministério da Saúde, Painel de Exantemáticas (CNIE); Ministério da Saúde, Situação Epidemiológica do Sarampo; Ministério da Saúde, notícia de 06/10/2026",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -11,7 +11,7 @@
  "aba": "Sarampo Brasil",
  "kpis": [
   {
-   "valor": "78",
+   "valor": "77",
    "rotulo": "casos confirmados em 2026"
   },
   {
@@ -23,12 +23,12 @@
    "rotulo": "UFs com casos"
   },
   {
-   "valor": "781",
+   "valor": "718",
    "rotulo": "casos suspeitos em investigação"
   },
   {
-   "valor": "SE 46",
-   "rotulo": "dados até 19/11/2026"
+   "valor": "SE 48",
+   "rotulo": "dados até 01/12/2026"
   }
  ],
  "graficos": [
@@ -1704,7 +1704,7 @@
      "mode": "lines",
      "name": "1 a 4",
      "showlegend": true,
-     "text": "<b>Bahia</b><br>3 casos confirmados",
+     "text": "<b>Bahia</b><br>2 casos confirmados",
      "x": [
       -38.121,
       -38.068,
@@ -14864,20 +14864,6 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>BA</b> 3",
-      "x": -41.29578611030641,
-      "y": -13.44
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
       "text": "<b>PR</b> 3",
       "x": -50.280724535622134,
       "y": -24.59
@@ -14895,6 +14881,20 @@
       "text": "<b>RJ</b> 3",
       "x": -40.82034120443117,
       "y": -22.07
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>BA</b> 2",
+      "x": -41.29578611030641,
+      "y": -13.44
      },
      {
       "bgcolor": "rgba(255,255,255,.85)",
@@ -14926,7 +14926,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Casos confirmados por UF</b><br><sup>até 19/11/2026</sup>"
+     "text": "<b>Casos confirmados por UF</b><br><sup>até 01/12/2026</sup>"
     },
     "margin": {
      "l": 10,
@@ -14978,16 +14978,16 @@
      "orientation": "h",
      "text": [
       "1 (2%)",
-      "3 (5%)",
+      "2 (3%)",
       "3 (5%)",
       "3 (5%)",
       "11 (18%)",
-      "41 (66%)"
+      "41 (67%)"
      ],
      "textposition": "outside",
      "x": [
       1,
-      3,
+      2,
       3,
       3,
       11,
@@ -15782,7 +15782,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Distribuição por UF</b><br><sup>até 19/11/2026</sup>"
+     "text": "<b>Distribuição por UF</b><br><sup>até 01/12/2026</sup>"
     },
     "margin": {
      "l": 10,
@@ -15902,7 +15902,7 @@
       0,
       6,
       1,
-      13,
+      12,
       2,
       5,
       0,
@@ -16696,7 +16696,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Casos confirmados por semana de início do exantema, 2026</b><br><sup>dados até 19/11/2026</sup>"
+     "text": "<b>Casos confirmados por semana de início do exantema, 2026</b><br><sup>dados até 01/12/2026</sup>"
     },
     "margin": {
      "l": 50,
@@ -16882,6 +16882,51 @@
    },
    "em_investigacao": 781,
    "painel_atualizado_em": "2026-11-29",
+   "fonte": "Ministério da Saúde, Painel de Exantemáticas (CNIE)",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-exantematicas",
+   "captura": "painel",
+   "capturado_em": "2026-12-06"
+  },
+  {
+   "data_referencia": "2026-12-01",
+   "se": 48,
+   "casos": 77,
+   "obitos": null,
+   "ufs": {
+    "SP": 41,
+    "AM": 11,
+    "PR": 3,
+    "RJ": 3,
+    "BA": 2,
+    "TO": 1
+   },
+   "uf_ignorada": 16,
+   "curva_se": {
+    "6": 1,
+    "11": 1,
+    "13": 1,
+    "16": 1,
+    "21": 1,
+    "22": 3,
+    "24": 6,
+    "25": 2,
+    "26": 6,
+    "27": 4,
+    "28": 1,
+    "31": 6,
+    "32": 1,
+    "33": 12,
+    "34": 2,
+    "35": 5,
+    "37": 5,
+    "38": 2,
+    "39": 7,
+    "40": 7,
+    "42": 1,
+    "44": 2
+   },
+   "em_investigacao": 718,
+   "painel_atualizado_em": "2026-12-06",
    "fonte": "Ministério da Saúde, Painel de Exantemáticas (CNIE)",
    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-exantematicas",
    "captura": "painel",
