@@ -444,6 +444,121 @@
   "motivo": ""
  },
  {
+  "id": "a2480d718c5535",
+  "titulo": "Homem é preso por roubo, ameaça e tráfico de drogas em Santa Maria",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7550080-homem-e-preso-por-roubo-ameaca-e-trafico-de-drogas-em-santa-maria.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "41919130120a02",
+  "titulo": "Obituário: 47 funerais neste domingo (6/12); confira a lista",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7550063-obituario-47-funerais-neste-domingo-6-12-confira-a-lista.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "aa2528ef5d10f2",
+  "titulo": "Brasília recebe homenagem da Fifa em jogo da Copa do Brasil 2026",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7550004-brasilia-recebe-homenagem-da-fifa-em-jogo-da-copa-do-brasil-2026.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "1a9d8d01bf5bad",
+  "titulo": "Incêndio em agência do BRB no Guará mobiliza bombeiros; ninguém se feriu",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549983-incendio-em-agencia-do-brb-no-guara-mobiliza-bombeiros-ninguem-se-feriu.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "7f750bf1ebf112",
+  "titulo": "Correio promove fórum para debater o futuro do trabalho e formação profissional no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549986-correio-promove-forum-para-debater-o-futuro-do-trabalho-e-formacao-profissional-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-06",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "db85a69fce2d6c",
   "titulo": "Saúde investiga surto de diarreia após lanche coletivo em escola do DF",
   "url": "https://www.metropoles.com/distrito-federal/saude-investiga-surto-de-diarreia-apos-lanche-coletivo-em-escola-do-df",
@@ -1407,6 +1522,31 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Sarampo (notificação imediata) · 31 casos · Brasil"
+ },
+ {
+  "id": "684179092fa726",
+  "titulo": "DEFESA CIVIL ALERTA PARA CHUVAS INTENSAS EM JAHU",
+  "url": "https://jau.sp.gov.br/noticia/18224/defesa-civil-alerta-para-chuvas-intensas-em-jahu",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "jau.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-04",
+  "data_estimada": false,
+  "se": "2026-48",
+  "descricao": "",
+  "coletado_em": "2026-12-07T03:28:51+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "32ed13e0b45086",

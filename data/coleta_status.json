@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 2360,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,7 +120,7 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,13 +130,19 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-06T21:51:51+00:00",
-  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
+  "em": "2026-12-07T03:28:51+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Extrato da Portaria nº 3665/2026 – SES/GO",
+   "SES realiza Fórum das OSs da Saúde e apresenta avanços na gestão das unidades estaduais",
+   "Goiás conquista 20 certificações nacionais por avanços na prevenção da transmissão de infecções da mãe para o bebê"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
    "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
@@ -144,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-06T21:51:51+00:00",
-  "lidos": 581,
-  "novos": 3,
+  "em": "2026-12-07T03:28:51+00:00",
+  "lidos": 580,
+  "novos": 0,
   "exemplos": [
    "Maranhão registra mais de 9 mil casos suspeitos de dengue em 2026",
    "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre",
@@ -154,17 +160,17 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-06T21:51:51+00:00",
-  "lidos": 62,
+  "em": "2026-12-07T03:28:51+00:00",
+  "lidos": 61,
   "novos": 0,
   "exemplos": [
    "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
    "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
-   "Sobe para 25 o número de suspeitas de leptospirose ligadas a prova na lama"
+   "Governo confirma relação de prova na lama com 20 suspeitas de leptospirose"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -174,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -184,27 +190,15 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-06T21:51:51+00:00",
-  "lidos": 89,
-  "novos": 0,
-  "exemplos": [
-   "Tornado watches issued across several states",
-   "Arkansas governor declares state of emergency after tornado tears through Siloam Springs",
-   "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market"
-  ]
+  "em": "2026-12-07T03:28:51+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20bird%20flu%20OR%20H5N1%20OR%20mpox%20OR%20ebola%20OR%20dengue%20OR%20cholera%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
  },
  "inmet": {
-  "em": "2026-12-06T21:51:51+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Nova rodada de chuvas e tempestades atinge Sudeste, Centro-Oeste e Sul neste fim de semana",
-   "SISDAGRO apresenta novos mapas de previsão da favorabilidade meteorológica à ferrugem asiática da soja",
-   "Chuvas ganham força na Região Norte e podem contribuir para reduzir condições favoráveis às queimadas"
-  ]
+  "em": "2026-12-07T03:28:51+00:00",
+  "erro": "500 Server Error: Internal Server Error for url: https://portal.inmet.gov.br/noticias"
  },
  "cemaden": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,23 +208,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 23,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
    "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
-   "Reconhecida emergência em quatro cidades sergipanas afetadas pela estiagem",
+   "Reconhecida emergência em quatro cidades baianas afetadas por desastres",
    "Reconhecida emergência em 63 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-06T21:51:51+00:00",
+  "em": "2026-12-07T03:28:51+00:00",
   "lidos": 20,
-  "novos": 8,
+  "novos": 5,
   "exemplos": [
    "PMDF resgata duas crianças trancadas em carro durante festa em Samambaia",
    "Motociclista morre após colisão com veículo em Sobradinho neste domingo (6/12)",
-   "Motorista embriagado é preso após atropelar criança de 3 anos"
+   "Homem é preso por roubo, ameaça e tráfico de drogas em Santa Maria"
   ]
  }
 }
