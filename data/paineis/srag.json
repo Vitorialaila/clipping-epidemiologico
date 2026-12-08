@@ -1,8 +1,8 @@
 {
  "nome": "SRAG no Brasil e no Distrito Federal",
  "sigla": "SRAG",
- "descricao": "Casos de síndrome respiratória aguda grave por semana de início de sintomas, segundo o InfoGripe. Última semana: SE 47/2026 (22/11 a 28/11/2026).",
- "atualizado_em": "2026-12-07T12:31:35.746097",
+ "descricao": "Casos de síndrome respiratória aguda grave por semana de início de sintomas, segundo o InfoGripe. Última semana: SE 48/2026 (29/11 a 05/12/2026).",
+ "atualizado_em": "2026-12-08T01:42:08.919703",
  "fonte_dados": "InfoGripe",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -11,8 +11,8 @@
  "aba": "SRAG",
  "kpis": [
   {
-   "valor": "3.002",
-   "rotulo": "casos estimados no Brasil, SE 47; IC 95%: 2.717 a 3.344"
+   "valor": "3.176",
+   "rotulo": "casos estimados no Brasil, SE 48; IC 95%: 2.855 a 3.522"
   },
   {
    "valor": "Aumento",
@@ -24,11 +24,11 @@
   },
   {
    "valor": "102",
-   "rotulo": "casos estimados no DF, SE 47; longo prazo: aumento"
+   "rotulo": "casos estimados no DF, SE 48; longo prazo: aumento"
   },
   {
    "valor": "6",
-   "rotulo": "UFs em alerta ou risco (MG, MS, MT, PA, RJ, RR)"
+   "rotulo": "UFs em alerta ou risco (AL, MA, MG, MS, MT, RJ)"
   }
  ],
  "graficos": [
@@ -36,7 +36,6 @@
    "data": [
     {
      "customdata": [
-      "SE 49/2025",
       "SE 50/2025",
       "SE 51/2025",
       "SE 52/2025",
@@ -87,7 +86,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}<br>%{y:,.0f} notificados<extra></extra>",
      "marker": {
@@ -95,7 +95,6 @@
      },
      "name": "Notificados até a atualização",
      "x": [
-      "2025-11-30",
       "2025-12-07",
       "2025-12-14",
       "2025-12-21",
@@ -146,10 +145,10 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      3081.0,
       2866.0,
       2451.0,
       1977.0,
@@ -157,50 +156,51 @@
       2043.0,
       1810.0,
       1736.0,
-      1678.0,
+      1679.0,
       2116.0,
       2521.0,
       3152.0,
       3252.0,
-      4240.0,
-      4319.0,
+      4238.0,
+      4317.0,
       4439.0,
       4162.0,
-      4579.0,
-      5062.0,
-      5352.0,
-      5708.0,
+      4580.0,
+      5064.0,
+      5351.0,
+      5707.0,
       5571.0,
       5739.0,
-      6946.0,
-      6995.0,
-      6623.0,
-      6938.0,
-      6569.0,
-      6614.0,
-      5895.0,
-      5997.0,
-      5455.0,
-      4588.0,
+      6953.0,
+      7012.0,
+      6630.0,
+      6956.0,
+      6581.0,
+      6622.0,
+      5904.0,
+      6005.0,
+      5468.0,
+      4589.0,
       3988.0,
-      3469.0,
-      3279.0,
-      3343.0,
-      3385.0,
-      3129.0,
-      3037.0,
-      2769.0,
-      2747.0,
-      2873.0,
-      2771.0,
-      2614.0,
-      2605.0,
-      2641.0,
-      2400.0,
-      2435.0,
-      2434.0,
-      2047.0,
-      687.0
+      3467.0,
+      3281.0,
+      3351.0,
+      3389.0,
+      3138.0,
+      3035.0,
+      2774.0,
+      2758.0,
+      2883.0,
+      2792.0,
+      2647.0,
+      2626.0,
+      2673.0,
+      2461.0,
+      2548.0,
+      2680.0,
+      2584.0,
+      2120.0,
+      690.0
      ],
      "type": "bar"
     },
@@ -214,7 +214,6 @@
      "mode": "lines",
      "name": "IC 95% da estimativa",
      "x": [
-      "2026-09-06",
       "2026-09-13",
       "2026-09-20",
       "2026-09-27",
@@ -226,6 +225,8 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
+      "2026-11-29",
+      "2026-11-29",
       "2026-11-22",
       "2026-11-15",
       "2026-11-08",
@@ -236,44 +237,38 @@
       "2026-10-04",
       "2026-09-27",
       "2026-09-20",
-      "2026-09-13",
-      "2026-09-06"
+      "2026-09-13"
      ],
      "y": [
-      2782.0,
+      2771.0,
+      2907.0,
+      2832.0,
+      2702.0,
+      2699.0,
       2772.0,
-      2912.0,
-      2825.0,
-      2686.0,
-      2704.0,
-      2773.0,
-      2587.0,
-      2720.0,
-      2916.0,
-      3032.0,
-      3344.0,
-      2717.0,
-      2827.0,
-      2811.0,
-      2651.0,
-      2531.0,
-      2729.0,
-      2666.0,
-      2656.0,
-      2800.0,
-      2889.0,
-      2755.0,
-      2770.0
+      2594.0,
+      2745.0,
+      2988.0,
+      3107.0,
+      3175.0,
+      3522.0,
+      2855.0,
+      2966.0,
+      2995.0,
+      2913.0,
+      2690.0,
+      2550.0,
+      2735.0,
+      2669.0,
+      2676.0,
+      2809.0,
+      2891.0,
+      2760.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      [
-       "SE 49/2025",
-       3081.0,
-       3081.0
-      ],
       [
        "SE 50/2025",
        2866.0,
@@ -311,8 +306,8 @@
       ],
       [
        "SE 4/2026",
-       1678.0,
-       1678.0
+       1679.0,
+       1679.0
       ],
       [
        "SE 5/2026",
@@ -336,13 +331,13 @@
       ],
       [
        "SE 9/2026",
-       4240.0,
-       4240.0
+       4238.0,
+       4238.0
       ],
       [
        "SE 10/2026",
-       4319.0,
-       4319.0
+       4317.0,
+       4317.0
       ],
       [
        "SE 11/2026",
@@ -356,23 +351,23 @@
       ],
       [
        "SE 13/2026",
-       4579.0,
-       4579.0
+       4580.0,
+       4580.0
       ],
       [
        "SE 14/2026",
-       5062.0,
-       5062.0
+       5064.0,
+       5064.0
       ],
       [
        "SE 15/2026",
-       5352.0,
-       5352.0
+       5351.0,
+       5351.0
       ],
       [
        "SE 16/2026",
-       5708.0,
-       5708.0
+       5707.0,
+       5707.0
       ],
       [
        "SE 17/2026",
@@ -386,53 +381,53 @@
       ],
       [
        "SE 19/2026",
-       6946.0,
-       6946.0
+       6953.0,
+       6953.0
       ],
       [
        "SE 20/2026",
-       6995.0,
-       6995.0
+       7012.0,
+       7012.0
       ],
       [
        "SE 21/2026",
-       6623.0,
-       6623.0
+       6630.0,
+       6630.0
       ],
       [
        "SE 22/2026",
-       6938.0,
-       6938.0
+       6956.0,
+       6956.0
       ],
       [
        "SE 23/2026",
-       6569.0,
-       6569.0
+       6581.0,
+       6581.0
       ],
       [
        "SE 24/2026",
-       6614.0,
-       6614.0
+       6622.0,
+       6622.0
       ],
       [
        "SE 25/2026",
-       5895.0,
-       5895.0
+       5904.0,
+       5904.0
       ],
       [
        "SE 26/2026",
-       5997.0,
-       5997.0
+       6005.0,
+       6005.0
       ],
       [
        "SE 27/2026",
-       5455.0,
-       5455.0
+       5468.0,
+       5468.0
       ],
       [
        "SE 28/2026",
-       4588.0,
-       4588.0
+       4589.0,
+       4589.0
       ],
       [
        "SE 29/2026",
@@ -441,93 +436,98 @@
       ],
       [
        "SE 30/2026",
-       3469.0,
-       3469.0
+       3467.0,
+       3467.0
       ],
       [
        "SE 31/2026",
-       3279.0,
-       3279.0
+       3281.0,
+       3281.0
       ],
       [
        "SE 32/2026",
-       3343.0,
-       3343.0
+       3351.0,
+       3351.0
       ],
       [
        "SE 33/2026",
-       3385.0,
-       3385.0
+       3389.0,
+       3389.0
       ],
       [
        "SE 34/2026",
-       3129.0,
-       3129.0
+       3138.0,
+       3138.0
       ],
       [
        "SE 35/2026",
-       3037.0,
-       3037.0
+       3035.0,
+       3035.0
       ],
       [
        "SE 36/2026",
-       2770.0,
-       2782.0
+       2774.0,
+       2774.0
       ],
       [
        "SE 37/2026",
-       2755.0,
-       2772.0
+       2760.0,
+       2771.0
       ],
       [
        "SE 38/2026",
-       2889.0,
-       2912.0
+       2891.0,
+       2907.0
       ],
       [
        "SE 39/2026",
-       2800.0,
-       2825.0
+       2809.0,
+       2832.0
       ],
       [
        "SE 40/2026",
-       2656.0,
-       2686.0
+       2676.0,
+       2702.0
       ],
       [
        "SE 41/2026",
-       2666.0,
-       2704.0
+       2669.0,
+       2699.0
       ],
       [
        "SE 42/2026",
-       2729.0,
-       2773.0
+       2735.0,
+       2772.0
       ],
       [
        "SE 43/2026",
-       2531.0,
-       2587.0
+       2550.0,
+       2594.0
       ],
       [
        "SE 44/2026",
-       2651.0,
-       2720.0
+       2690.0,
+       2745.0
       ],
       [
        "SE 45/2026",
-       2811.0,
-       2916.0
+       2913.0,
+       2988.0
       ],
       [
        "SE 46/2026",
-       2827.0,
-       3032.0
+       2995.0,
+       3107.0
       ],
       [
        "SE 47/2026",
-       2717.0,
-       3344.0
+       2966.0,
+       3175.0
+      ],
+      [
+       "SE 48/2026",
+       2855.0,
+       3522.0
       ]
      ],
      "hovertemplate": "%{customdata[0]}<br><b>%{y:,.0f}</b> estimados<br>IC 95%: %{customdata[1]:,.0f} a %{customdata[2]:,.0f}<extra></extra>",
@@ -538,7 +538,6 @@
      "mode": "lines",
      "name": "Casos estimados (nowcasting)",
      "x": [
-      "2025-11-30",
       "2025-12-07",
       "2025-12-14",
       "2025-12-21",
@@ -589,10 +588,10 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      3081.0,
       2866.0,
       2451.0,
       1977.0,
@@ -600,50 +599,51 @@
       2043.0,
       1810.0,
       1736.0,
-      1678.0,
+      1679.0,
       2116.0,
       2521.0,
       3152.0,
       3252.0,
-      4240.0,
-      4319.0,
+      4238.0,
+      4317.0,
       4439.0,
       4162.0,
-      4579.0,
-      5062.0,
-      5352.0,
-      5708.0,
+      4580.0,
+      5064.0,
+      5351.0,
+      5707.0,
       5571.0,
       5739.0,
-      6946.0,
-      6995.0,
-      6623.0,
-      6938.0,
-      6569.0,
-      6614.0,
-      5895.0,
-      5997.0,
-      5455.0,
-      4588.0,
+      6953.0,
+      7012.0,
+      6630.0,
+      6956.0,
+      6581.0,
+      6622.0,
+      5904.0,
+      6005.0,
+      5468.0,
+      4589.0,
       3988.0,
-      3469.0,
-      3279.0,
-      3343.0,
-      3385.0,
-      3129.0,
-      3037.0,
-      2775.0,
-      2763.0,
-      2899.0,
-      2812.0,
-      2670.0,
+      3467.0,
+      3281.0,
+      3351.0,
+      3389.0,
+      3138.0,
+      3035.0,
+      2774.0,
+      2765.0,
+      2898.0,
+      2819.0,
+      2689.0,
       2683.0,
-      2749.0,
-      2558.0,
-      2683.0,
-      2860.0,
-      2923.0,
-      3002.0
+      2753.0,
+      2571.0,
+      2717.0,
+      2947.0,
+      3048.0,
+      3073.0,
+      3176.0
      ],
      "type": "scatter"
     }
@@ -1469,19 +1469,19 @@
    "data": [
     {
      "fill": "toself",
-     "fillcolor": "#CFE6D6",
+     "fillcolor": "#F1E3A6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Segurança",
-     "legendrank": 0,
+     "legendgroup": "Baixo risco",
+     "legendrank": 1,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Segurança",
+     "name": "Baixo risco",
      "showlegend": true,
-     "text": "<b>Acre</b><br>nível de atividade: segurança",
+     "text": "<b>Acre</b><br>nível de atividade: baixo risco",
      "x": [
       -71.612,
       -70.501,
@@ -1718,19 +1718,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#CFE6D6",
+     "fillcolor": "#E7AE3C",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Segurança",
-     "legendrank": 0,
+     "legendgroup": "Alerta",
+     "legendrank": 2,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Segurança",
-     "showlegend": false,
-     "text": "<b>Alagoas</b><br>nível de atividade: segurança",
+     "name": "Alerta",
+     "showlegend": true,
+     "text": "<b>Alagoas</b><br>nível de atividade: alerta",
      "x": [
       -34.479,
       -34.108,
@@ -1894,7 +1894,7 @@
      },
      "mode": "lines",
      "name": "Segurança",
-     "showlegend": false,
+     "showlegend": true,
      "text": "<b>Amazonas</b><br>nível de atividade: segurança",
      "x": [
       -65.343,
@@ -2787,7 +2787,7 @@
      },
      "mode": "lines",
      "name": "Baixo risco",
-     "showlegend": true,
+     "showlegend": false,
      "text": "<b>Amapá</b><br>nível de atividade: baixo risco",
      "x": [
       -49.73,
@@ -3906,19 +3906,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#CFE6D6",
+     "fillcolor": "#F1E3A6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Segurança",
-     "legendrank": 0,
+     "legendgroup": "Baixo risco",
+     "legendrank": 1,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Segurança",
+     "name": "Baixo risco",
      "showlegend": false,
-     "text": "<b>Ceará</b><br>nível de atividade: segurança",
+     "text": "<b>Ceará</b><br>nível de atividade: baixo risco",
      "x": [
       -38.829,
       -38.442,
@@ -5089,19 +5089,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#CFE6D6",
+     "fillcolor": "#E7AE3C",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Segurança",
-     "legendrank": 0,
+     "legendgroup": "Alerta",
+     "legendrank": 2,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Segurança",
+     "name": "Alerta",
      "showlegend": false,
-     "text": "<b>Maranhão</b><br>nível de atividade: segurança",
+     "text": "<b>Maranhão</b><br>nível de atividade: alerta",
      "x": [
       -45.67,
       -45.624,
@@ -6121,7 +6121,7 @@
      },
      "mode": "lines",
      "name": "Alerta",
-     "showlegend": true,
+     "showlegend": false,
      "text": "<b>Minas Gerais</b><br>nível de atividade: alerta",
      "x": [
       -42.896,
@@ -7520,19 +7520,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#D4602A",
+     "fillcolor": "#E7AE3C",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Risco",
-     "legendrank": 3,
+     "legendgroup": "Alerta",
+     "legendrank": 2,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Risco",
-     "showlegend": true,
-     "text": "<b>Mato Grosso</b><br>nível de atividade: risco",
+     "name": "Alerta",
+     "showlegend": false,
+     "text": "<b>Mato Grosso</b><br>nível de atividade: alerta",
      "x": [
       -58.568,
       -58.478,
@@ -8159,19 +8159,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#E7AE3C",
+     "fillcolor": "#CFE6D6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Alerta",
-     "legendrank": 2,
+     "legendgroup": "Segurança",
+     "legendrank": 0,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Alerta",
+     "name": "Segurança",
      "showlegend": false,
-     "text": "<b>Pará</b><br>nível de atividade: alerta",
+     "text": "<b>Pará</b><br>nível de atividade: segurança",
      "x": [
       -45.556,
       -45.584,
@@ -10401,19 +10401,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#CFE6D6",
+     "fillcolor": "#F1E3A6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Segurança",
-     "legendrank": 0,
+     "legendgroup": "Baixo risco",
+     "legendrank": 1,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Segurança",
+     "name": "Baixo risco",
      "showlegend": false,
-     "text": "<b>Paraná</b><br>nível de atividade: segurança",
+     "text": "<b>Paraná</b><br>nível de atividade: baixo risco",
      "x": [
       -50.577,
       -50.397,
@@ -11199,19 +11199,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#E3E6EB",
+     "fillcolor": "#F1E3A6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Sem classificação",
-     "legendrank": 5,
+     "legendgroup": "Baixo risco",
+     "legendrank": 1,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Sem classificação",
-     "showlegend": true,
-     "text": "<b>Rio Grande do Norte</b><br>nível de atividade: sem classificação",
+     "name": "Baixo risco",
+     "showlegend": false,
+     "text": "<b>Rio Grande do Norte</b><br>nível de atividade: baixo risco",
      "x": [
       -36.048,
       -35.938,
@@ -11991,19 +11991,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#E7AE3C",
+     "fillcolor": "#E3E6EB",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Alerta",
-     "legendrank": 2,
+     "legendgroup": "Sem classificação",
+     "legendrank": 5,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Alerta",
-     "showlegend": false,
-     "text": "<b>Roraima</b><br>nível de atividade: alerta",
+     "name": "Sem classificação",
+     "showlegend": true,
+     "text": "<b>Roraima</b><br>nível de atividade: sem classificação",
      "x": [
       -58.095,
       -58.199,
@@ -14842,19 +14842,19 @@
     },
     {
      "fill": "toself",
-     "fillcolor": "#F1E3A6",
+     "fillcolor": "#CFE6D6",
      "hoverinfo": "text",
      "hoveron": "fills",
-     "legendgroup": "Baixo risco",
-     "legendrank": 1,
+     "legendgroup": "Segurança",
+     "legendrank": 0,
      "line": {
       "color": "#FFFFFF",
       "width": 0.8
      },
      "mode": "lines",
-     "name": "Baixo risco",
+     "name": "Segurança",
      "showlegend": false,
-     "text": "<b>Tocantins</b><br>nível de atividade: baixo risco",
+     "text": "<b>Tocantins</b><br>nível de atividade: segurança",
      "x": [
       -45.575,
       -45.67,
@@ -16269,6 +16269,34 @@
        "size": 11
       },
       "showarrow": false,
+      "text": "<b>AL</b>",
+      "x": -35.600150197066306,
+      "y": -9.65
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
+      "text": "<b>MA</b>",
+      "x": -43.94469344303988,
+      "y": -5.65
+     },
+     {
+      "bgcolor": "rgba(255,255,255,.85)",
+      "bordercolor": "#0A3570",
+      "borderpad": 2,
+      "borderwidth": 1,
+      "font": {
+       "color": "#0A3570",
+       "size": 11
+      },
+      "showarrow": false,
       "text": "<b>MG</b>",
       "x": -43.847663870412276,
       "y": -18.58
@@ -16311,37 +16339,9 @@
        "size": 11
       },
       "showarrow": false,
-      "text": "<b>PA</b>",
-      "x": -50.47478368087734,
-      "y": -3.71
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
       "text": "<b>RJ</b>",
       "x": -40.82034120443117,
       "y": -22.07
-     },
-     {
-      "bgcolor": "rgba(255,255,255,.85)",
-      "bordercolor": "#0A3570",
-      "borderpad": 2,
-      "borderwidth": 1,
-      "font": {
-       "color": "#0A3570",
-       "size": 11
-      },
-      "showarrow": false,
-      "text": "<b>RR</b>",
-      "x": -59.391801405353746,
-      "y": 1.85
      }
     ],
     "font": {
@@ -16359,7 +16359,7 @@
       "size": 15,
       "color": "#0A3570"
      },
-     "text": "<b>Nível de atividade de SRAG por UF</b><br><sup>SE 47/2026, segundo o InfoGripe</sup>"
+     "text": "<b>Nível de atividade de SRAG por UF</b><br><sup>SE 48/2026, segundo o InfoGripe</sup>"
     },
     "margin": {
      "l": 10,
@@ -16404,7 +16404,6 @@
    "data": [
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -16429,7 +16428,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}<br>%{y:,.0f} notificados<extra></extra>",
      "marker": {
@@ -16437,7 +16437,6 @@
      },
      "name": "Notificados até a atualização",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -16462,10 +16461,10 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      238.0,
       209.0,
       184.0,
       164.0,
@@ -16485,12 +16484,13 @@
       71.0,
       77.0,
       73.0,
-      68.0,
-      56.0,
-      67.0,
-      85.0,
-      59.0,
-      25.0
+      70.0,
+      57.0,
+      73.0,
+      89.0,
+      77.0,
+      71.0,
+      20.0
      ],
      "type": "bar"
     },
@@ -16504,7 +16504,6 @@
      "mode": "lines",
      "name": "IC 95% da estimativa",
      "x": [
-      "2026-09-27",
       "2026-10-04",
       "2026-10-11",
       "2026-10-18",
@@ -16513,6 +16512,8 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-22",
+      "2026-11-29",
+      "2026-11-29",
       "2026-11-22",
       "2026-11-15",
       "2026-11-08",
@@ -16520,38 +16521,32 @@
       "2026-10-25",
       "2026-10-18",
       "2026-10-11",
-      "2026-10-04",
-      "2026-09-27"
+      "2026-10-04"
      ],
      "y": [
-      73.0,
-      80.0,
-      77.0,
+      79.0,
+      76.0,
       74.0,
-      66.0,
+      63.0,
       83.0,
-      111.0,
       106.0,
-      145.0,
-      75.0,
-      78.0,
+      105.0,
+      122.0,
+      142.0,
+      74.0,
+      92.0,
+      86.0,
       93.0,
-      71.0,
+      74.0,
       57.0,
-      68.0,
+      70.0,
       73.0,
-      77.0,
-      71.0
+      77.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      [
-       "SE 22/2026",
-       238.0,
-       238.0
-      ],
       [
        "SE 23/2026",
        209.0,
@@ -16635,47 +16630,52 @@
       [
        "SE 39/2026",
        71.0,
-       73.0
+       71.0
       ],
       [
        "SE 40/2026",
        77.0,
-       80.0
+       79.0
       ],
       [
        "SE 41/2026",
        73.0,
-       77.0
+       76.0
       ],
       [
        "SE 42/2026",
-       68.0,
+       70.0,
        74.0
       ],
       [
        "SE 43/2026",
        57.0,
-       66.0
+       63.0
       ],
       [
        "SE 44/2026",
-       71.0,
+       74.0,
        83.0
       ],
       [
        "SE 45/2026",
        93.0,
-       111.0
-      ],
-      [
-       "SE 46/2026",
-       78.0,
        106.0
       ],
       [
+       "SE 46/2026",
+       86.0,
+       105.0
+      ],
+      [
        "SE 47/2026",
-       75.0,
-       145.0
+       92.0,
+       122.0
+      ],
+      [
+       "SE 48/2026",
+       74.0,
+       142.0
       ]
      ],
      "hovertemplate": "%{customdata[0]}<br><b>%{y:,.0f}</b> estimados<br>IC 95%: %{customdata[1]:,.0f} a %{customdata[2]:,.0f}<extra></extra>",
@@ -16686,7 +16686,6 @@
      "mode": "lines",
      "name": "Casos estimados (nowcasting)",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -16711,10 +16710,10 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      238.0,
       209.0,
       184.0,
       164.0,
@@ -16733,12 +16732,13 @@
       85.0,
       71.0,
       77.0,
-      74.0,
-      70.0,
-      60.0,
-      76.0,
-      101.0,
-      90.0,
+      73.0,
+      71.0,
+      59.0,
+      78.0,
+      99.0,
+      94.0,
+      106.0,
       102.0
      ],
      "type": "scatter"
@@ -17565,7 +17565,6 @@
    "data": [
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -17590,7 +17589,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> SARS-CoV-2<extra></extra>",
      "line": {
@@ -17600,7 +17600,6 @@
      "mode": "lines",
      "name": "SARS-CoV-2",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -17625,41 +17624,41 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      63.0,
-      98.0,
+      99.0,
       82.0,
-      46.0,
+      47.0,
       62.0,
       50.0,
-      39.0,
+      38.0,
       45.0,
       21.0,
       39.0,
       30.0,
       37.0,
       36.0,
-      45.0,
-      42.0,
+      46.0,
+      44.0,
       56.0,
       62.0,
       43.0,
-      80.0,
-      84.0,
-      112.0,
-      158.0,
-      233.0,
-      342.0,
-      457.0,
-      653.0
+      79.0,
+      83.0,
+      113.0,
+      161.0,
+      235.0,
+      364.0,
+      487.0,
+      576.5,
+      783.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -17684,7 +17683,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> VSR<extra></extra>",
      "line": {
@@ -17694,7 +17694,6 @@
      "mode": "lines",
      "name": "VSR",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -17719,41 +17718,41 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      2281.0,
-      2203.0,
-      2157.0,
-      1979.0,
-      2085.0,
-      1725.0,
-      1334.0,
+      2211.0,
+      2168.0,
+      1988.0,
+      2089.0,
+      1731.0,
+      1336.0,
       969.0,
-      781.0,
-      538.0,
-      504.0,
-      388.0,
-      282.0,
+      783.0,
+      539.0,
+      505.0,
+      390.0,
+      283.0,
       254.0,
       199.0,
       177.0,
-      159.0,
-      129.0,
+      160.0,
+      128.0,
       109.0,
-      96.0,
+      97.0,
       91.0,
-      76.0,
-      78.0,
       77.0,
-      69.0,
-      62.0
+      74.0,
+      74.0,
+      78.0,
+      67.0,
+      64.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -17778,7 +17777,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> Influenza A<extra></extra>",
      "line": {
@@ -17788,7 +17788,6 @@
      "mode": "lines",
      "name": "Influenza A",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -17813,14 +17812,14 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      617.0,
-      477.0,
-      418.0,
+      479.0,
+      419.0,
       342.0,
-      273.0,
+      274.0,
       238.0,
       166.0,
       100.0,
@@ -17830,24 +17829,24 @@
       49.0,
       48.0,
       43.0,
-      42.0,
+      43.0,
       28.0,
       23.0,
       35.0,
-      37.0,
+      36.0,
       39.0,
       35.0,
-      49.0,
-      43.0,
+      48.0,
+      48.0,
       74.0,
-      75.0,
-      91.0
+      98.0,
+      94.0,
+      123.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -17872,7 +17871,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> Influenza B<extra></extra>",
      "line": {
@@ -17882,7 +17882,6 @@
      "mode": "lines",
      "name": "Influenza B",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -17907,41 +17906,41 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      338.0,
-      328.0,
+      329.0,
       325.0,
-      291.0,
-      331.0,
+      292.0,
+      332.0,
       335.0,
       227.0,
       212.0,
-      176.0,
+      175.0,
       109.0,
       108.0,
       101.0,
       94.0,
       90.0,
       88.0,
-      68.0,
-      55.0,
+      69.0,
+      56.0,
       65.0,
+      56.0,
+      49.0,
       57.0,
-      50.0,
-      58.0,
-      36.0,
-      29.0,
-      39.0,
+      34.0,
+      32.0,
       41.0,
-      37.0
+      42.0,
+      34.0,
+      35.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -17966,7 +17965,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> Rinovírus<extra></extra>",
      "line": {
@@ -17976,7 +17976,6 @@
      "mode": "lines",
      "name": "Rinovírus",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -18001,41 +18000,41 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      1070.0,
-      964.0,
-      1029.0,
-      969.0,
-      978.0,
-      851.0,
-      747.0,
-      656.0,
+      966.0,
+      1028.0,
+      972.0,
+      982.0,
+      853.0,
+      750.0,
+      657.0,
       625.0,
-      667.0,
-      761.0,
+      666.0,
+      762.0,
       914.0,
-      839.0,
-      781.0,
-      707.0,
-      644.0,
+      841.0,
+      783.0,
+      710.0,
+      645.0,
       661.0,
-      632.0,
+      631.0,
       544.0,
-      560.0,
-      607.0,
-      500.0,
-      507.5,
-      494.0,
-      512.0,
-      489.0
+      569.0,
+      607.5,
+      507.0,
+      521.0,
+      510.0,
+      524.0,
+      513.0,
+      502.0
      ],
      "type": "scatter"
     },
     {
      "customdata": [
-      "SE 22/2026",
       "SE 23/2026",
       "SE 24/2026",
       "SE 25/2026",
@@ -18060,7 +18059,8 @@
       "SE 44/2026",
       "SE 45/2026",
       "SE 46/2026",
-      "SE 47/2026"
+      "SE 47/2026",
+      "SE 48/2026"
      ],
      "hovertemplate": "%{customdata}: <b>%{y:,.0f}</b> Metapneumovírus<extra></extra>",
      "line": {
@@ -18070,7 +18070,6 @@
      "mode": "lines",
      "name": "Metapneumovírus",
      "x": [
-      "2026-05-31",
       "2026-06-07",
       "2026-06-14",
       "2026-06-21",
@@ -18095,14 +18094,14 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
      ],
      "y": [
-      125.0,
       115.0,
-      145.0,
+      146.0,
       139.0,
-      182.0,
+      184.0,
       201.0,
       206.0,
       223.0,
@@ -18114,16 +18113,17 @@
       223.0,
       209.0,
       227.0,
-      232.0,
+      235.0,
+      216.0,
       210.0,
-      211.0,
-      252.0,
-      234.0,
-      209.0,
-      195.0,
-      177.0,
-      181.0,
-      206.5
+      261.0,
+      237.0,
+      207.0,
+      197.0,
+      165.0,
+      160.0,
+      168.0,
+      163.0
      ],
      "type": "scatter"
     }
@@ -18948,7 +18948,7 @@
  "notas": [
   "As semanas mais recentes têm notificação incompleta; a linha mostra a estimativa do InfoGripe corrigida pelo atraso de digitação (nowcasting), com intervalo de 95%.",
   "Tendência, conforme nota técnica do InfoGripe: probabilidade de crescimento ou de queda dos casos semanais nas últimas 6 semanas (longo prazo) ou 3 semanas (curto prazo); leve a partir de 75%, alta a partir de 95%.",
-  "Nível de atividade: compara a incidência de SRAG das duas últimas semanas com a série histórica do período posterior à vacinação contra a COVID-19. Sem classificação nesta semana: RN."
+  "Nível de atividade: compara a incidência de SRAG das duas últimas semanas com a série histórica do período posterior à vacinação contra a COVID-19. Sem classificação nesta semana: RR."
  ],
  "fontes": [
   {

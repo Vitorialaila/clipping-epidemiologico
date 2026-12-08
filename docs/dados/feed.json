@@ -1,5 +1,97 @@
 [
  {
+  "t": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/mpox-piaui-casos-confirmados-e-sob-investigacao.ghtml",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox na Paraíba: casos confirmados chegam a 50; índice cresce quase 20% em quatro dias",
+  "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/07/mpox-na-paraiba-casos-confirmados-chegam-a-50-indice-cresce-em-quatro-dias.ghtml",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Bombeiros do DF viajam para combater incêndios florestais no Pará",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7550455-bombeiros-do-df-viajam-para-combater-incendios-florestais-no-para.html",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Patos de Minas confirma novos casos de Mpox e reforça orientações",
+  "u": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberlandia/video/patos-de-minas-confirma-novos-casos-de-mpox-e-reforca-orientacoes-15315694.ghtml",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 9.0,
+  "se": "2026-49",
+  "r": "Após 42 dias consecutivos sem casos confirmados, o Ministério da Saúde da Nigéria declarou o país livre do ebola. De acordo com comunicado emitido nesta segunda-feira (7), nenhum novo caso da doença foi confirmado depois que um paciente de 26 anos foi isolado…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "What counts as a measles death? An update today should align federal and state totals",
   "u": "https://edition.cnn.com/2026/12/07/health/measles-death-definition",
   "d": "2026-12-07",
@@ -18,8 +110,26 @@
   "c": "alerta"
  },
  {
+  "t": "Profissionais da Força Nacional do SUS desembarcam no Pará para reforçar o atendimento em áreas indígenas afetadas pelos incêndios florestais",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/profissionais-da-forca-nacional-do-sus-desembarcam-no-para-para-reforcar-o-atendimento-em-areas-indigenas-afetadas-pelos-incendios-florestais",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Defesa Civil de SP emite 27 alertas e aciona Gabinete Especial da Operação El Niño em atenção a ventos fortes na região metropolitana",
-  "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONm9wd0oxa1dyTTBNdkttWHVVNkJfX3U0UW12Z0tydVBKekdHU3JTNFk2aGNfemtSVHpfcUpZdEtsRVJuZzZvbHZoeHNjOHdwcWdUMWtWMk94TEJvTmpVRXc0cVR2anRfRVlsdVE2c1oxZjR1dlRoSW9WSkR4RWxGazNjYUlKY2hMOGRfd2ZIQXB6UEZoeXdQa3VxRFA5RGFEbnV5c2JhdHhlcEVoa1VBUENKc2p6NlptTjZ0dmNCekJPcWRmeHRFclBVVGt2WUllLVZ5dXNRWldVUGpGN2NwQ1RhM3RCdw?oc=5",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-emite-27-alertas-e-coloca-capital-e-regiao-metropolitana-em-atencao-para-ventos-fortes/",
   "d": "2026-12-07",
   "df": "07 dez 2026",
   "f": "Defesa Civil",
@@ -34,6 +144,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Sobe para 32 casos suspeitos de leptospirose após prova na lama em Atibaia",
+  "u": "https://www.metropoles.com/sao-paulo/sobe-para-32-casos-suspeitos-de-leptospirose-apos-prova-na-lama-em-atibaia",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
@@ -52,6 +180,24 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
+  "d": "2026-12-07",
+  "df": "07 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 6.0,
+  "se": "2026-49",
+  "r": "A Força Nacional do SUS (FN-SUS), em parceria com a Secretaria de Saúde Indígena (Sesai), vai reforçar a assistência às populações indígenas afetadas pela estiagem e pelas queimadas no oeste do Pará . A mobilização será feita em duas etapas: a primeira…",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
