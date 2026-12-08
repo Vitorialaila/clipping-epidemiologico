@@ -1,0 +1,53 @@
+{
+ "edicao": "2026-48",
+ "se_codigo": "2026-48",
+ "rotulo": "SE 48/2026",
+ "se_numero": "48",
+ "se_ano": 2026,
+ "periodo": "29 de novembro a 5 de dezembro de 2026",
+ "pdf": "boletins/boletim-SE48-2026.pdf",
+ "resumo": "A SE 48 de 2026 foi marcada pela expansão da mpox e pelo avanço do SARS-CoV-2 entre os vírus respiratórios. A mpox chegou a 410 casos confirmados e prováveis na SE 46, 14 vezes o número da SE 38, e o Brasil soma 2.265 casos confirmados e dois óbitos no ano, com o Sudeste concentrando 68% dos casos; o Rio de Janeiro confirmou em 4 de dezembro o segundo óbito do ano no estado, e no Distrito Federal 76 dos 96 casos do ano ocorreram nas SE 43 a 46. O InfoGripe aponta crescimento de SRAG no país, com Minas Gerais, Pará e Rio de Janeiro em alerta, e o SARS-CoV-2 já responde por 28% das identificações da vigilância sentinela nacional e por cerca de metade dos óbitos por SRAG com vírus identificado nas últimas quatro semanas; o Brasil soma 7.595 óbitos por SRAG até a SE 46. A vacinação contra influenza segue abaixo da meta de 90% no DF e na RIDE-DF, exceto entre as gestantes do DF. A dengue soma 40.776 casos prováveis no país nas SE 44 a 47, alta de 6,4%, com Goiás à frente, e no DF os casos prováveis chegam a 4.831, com predomínio do DENV-3; a chikungunya se concentra em Mato Grosso do Sul. As Américas somam 60.934 casos confirmados de sarampo e 90 óbitos, e o Brasil confirma 80 casos em 2026, sem atingir a meta da segunda dose em nenhuma região. A epidemia de Ebola pelo vírus Bundibugyo na República Democrática do Congo chega a 12.550 casos e 6.209 óbitos. No alerta ambiental, o El Niño muito forte bate recorde de aquecimento na costa do Peru e do Equador, o rio Uruguai supera a cota de inundação no Rio Grande do Sul, e surtos de escabiose atingem 59 municípios em Minas Gerais e 42 em Mato Grosso do Sul.",
+ "secoes": [
+  {
+   "nome": "Alerta ambiental",
+   "risco": "Risco 2",
+   "itens": 5
+  },
+  {
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "itens": 6
+  },
+  {
+   "nome": "Cobertura vacinal",
+   "risco": "Risco 2",
+   "itens": 1
+  },
+  {
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "itens": 4
+  },
+  {
+   "nome": "Mpox",
+   "risco": "Risco 4",
+   "itens": 4
+  },
+  {
+   "nome": "Sarampo",
+   "risco": "Risco 4",
+   "itens": 7
+  },
+  {
+   "nome": "Ebola",
+   "risco": "Risco 4",
+   "itens": 3
+  },
+  {
+   "nome": "Atualidades",
+   "risco": "",
+   "itens": 1
+  }
+ ],
+ "gerado_em": "2026-12-08T17:05:01+00:00"
+}
