@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 40,
-  "novos": 0,
+  "novos": 5,
   "exemplos": [
-   "Advancing AI for health: from innovation to impact through global collaboration",
-   "Traditional medicine experts chart path for stronger evidence and regulation at WHO advisory meeting",
-   "Partners strengthen collaboration for more resilient health product markets"
+   "First World Rehabilitation Alliance policy dialogue examines rehabilitation in emergency preparedness and response",
+   "Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear ",
+   "New independent scientific panel to inform global response to antimicrobial resistance threat"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,17 +30,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Bermuda adopts ban on partially hydrogenated oils, advancing Caribbean efforts to protect heart health",
    "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futura",
-   "New syphilis infections continue to rise in the Americas, reaching 3.6 million in 2025, according to PAHO estimates",
-   "PAHO congratulates Guyana for eliminating mother-to-child transmission of HIV and syphilis as a public health problem"
+   "New syphilis infections continue to rise in the Americas, reaching 3.6 million in 2025, according to PAHO estimates"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 2360,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,29 +100,29 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 15,
-  "novos": 4,
+  "novos": 2,
   "exemplos": [
-   "Profissionais da Força Nacional do SUS desembarcam no Pará para reforçar o atendimento em áreas indígenas afetadas pelos",
-   "Padilha vai a Cuba reforçar a cooperação que traz novos medicamentos e vacinas para o Brasil",
-   "Ministério da Saúde lança livro sobre participação popular e saberes tradicionais no SUS"
+   "Ministério da Saúde promove oficina para qualificar respostas da Ouvidoria do SUS à população",
+   "Projeto Saúde Digital sem Racismo debate enfrentamento ao racismo algorítmico no SUS",
+   "Profissionais da Força Nacional do SUS desembarcam no Pará para reforçar o atendimento em áreas indígenas afetadas pelos"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
    "Conecta - Rede Capes Global realiza no México sua primeira missão internacional",
-   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce",
-   "Pesquisa inédita avalia interesse de jovens fluminenses pela ciência"
+   "Revista Lancet Américas celebra os 35 anos do SUS com participação da Fiocruz",
+   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
-  "novos": 3,
+  "novos": 0,
   "exemplos": [
    "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
    "Anvisa afasta diretor de gerência de fiscalização após denúncias",
@@ -130,29 +130,29 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 10,
   "exemplos": [
-   "SES-GO premia dez projetos de saúde pública na sétima edição do Embaixadores da Cidadania",
-   "Extrato do Contrato n.º 116/2026 – SES/GO",
-   "Cara promove programação especial pelos Novembros Azul e Negro"
+   "HCN produz inventário para medir pegada de carbono e desenvolver sustentabilidade",
+   "Hemu transforma espaço em brinquedoteca para crianças atendidas no ambulatório",
+   "Hemu recebe especialista internacional em Método Canguru"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 5,
   "exemplos": [
-   "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
-   "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-   "Vigilante é morto por PM após ser rendido por homem armado em SP"
+   "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
+   "SP: cientistas temem projeto que muda financiamento de instituções",
+   "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 558,
-  "novos": 3,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 530,
+  "novos": 2,
   "exemplos": [
    "Campo Grande tem 36 notificações de casos suspeitos de Mpox; 12 foram confirmados",
    "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre",
@@ -160,38 +160,38 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 73,
-  "novos": 1,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 69,
+  "novos": 0,
   "exemplos": [
    "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
-   "Casos de Covid, Mpox e sarna humana avançam e acendem alerta em Minas",
-   "Morre funcionário do Metrô que atuava em obra de expansão da Linha 2-Verde"
+   "Morre funcionário do Metrô que atuava em obra de expansão da Linha 2-Verde",
+   "Dr. Cria visita ministro da Educação para incentivar estudos na periferia"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 26,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 25,
   "novos": 0,
   "exemplos": [
-   "Novo aplicador eletrônico facilita uso de hormônio do crescimento",
-   "Anvisa aprova canetas de semaglutida para obesidade e diabete",
-   "Exercício no calor: como treinar com segurança no verão"
+   "Projeto prevê assento extra grátis em voos para quem tem obesidade mórbida",
+   "Brasil e Cuba discutem produção de vacina terapêutica contra câncer",
+   "Calor: como reconhecer exaustão e insolação, e quem corre mais risco"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 26,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 27,
   "novos": 0,
   "exemplos": [
-   "What counts as a measles death? An update today should align federal and state totals",
-   "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
-   "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods"
+   "After eating a cheesesteak, Missouri man dies of rare meat allergy triggered by tick bites",
+   "I taught people how to be empowered patients. Then I had to become one",
+   "A new Covid-19 variant is driving up cases in the US. Here’s what to know"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 101,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 82,
   "novos": 0,
   "exemplos": [
    "What counts as a measles death? State officials’ update urges CDC to accept their total",
@@ -200,17 +200,17 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
+   "Previsão do INMET indica condições favoráveis à ferrugem asiática da soja nas principais regiões produtoras",
    "Chuvas recorrentes, calor e umidade favorecem condições de tempo severo na Região Sul",
-   "INMET divulga previsão para semana de 07 a 14 de dezembro de 2026",
-   "Nova rodada de chuvas e tempestades atinge Sudeste, Centro-Oeste e Sul neste fim de semana"
+   "INMET divulga previsão para semana de 07 a 14 de dezembro de 2026"
   ]
  },
  "cemaden": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,8 +220,8 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-08T04:25:30+00:00",
-  "lidos": 23,
+  "em": "2026-12-08T16:41:36+00:00",
+  "lidos": 24,
   "novos": 0,
   "exemplos": [
    "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
@@ -230,13 +230,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-08T04:25:30+00:00",
+  "em": "2026-12-08T16:41:36+00:00",
   "lidos": 20,
-  "novos": 15,
+  "novos": 17,
   "exemplos": [
-   "Semana no DF começa com aviso amarelo para chuvas",
-   "DF tem a maior renda do país, mas desigualdade bate recorde, diz IBGE",
-   "Casa Azul realiza feira natalina a partir desta quarta (9/12)"
+   "Tensão na Esplanada: homem ameaça explodir caminhonete",
+   "Ação conjunta organiza festa da posse para 600 mil pessoas",
+   "Segurança agiu com rapidez e encerrou caso com diálogo, diz Celina"
   ]
  }
 }
