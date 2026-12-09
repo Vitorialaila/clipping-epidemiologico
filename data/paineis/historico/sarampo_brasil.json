@@ -148,6 +148,18 @@
   "fonte": "Ministério da Saúde, Painel de Exantemáticas (CNIE)",
   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-exantematicas",
   "captura": "painel",
-  "capturado_em": "2026-12-08"
+  "capturado_em": "2026-12-09"
+ },
+ {
+  "data_referencia": "2026-12-08",
+  "se": 49,
+  "casos": 75,
+  "obitos": null,
+  "ufs": null,
+  "nota": "Dos casos confirmados, 31 estão associados a surtos ativos (apenas o estado do Amazonas segue com surto ativo) e 44 a surtos encerrados. Os casos registrados no Amazonas e no Acre estão relacionados a surtos com origem no Peru, país que faz fronteira com o Brasil.",
+  "fonte": "Ministério da Saúde, Situação Epidemiológica do Sarampo",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sarampo/situacao-epidemiologica",
+  "captura": "automática",
+  "capturado_em": "2026-12-09"
  }
 ]

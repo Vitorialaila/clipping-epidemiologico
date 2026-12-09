@@ -1,5 +1,23 @@
 [
  {
+  "t": "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/morre-primeira-pessoa-intoxicada-por-fumaca-de-queimadas-em-santarem",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-49",
+  "r": "A prefeitura de Santarém, no Pará, confirmou a primeira morte por intoxicação causada pela fumaça das queimadas que atingem a Região Norte do país. O óbito foi registrado na terça-feira (8). No mesmo dia, dez pessoas foram atendidas no município pelo mesmo…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "\"Risco de óbito\": local de prova aumentou risco de leptospirose, diz médica",
   "u": "https://www.metropoles.com/sao-paulo/risco-de-obito-local-de-prova-aumentou-risco-de-leptospirose-diz-medica",
   "d": "2026-12-09",
@@ -16,6 +34,152 @@
   "i": "agua",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Aumentam os casos de meningite em Santa Catarina",
+  "u": "https://g1.globo.com/hora1/video/aumentam-os-casos-de-meningite-em-santa-catarina-15319452.ghtml",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doença meningocócica e meningites"
+  ],
+  "p": 8.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "bacteria",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Atleta de MG passa mal e faz tratamento contra leptospirose após corrida na lama: 'Foco era voltar renovado, não com a carga dessa bactéria'",
+  "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/atleta-de-mg-passa-mal-e-faz-tratamento-contra-leptospirose-apos-corrida-na-lama-foco-era-voltar-renovado-nao-com-a-carga-dessa-bacteria.ghtml",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Ação em Betim combate focos do Aedes Aegypti",
+  "u": "https://g1.globo.com/google/amp/mg/minas-gerais/bom-dia-minas/video/acao-em-betim-combate-focos-do-aedes-aegypti-15319886.ghtml",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Arboviroses"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "HDT realiza ação de prevenção ao HIV e outras ISTs no Araguaia Shopping",
+  "u": "https://goias.gov.br/saude/hdt-realiza-acao-de-prevencao-ao-hiv-e-outras-ists-no-araguaia-shopping/",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "SES-GO",
+  "fn": "SES-GO | Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 7.0,
+  "se": "2026-49",
+  "r": "HDT realiza ação de prevenção ao HIV e outras ISTs no Araguaia Shopping",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/numero-de-nascimentos-cresce-3-em-2025-primeira-alta-ap%C3%B3s-seis-anos",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 6.5,
+  "se": "2026-49",
+  "r": "O Brasil registrou média de 279 nascimentos por hora em 2025, fazendo com que o número de novos bebês chegasse a cerca de 2,4 milhões ao longo do ano. Esse dado, que equivale praticamente à população de Belo Horizonte, representa crescimento de 3% em relação…",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Tempestade deixa mortos no Paraguai e capital sofre com apagões",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempestade-deixa-mortos-no-paraguai-e-capital-sofre-com-apagoes",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Américas",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 6.5,
+  "se": "2026-49",
+  "r": "Pelo menos oito pessoas morreram no Paraguai depois de forte tempestade durante a madrugada, atingindo com maior intensidade a capital, Assunção, e o departamento Central, informou a mídia local nesta quarta-feira (9), citando autoridades. Cerca de 80% da…",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
+  "u": "https://edition.cnn.com/2026/12/09/health/measles-mmr-pediatricians-infants-recommendation",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "CNN",
+  "fn": "CNN | Health",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 6.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Malaria gains under pressure as disease changes and progress slows",
+  "u": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Malária"
+  ],
+  "p": 5.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Defesa Civil alerta para chuvas intensas, vendavais, raios e granizo em Ibatiba",
@@ -237,6 +401,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Casa Branca registra 118 casos de sarna humana em uma semana",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-2-edicao/video/casa-branca-registra-118-casos-de-sarna-humana-em-uma-semana-15318820.ghtml",
+  "d": "2026-12-08",
+  "df": "08 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Escabiose"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "saude",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Cresce número de infectados por HIV no Espírito Santo",
