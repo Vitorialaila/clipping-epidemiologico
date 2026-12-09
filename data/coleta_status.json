@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 40,
-  "novos": 5,
+  "novos": 0,
   "exemplos": [
    "First World Rehabilitation Alliance policy dialogue examines rehabilitation in emergency preparedness and response",
    "Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear ",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,9 +30,9 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Bermuda adopts ban on partially hydrogenated oils, advancing Caribbean efforts to protect heart health",
    "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futura",
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,17 +80,17 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 2360,
-  "novos": 0,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 2361,
+  "novos": 1,
   "exemplos": [
+   "Surveillance Summaries: Pertussis Surveillance - United States, 2010-2025",
    "Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water - Cal",
-   "Trends in Drug Form at Overdose Death Scenes and in Fentanyl Concentrations in Urine - United States, January 2023-Septe",
-   "HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs - Penobscot County, Maine, 2023-2"
+   "Trends in Drug Form at Overdose Death Scenes and in Fentanyl Concentrations in Urine - United States, January 2023-Septe"
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,59 +100,53 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 15,
-  "novos": 2,
+  "novos": 7,
   "exemplos": [
-   "Ministério da Saúde promove oficina para qualificar respostas da Ouvidoria do SUS à população",
-   "Projeto Saúde Digital sem Racismo debate enfrentamento ao racismo algorítmico no SUS",
-   "Profissionais da Força Nacional do SUS desembarcam no Pará para reforçar o atendimento em áreas indígenas afetadas pelos"
+   "Em Cuba, Padilha discute parcerias para produção de medicamentos e desenvolvimento de vacinas",
+   "Ministério da Saúde lança edital com foco na formação e na qualificação de profissionais de países estrangeiros",
+   "Vivências no SUS reúne trabalhadores e gestores para qualificar atendimento a gestantes e bebês"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 2,
   "exemplos": [
-   "Conecta - Rede Capes Global realiza no México sua primeira missão internacional",
-   "Revista Lancet Américas celebra os 35 anos do SUS com participação da Fiocruz",
-   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce"
+   "Dia Internacional dos Direitos Humanos: Fiocruz promove visita mediada à exposição 'Humanidades'",
+   "SES-SP forma 1.836 profissionais no uso do SISS-Geo para vigilância da febre amarela",
+   "Conecta - Rede Capes Global realiza no México sua primeira missão internacional"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
-   "Anvisa afasta diretor de gerência de fiscalização após denúncias",
-   "Após 42 dias sem novos casos, Nigéria se declara livre do ebola"
+   "Estudo indica que creatina não altera níveis de gordura no sangue",
+   "Crianças de até 5 anos sofrem metade das intoxicações por corrosivos",
+   "Em Cuba, Padilha discute proposta de vacina contra o câncer"
   ]
  },
  "ses-go": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 10,
-  "novos": 10,
-  "exemplos": [
-   "HCN produz inventário para medir pegada de carbono e desenvolver sustentabilidade",
-   "Hemu transforma espaço em brinquedoteca para crianças atendidas no ambulatório",
-   "Hemu recebe especialista internacional em Método Canguru"
-  ]
+  "em": "2026-12-09T02:36:15+00:00",
+  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
   "novos": 5,
   "exemplos": [
-   "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
-   "SP: cientistas temem projeto que muda financiamento de instituções",
-   "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada"
+   "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+   "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+   "Contraventor Vinícius Drumond é executado em shopping no Rio"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 530,
-  "novos": 2,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 575,
+  "novos": 7,
   "exemplos": [
    "Campo Grande tem 36 notificações de casos suspeitos de Mpox; 12 foram confirmados",
    "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre",
@@ -160,9 +154,9 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 69,
-  "novos": 0,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 72,
+  "novos": 1,
   "exemplos": [
    "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
    "Morre funcionário do Metrô que atuava em obra de expansão da Linha 2-Verde",
@@ -170,17 +164,17 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
+   "Pesquisa mostra aumento do uso de IA na saúde; 30% dos profissionais usam",
    "Projeto prevê assento extra grátis em voos para quem tem obesidade mórbida",
-   "Brasil e Cuba discutem produção de vacina terapêutica contra câncer",
-   "Calor: como reconhecer exaustão e insolação, e quem corre mais risco"
+   "Brasil e Cuba discutem produção de vacina terapêutica contra câncer"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 27,
   "novos": 0,
   "exemplos": [
@@ -190,27 +184,27 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 82,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 75,
   "novos": 0,
   "exemplos": [
    "What counts as a measles death? State officials’ update urges CDC to accept their total",
    "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
-   "Tornado watches issued across several states"
+   "Welcome to El Niño winter, where the temps are mild and snow is scarce"
   ]
  },
  "inmet": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
-   "Previsão do INMET indica condições favoráveis à ferrugem asiática da soja nas principais regiões produtoras",
-   "Chuvas recorrentes, calor e umidade favorecem condições de tempo severo na Região Sul",
-   "INMET divulga previsão para semana de 07 a 14 de dezembro de 2026"
+   "Queimadas no Pará: fumaça compromete a qualidade do ar e previsão indica chuvas abaixo da média nos próximos meses",
+   "Nota sobre os Destaques Meteorológicos de novembro de 2026",
+   "Previsão do INMET indica condições favoráveis à ferrugem asiática da soja nas principais regiões produtoras"
   ]
  },
  "cemaden": {
-  "em": "2026-12-08T16:41:36+00:00",
+  "em": "2026-12-09T02:36:15+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 24,
-  "novos": 0,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 22,
+  "novos": 3,
   "exemplos": [
    "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
-   "Reconhecida emergência em duas cidades capixabas afetadas por desastres",
-   "Reconhecida emergência em 52 cidades afetadas por desastres"
+   "Reconhecida emergência em duas cidades paraibanas afetadas pela estiagem",
+   "Reconhecida emergência em 12 cidades paranaenses afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-08T16:41:36+00:00",
-  "lidos": 20,
-  "novos": 17,
+  "em": "2026-12-09T02:36:15+00:00",
+  "lidos": 21,
+  "novos": 12,
   "exemplos": [
+   "Tensão na Esplanada: PM que ameaçava explodir caminhonete se rende",
    "Tensão na Esplanada: homem ameaça explodir caminhonete",
-   "Ação conjunta organiza festa da posse para 600 mil pessoas",
-   "Segurança agiu com rapidez e encerrou caso com diálogo, diz Celina"
+   "Polícia desmantela cadeia de fornecimento de drogas no DF e Entorno"
   ]
  }
 }
