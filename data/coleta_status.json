@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 40,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "WHO publishes first global mifepristone quality standards.",
    "Malaria gains under pressure as disease changes and progress slows",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -30,17 +30,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "PAHO warns dengue risk persists despite decline in cases, urges preparedness for potential El Niño impacts",
    "Bermuda adopts ban on partially hydrogenated oils, advancing Caribbean efforts to protect heart health",
-   "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futura",
-   "New syphilis infections continue to rise in the Americas, reaching 3.6 million in 2025, according to PAHO estimates"
+   "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futura"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 2361,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,49 +100,49 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Em Cuba, Padilha discute parcerias para produção de medicamentos e desenvolvimento de vacinas",
-   "Ministério da Saúde lança edital com foco na formação e na qualificação de profissionais de países estrangeiros",
-   "Vivências no SUS reúne trabalhadores e gestores para qualificar atendimento a gestantes e bebês"
+   "Ministério da Saúde defende Imposto Seletivo como estratégia para prevenir doenças crônicas e salvar vidas",
+   "Saúde destina mais de R$ 1 milhão para ações emergenciais em Santarém (PA) e reforça equipes da Força Nacional do SUS",
+   "Padilha participa de cerimônia que marca os 300 dias do Pacto Brasil entre os Três Poderes para o Enfrentamento do Femin"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 3,
   "exemplos": [
-   "Hospital Federal da Lagoa recebe doação de sangue (16/12)",
-   "Fiocruz e Petrobras debatem possibilidade de parceria para fortalecer atuação em territórios",
-   "Nav. ed. pt Estante Cooperacao Social Liberdade Religiosa"
+   "Audiência Pública recebe contribuições para estruturação do Cibs",
+   "Porto Velho inicia liberação de Aedes com Wolbachia para prevenir arboviroses",
+   "Local de moradia pode afetar o acesso de mulheres a serviços de saúde"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
+   "Papai Noel dos Correios visita crianças em tratamento no Inca",
    "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém",
-   "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
-   "Estudo indica que creatina não altera níveis de gordura no sangue"
+   "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos"
   ]
  },
  "ses-go": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 8,
+  "novos": 4,
   "exemplos": [
-   "HDT realiza ação de prevenção ao HIV e outras ISTs no Araguaia Shopping",
-   "HEL registra primeiro Natal de recém-nascidos com ensaio fotográfico",
-   "Aviso de Licitação do P.E. n.º 245/2026"
+   "Hugol alerta para riscos de acidentes durante o período chuvoso e orienta sobre cuidados com a saúde",
+   "SES-GO conquista Selo Diamante, pelo terceiro ano consecutivo, no Prêmio do Programa de Compliance Público 2026",
+   "Huddle hospitalar fortalece organização e eficiência dos processos cirúrgicos e da internação no HEJ"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 5,
+  "novos": 0,
   "exemplos": [
    "Tempestade deixa mortos no Paraguai e capital sofre com apagões",
    "Prefeito de Rio Bonito (RJ) é assassinado a tiros",
@@ -150,39 +150,39 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 564,
-  "novos": 4,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 567,
+  "novos": 8,
   "exemplos": [
-   "Campo Grande tem 36 notificações de casos suspeitos de Mpox; 12 foram confirmados",
-   "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre",
-   "Maranhão registra mais de 9 mil casos suspeitos de dengue em 2026"
+   "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação",
+   "Aumento de casos suspeitos de sarna humana alerta para os riscos da automedicação",
+   "Campo Grande tem 36 notificações de casos suspeitos de Mpox; 12 foram confirmados"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 74,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 72,
   "novos": 0,
   "exemplos": [
    "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
-   "Morre funcionário do Metrô que atuava em obra de expansão da Linha 2-Verde",
-   "Dr. Cria visita ministro da Educação para incentivar estudos na periferia"
+   "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
+   "Morre funcionário do Metrô que atuava em obra de expansão da Linha 2-Verde"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 25,
-  "novos": 1,
+  "novos": 3,
   "exemplos": [
-   "\"Vírus misterioso\"? Entenda sintomas gripais com teste negativo de Covid",
-   "Retatrutida tem mais efeitos adversos que tirzepatida, segundo estudo",
-   "Dormir com máscara de LED faz mal? Veja o que a Anvisa alerta"
+   "Santa Catarina confirma 682 casos e 63 óbitos de meningite durante 2026",
+   "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
+   "Rio de Janeiro registra alta de casos de Covid-19 em novembro"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 28,
-  "novos": 1,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 27,
+  "novos": 0,
   "exemplos": [
    "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
    "What counts as a measles death? State officials’ update urges CDC to accept their total",
@@ -190,27 +190,27 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 77,
-  "novos": 1,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 63,
+  "novos": 0,
   "exemplos": [
+   "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
    "What counts as a measles death? State officials’ update urges CDC to accept their total",
-   "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
-   "Welcome to El Niño winter, where the temps are mild and snow is scarce"
+   "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency"
   ]
  },
  "inmet": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Queimadas no Pará: fumaça compromete a qualidade do ar e previsão indica chuvas abaixo da média nos próximos meses",
-   "Nota sobre os Destaques Meteorológicos de novembro de 2026",
-   "Previsão do INMET indica condições favoráveis à ferrugem asiática da soja nas principais regiões produtoras"
+   "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos di",
+   "Em meio à onda de calor, Nordeste registra temperaturas de até 41° C nos próximos dias",
+   "Queimadas no Pará: fumaça compromete a qualidade do ar e previsão indica chuvas abaixo da média nos próximos meses"
   ]
  },
  "cemaden": {
-  "em": "2026-12-09T16:37:51+00:00",
+  "em": "2026-12-10T06:51:56+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 20,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 19,
   "novos": 0,
   "exemplos": [
-   "Defesa Civil orienta população sobre sinais de risco em imóveis e reforça atendimento pelo 199",
+   "Reconhecida emergência em 13 cidades gaúchas afetadas por desastres",
    "Reconhecida emergência em duas cidades paraibanas afetadas pela estiagem",
-   "Reconhecida emergência em 12 cidades paranaenses afetadas por desastres"
+   "Reconhecida emergência em 52 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-09T16:37:51+00:00",
-  "lidos": 20,
-  "novos": 13,
+  "em": "2026-12-10T06:51:56+00:00",
+  "lidos": 22,
+  "novos": 22,
   "exemplos": [
-   "Filho que matou mãe no condomínio de Celina Leão conviveu com corpo por 2 dias",
-   "GDF abre caminho para salvar o BRB com federalização ou privatização",
-   "Foragido por tráfico é preso em restaurante comunitário de São Sebastião"
+   "Futuro do trabalho: Correio debate formação e emprego no DF",
+   "Faca usada para matar mulher no Lago Norte foi encontrada em tonel com água",
+   "CLDF aprova orçamento de R$ 80,1 bilhões para 2027"
   ]
  }
 }

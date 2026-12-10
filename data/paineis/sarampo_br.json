@@ -2,7 +2,7 @@
  "nome": "Sarampo no Brasil, 2026",
  "sigla": "SARAMPO_BR",
  "descricao": "Casos confirmados de sarampo no Brasil em 2026, segundo o Ministério da Saúde. Dados até 08/12/2026 (SE 49).",
- "atualizado_em": "2026-12-09T13:52:16.196645",
+ "atualizado_em": "2026-12-10T04:06:09.636728",
  "fonte_dados": "Ministério da Saúde, Situação Epidemiológica do Sarampo; Ministério da Saúde, Painel de Exantemáticas (CNIE); Ministério da Saúde, notícia de 06/10/2026",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -16893,7 +16893,7 @@
    "fonte": "Ministério da Saúde, Painel de Exantemáticas (CNIE)",
    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-exantematicas",
    "captura": "painel",
-   "capturado_em": "2026-12-09"
+   "capturado_em": "2026-12-10"
   },
   {
    "data_referencia": "2026-12-08",
