@@ -1,8 +1,8 @@
 {
  "nome": "Ebola na RDC, 2026",
  "sigla": "EBOLA",
- "descricao": "Doença pelo vírus Bundibugyo na República Democrática do Congo. Casos e óbitos confirmados segundo o ECDC, até 02/12/2026.",
- "atualizado_em": "2026-12-10T21:22:25.468055",
+ "descricao": "Doença pelo vírus Bundibugyo na República Democrática do Congo. Casos e óbitos confirmados segundo o ECDC, até 09/12/2026.",
+ "atualizado_em": "2026-12-11T12:03:24.405838",
  "fonte_dados": "ECDC",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -11,15 +11,15 @@
  "aba": "Ebola",
  "kpis": [
   {
-   "valor": "12.484",
+   "valor": "12.956",
    "rotulo": "casos confirmados"
   },
   {
-   "valor": "6.162",
+   "valor": "6.445",
    "rotulo": "óbitos entre confirmados"
   },
   {
-   "valor": "49,4%",
+   "valor": "49,7%",
    "rotulo": "letalidade entre confirmados"
   },
   {
@@ -103,6 +103,9 @@
       ],
       [
        "ECDC, Ebola disease outbreak in the Democratic Republic of the Congo"
+      ],
+      [
+       "ECDC, Ebola disease outbreak in the Democratic Republic of the Congo"
       ]
      ],
      "hovertemplate": "%{x|%d/%m/%Y}<br><b>%{y:,}</b> casos confirmados<br><i>%{customdata[0]}</i><extra></extra>",
@@ -139,7 +142,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-25",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-09"
      ],
      "y": [
       2124,
@@ -165,7 +169,8 @@
       11376,
       11504,
       12021,
-      12484
+      12484,
+      12956
      ],
      "type": "scatter"
     },
@@ -197,6 +202,9 @@
       ],
       [
        "ECDC, Communicable Disease Threats Report, semana 42/2026"
+      ],
+      [
+       "ECDC, Ebola disease outbreak in the Democratic Republic of the Congo"
       ],
       [
        "ECDC, Ebola disease outbreak in the Democratic Republic of the Congo"
@@ -278,7 +286,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-25",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-09"
      ],
      "y": [
       828,
@@ -304,7 +313,8 @@
       5568,
       5630,
       5904,
-      6162
+      6162,
+      6445
      ],
      "type": "scatter"
     }
@@ -1220,6 +1230,10 @@
       [
        "24/11 a 01/12",
        7
+      ],
+      [
+       "01/12 a 08/12",
+       7
       ]
      ],
      "hovertemplate": "%{customdata[0]} (%{customdata[1]} dias)<br><b>%{y:,}</b> novos casos por semana<extra></extra>",
@@ -1249,6 +1263,7 @@
       233280000.0,
       155520000.0,
       622080000.0,
+      544320000.0,
       544320000.0
      ],
      "x": [
@@ -1274,7 +1289,8 @@
       "2026-11-12",
       "2026-11-15",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-04"
      ],
      "y": [
       643,
@@ -1299,7 +1315,8 @@
       418,
       448,
       452,
-      463
+      463,
+      472
      ],
      "type": "bar"
     }
@@ -3944,7 +3961,7 @@
   }
  ],
  "notas": [
-  "Média de novos casos confirmados por semana: 463 entre 24/11 e 01/12, ante 452 entre 16/11 e 24/11 (+2%). Cálculo a partir dos acumulados publicados pelo ECDC.",
+  "Média de novos casos confirmados por semana: 472 entre 01/12 e 08/12, ante 463 entre 24/11 e 01/12 (+2%). Cálculo a partir dos acumulados publicados pelo ECDC.",
   "Expansão geográfica: as zonas de saúde afetadas passaram de 46 (16/07/2026) para 66 (19/10/2026), e as províncias com casos, de 5 para 8.",
   "Segundo o ECDC, os dados da RDC sobre casos e óbitos confirmados estão em revisão e harmonização contínuas."
  ],
@@ -4496,6 +4513,26 @@
    "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
    "captura": "automática",
    "capturado_em": "2026-12-10"
+  },
+  {
+   "data_referencia": "2026-12-09",
+   "casos": 12956,
+   "obitos": 6445,
+   "dados_ate": "2026-12-08",
+   "hospitalizados": null,
+   "recuperados": null,
+   "novos_casos": null,
+   "novos_obitos": null,
+   "provincias": null,
+   "zs_afetadas": null,
+   "zs_total": null,
+   "n_provincias": 8,
+   "quenia": null,
+   "outros_paises": null,
+   "fonte": "ECDC, Ebola disease outbreak in the Democratic Republic of the Congo",
+   "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+   "captura": "automática",
+   "capturado_em": "2026-12-11"
   }
  ]
 }

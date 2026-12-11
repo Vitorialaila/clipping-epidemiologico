@@ -1,5 +1,59 @@
 [
  {
+  "t": "Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação dos grupos recomendados",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 11.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados",
+  "u": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforca-medidas-de-prevencao-e",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-49",
+  "r": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+  "u": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
+  "d": "2026-12-10",
+  "df": "10 dez 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Alertas e atualizações epidemiológicas",
+  "e": "Américas",
+  "a": [
+   "Febre amarela"
+  ],
+  "p": 12.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Alagamentos aumentam preocupação com casos de leptospirose na região",
   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj1-tv-rio-sul/video/alagamentos-aumentam-preocupacao-com-casos-de-leptospirose-na-regiao-15324714.ghtml",
   "d": "2026-12-10",
@@ -254,6 +308,24 @@
   "i": "agua",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Estudo avalia teste rápido brasileiro para doença de Chagas em amostras do Cone Sul",
+  "u": "https://agencia.fiocruz.br/estudo-avalia-teste-rapido-brasileiro-para-doenca-de-chagas-em-amostras-do-cone-sul",
+  "d": "2026-12-10",
+  "df": "10 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Doença de Chagas aguda"
+  ],
+  "p": 5.5,
+  "se": "2026-49",
+  "r": "Estudo avalia teste rápido brasileiro para doença de Chagas em amostras do Cone Sul",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos dias",
@@ -17989,46 +18061,6 @@
   "p": 6.0,
   "se": "2026-37",
   "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 12-18 September, and includes updates on Ebola, malaria, botulism, avian influenza A(H9N2), influenza A(H5), respiratory virus epidemiology in the EU/.EEA, West Nile virus…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Communicable disease threats report, 5 - 11 September, week 37",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-5-11-september-week-37",
-  "d": "2026-09-11",
-  "df": "11 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Febres hemorrágicas virais",
-   "Doença pelo vírus Ebola",
-   "Febre do Nilo Ocidental"
-  ],
-  "p": 6.0,
-  "se": "2026-36",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 5 -12 September, and includes updates on Ebola, an overview of respiratory virus epidemiology in the EU/EEA, West Nile virus, Crimean-Congo haemorrhagic fever, dengue…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Communicable disease threats report, 5 - 11 September 2026, week 37",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-5-11-september-2026-week-37",
-  "d": "2026-09-11",
-  "df": "11 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Febres hemorrágicas virais",
-   "Doença pelo vírus Ebola",
-   "Febre do Nilo Ocidental"
-  ],
-  "p": 6.0,
-  "se": "2026-36",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 5 -12 September, and includes updates on Ebola, an overview of respiratory virus epidemiology in the EU/EEA, West Nile virus, Crimean-Congo haemorrhagic fever, dengue…",
   "i": "virus",
   "m": [],
   "c": "atencao"
