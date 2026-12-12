@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,37 +10,37 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 40,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
+   "World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day",
    "High-income countries spend over 300 times more on health per person than low-income countries – new WHO report",
-   "WHO publishes first global mifepristone quality standards.",
-   "Malaria gains under pressure as disease changes and progress slows"
+   "WHO publishes first global mifepristone quality standards."
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "lidos": 15,
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 16,
   "novos": 1,
   "exemplos": [
+   "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
    "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
-   "Epidemiological Update  Arenavirus Hemorrhagic  Fevers in the Americas Region - 4 December 2026",
-   "Epidemiological Alert - Emergence of multiple carbapenemase-producing Enterobacterales in Latin America and the Caribbea"
+   "Epidemiological Update  Arenavirus Hemorrhagic  Fevers in the Americas Region - 4 December 2026"
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 1,
   "exemplos": [
+   "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas",
    "Latin American and Caribbean countries make progress on primary health care policies, but implementation gaps remain",
-   "Central America launches ALERTO, a US$22.4 million multi-country project to respond to health threats",
-   "PAHO warns dengue risk persists despite decline in cases, urges preparedness for potential El Niño impacts"
+   "Central America launches ALERTO, a US$22.4 million multi-country project to respond to health threats"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,9 +70,9 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designat",
    "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 2365,
   "novos": 0,
   "exemplos": [
@@ -90,115 +90,127 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "COMMUNIQUE: CONTINUATION OF THE 16TH ORDINARY MEETING OF THE AFRICA CDC GOVERNING BOARD",
    "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
-   "CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health",
-   "Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda"
+   "CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health"
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 15,
-  "novos": 2,
+  "novos": 4,
   "exemplos": [
-   "Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação ",
-   "Ministério da Saúde condena empresa por prática de ato lesivo previsto na Lei Anticorrupção",
-   "Governo do Brasil aumenta financiamento do SUS pelo segundo ano consecutivo"
+   "Ministério da Saúde inaugura novos equipamentos de diagnóstico e serviço de hemodinâmica na Santa Casa do Recife",
+   "Fórum reúne profissionais dos 34 distritos indígenas para aprimorar gestão de licitações e contratos",
+   "Oficina nacional debate diretrizes de saúde mental para comunidades quilombolas"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 6,
   "exemplos": [
-   "Nav. ed. pt Estante Historia da Fiocruz",
-   "Livro resgata a história recente de pesquisadores e laboratórios da Fiocruz",
-   "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos "
+   "Fiocruz recebe presidente eleito da IANPHI",
+   "Fiocruz recebe Medalha Zeferino Vaz da Unicamp por contribuição na área de CT&I",
+   "Nav. ed. pt Giro Saude 11 de dezembro de 2026"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
-   "Caminhos da Reportagem vence 1º Prêmio Cofen de Jornalismo",
-   "Portal Govinho reúne informações sobre crianças de até 6 anos"
+   "Quatro estados estão em nível de alerta para alta de covid-19",
+   "Anvisa suspende suplementos e proíbe venda de coxinha contaminada",
+   "Ministério da Saúde recebe 25 mil doses de vacina contra mpox"
   ]
  },
  "ses-go": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "lidos": 10,
-  "novos": 4,
-  "exemplos": [
-   "Extrato do 2º Termo Aditivo ao Contrato n.º 025/2025 – SES/GO",
-   "Extrato do Contrato n.º 114/2026 – SES/GO",
-   "HCN celebra cinco anos com mais de 3,1 milhões de atendimentos à população goiana"
-  ]
- },
- "agencia-brasil-geral": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 3,
   "exemplos": [
-   "Golpistas simulam audiências judiciais para roubar dados bancários",
-   "Entidades veem oportunidade para ampliar regulação de plataformas",
-   "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados"
+   "Crer promove bazar solidário e arrecada mais de 1,6 mil peças de roupas em ação de Natal",
+   "SES-GO alerta municípios sobre funcionamento das unidades básicas de saúde durante recesso",
+   "Ação especial de Natal leva brinquedos, música e diversão aos pacientes do Hecad"
+  ]
+ },
+ "agencia-brasil-geral": {
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 10,
+  "novos": 3,
+  "exemplos": [
+   "Prefeitura de SP desliga enfeites natalinos após MP apontar risco",
+   "RJ: suspeito de executar prefeito de Rio Bonito é preso em flagrante",
+   "Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22caso%20suspeito%22%20OR%20%22casos%20suspeitos%22%20OR%20%22%C3%B3bito%20suspeito%22%20OR%20%22suspeita%20de%20meningite%22%20OR%20%22suspeita%20de%20sarampo%22%20OR%20%22suspeita%20de%20raiva%"
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 569,
+  "novos": 6,
+  "exemplos": [
+   "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
+   "Santa Casa investiga primeiro caso suspeito de mpox em Guaíra, SP",
+   "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação"
+  ]
  },
  "metropoles-busca": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt"
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 68,
+  "novos": 0,
+  "exemplos": [
+   "MG soma 16 mortes e tem 2º ano mais letal por febre maculosa em uma década",
+   "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
+   "Esporotricose: doença que afeta gatos também pode contaminar humanos"
+  ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 26,
   "novos": 1,
   "exemplos": [
-   "Mpox: conheça os sintomas e saiba como prevenir a doença",
-   "Ministério da Saúde recebe 25 mil doses de vacina contra Mpox",
-   "Você está drenando seu sistema linfático ou apenas sua conta bancária?"
+   "Câncer de pele: como escolher o FPS e quanto passar de protetor solar",
+   "IA monitora e diagnostica bebês prematuros em hospitais no Brasil; entenda",
+   "São Paulo recebe atendimento nutricional gratuito neste sábado (12)"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "lidos": 26,
-  "novos": 0,
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 27,
+  "novos": 1,
   "exemplos": [
-   "Trump administration says it’s shutting down 14 organ procurement organizations that didn’t meet standards",
+   "After months of conflict, CDC changes US measles death total",
    "What families need to discuss about medical aid in dying",
    "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 41,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "After months of conflict, CDC changes US measles death total",
    "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
-   "What counts as a measles death? State officials’ update urges CDC to accept their total",
-   "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency"
+   "What counts as a measles death? State officials’ update urges CDC to accept their total"
   ]
  },
  "inmet": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
-   "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos di",
-   "Em meio à onda de calor, Nordeste registra temperaturas de até 41° C nos próximos dias",
-   "Queimadas no Pará: fumaça compromete a qualidade do ar e previsão indica chuvas abaixo da média nos próximos meses"
+   "Região Sul concentra as chuvas nos próximos dias, enquanto frente fria pode ampliar as precipitações no Centro-Oeste e S",
+   "Com avisos sobre eventos climáticos, Inmet reforça aplicativo do Governo de apoio ao produtor rural",
+   "BOLETIM AGROCLIMATOLÓGICO MENSAL - DEZEMBRO/2026"
   ]
  },
  "cemaden": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -208,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-11T15:01:12+00:00",
-  "lidos": 21,
-  "novos": 0,
+  "em": "2026-12-12T07:42:59+00:00",
+  "lidos": 22,
+  "novos": 1,
   "exemplos": [
    "Reconhecida emergência em 13 cidades gaúchas afetadas por desastres",
-   "Reconhecida emergência em 52 cidades afetadas por desastres",
-   "Reconhecida emergência em 43 cidades afetadas por desastres"
+   "Reconhecida emergência em 43 cidades afetadas por desastres",
+   "Reconhecida emergência em oito cidades catarinenses afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-11T15:01:12+00:00",
+  "em": "2026-12-12T07:42:59+00:00",
   "lidos": 20,
-  "novos": 15,
+  "novos": 18,
   "exemplos": [
-   "Federalização ou privatização: como são os dois caminhos possíveis para o BRB",
-   "Veja quem são os distritais investigados pelo MPDFT por desvio de emendas",
-   "Despedida de Arimateia reúne familiares e amigos em Taguatinga"
+   "Menina que morreu ao cair do 12º andar vivia com pais adotivos havia 3 meses",
+   "Caixa firma acordo de avaliação com BRB, mas descarta obrigação de aporte",
+   "Carreta carregada de algodão tomba perto de Formosa (GO)"
   ]
  }
 }

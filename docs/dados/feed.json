@@ -1,5 +1,80 @@
 [
  {
+  "t": "Quatro estados estão em nível de alerta para alta de covid-19",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "COVID-19",
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 13.5,
+  "se": "2026-49",
+  "r": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. Alguns estados entraram recentemente no nível de alerta: Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais. A alta se…",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "atencao"
+ },
+ {
+  "t": "Secretaria de Saúde municipal emite alerta após surto de Covid-19 em Cerqueira César",
+  "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/secretaria-de-saude-municipal-emite-alerta-apos-surto-de-covid-19-em-cerqueira-cesar.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 12.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+  "u": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Alertas e atualizações epidemiológicas",
+  "e": "Américas",
+  "a": [
+   "Hantavirose"
+  ],
+  "p": 11.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "animal",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos confirmados de Mpox chegam a 35 e doença já atinge quatro cidades de Mato Grosso do Sul",
+  "u": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/11/casos-confirmados-de-mpox-chegam-a-35-e-doenca-ja-atinge-quatro-cidades-de-mato-grosso-do-sul.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação dos grupos recomendados",
   "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados",
   "d": "2026-12-11",
@@ -34,6 +109,168 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados",
+  "u": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforcam-medidas-de-prevencao-e",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-49",
+  "r": "Covid-19: MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Paraíba registra aumento de quase 14% nos casos de dengue em dois meses e 15 mortes em 2026, aponta boletim epidemiológico",
+  "u": "https://g1.globo.com/google/amp/pb/paraiba/noticia/2026/12/11/paraiba-registra-aumento-de-quase-14percent-nos-casos-de-dengue-em-dois-meses-e-15-mortes-em-2026-aponta-boletim-epidemiologico.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 10.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Secretaria de Saúde confirma dois casos de Mpox em Rio Verde",
+  "u": "https://g1.globo.com/google/amp/go/goias/videos-ja-2-edicao/video/secretaria-de-saude-confirma-dois-casos-de-mpox-em-rio-verde-15328810.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas",
+  "u": "https://www.paho.org/es/noticias/11-12-2026-ops-pide-reforzar-vacunacion-ante-expansion-fiebre-amarilla-hacia-nuevas-zonas",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Notícias",
+  "e": "Américas",
+  "a": [
+   "Febre amarela"
+  ],
+  "p": 9.0,
+  "se": "2026-49",
+  "r": "PAHO calls for stronger vaccination efforts as yellow fever spreads to new areas of the Americas Cristina Mitchell 11 Dec 2026",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "After months of conflict, CDC changes US measles death total",
+  "u": "https://edition.cnn.com/2026/12/11/health/cdc-measles-death-count",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "CNN",
+  "fn": "CNN | Health",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 8.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Com 466 casos de dengue, Gurupi reforça prevenção",
+  "u": "https://g1.globo.com/to/tocantins/videos-ja-1-edicao-to/video/com-466-casos-de-dengue-gurupi-reforca-prevencao-15327939.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Tempestades retornam ao Rio Grande do Sul a partir do fim de semana",
+  "u": "https://estado.rs.gov.br/tempestades-retornam-ao-rio-grande-do-sul-a-partir-do-fim-de-semana",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Portal do Estado do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Divinópolis registra 262 casos de sífilis em 2026; 21 são congênitos",
+  "u": "https://g1.globo.com/google/amp/mg/centro-oeste/videos-mgtv-1-edicao/video/divinopolis-registra-262-casos-de-sifilis-em-2026-21-sao-congenitos-15327969.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Sífilis"
+  ],
+  "p": 6.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "bacteria",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Após 4 décadas, SP não registra casos de transmissão vertical de HIV",
+  "u": "https://www.cnnbrasil.com.br/saude/apos-4-decadas-sp-nao-registra-casos-de-transmissao-vertical-de-hiv/",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 6.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",

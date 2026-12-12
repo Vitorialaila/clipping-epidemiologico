@@ -1,25 +1,25 @@
 {
- "quando": "2026-12-11T12:03",
+ "quando": "2026-12-12T04:56",
  "ok": true,
  "motivo": "ok",
  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
- "confirmados": 2604,
- "provaveis": 90,
- "suspeitos": 2559,
- "dados_ate": "2026-12-10",
+ "confirmados": 2692,
+ "provaveis": 95,
+ "suspeitos": 2575,
+ "dados_ate": "2026-12-11",
  "por_classe": {
-  "null": 56,
-  "Confirmado": 2604,
-  "Descartado": 5951,
-  "Provável": 90,
-  "Suspeito": 2559,
-  "Perda de seguimento": 677,
+  "null": 55,
+  "Confirmado": 2692,
+  "Descartado": 6155,
+  "Provável": 95,
+  "Suspeito": 2575,
+  "Perda de seguimento": 675,
   "Exclusão": 41
  },
  "datas": [
   [
    1767484800000,
-   1796860800000
+   1796947200000
   ]
  ],
  "semana_vs_notificacao": [
@@ -61,7 +61,7 @@
   [
    49,
    "2026-12-06",
-   "2026-12-10"
+   "2026-12-11"
   ]
  ]
 }
