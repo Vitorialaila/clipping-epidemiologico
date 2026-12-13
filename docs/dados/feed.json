@@ -1,5 +1,78 @@
 [
  {
+  "t": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+  "u": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/alerta-para-casos-suspeitos-de-mpox-sesapi-reforca-importancia-de-isolamento-de-pessoas-15330446.ghtml",
+  "d": "2026-12-12",
+  "df": "12 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-de-sp-alerta-para-temporais-e-chuva-intensa-ate-domingo-13/",
+  "d": "2026-12-12",
+  "df": "12 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Santarém tem segunda morte por intoxicação causada por queimadas",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
+  "d": "2026-12-12",
+  "df": "12 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-49",
+  "r": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19 responde por 58% das mortes por síndromes respiratórias no Brasil",
+  "u": "https://www.cnnbrasil.com.br/saude/covid-19-responde-por-58-das-mortes-por-sindromes-respiratorias-no-brasil/",
+  "d": "2026-12-12",
+  "df": "12 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Quatro estados estão em nível de alerta para alta de covid-19",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
   "d": "2026-12-11",
@@ -235,6 +308,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Adamantina confirma caso de esporotricose humana; doença é causada por fungos",
+  "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/adamantina-confirma-caso-de-esporotricose-humana-doenca-e-causada-por-fungos.ghtml",
+  "d": "2026-12-11",
+  "df": "11 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Micoses endêmicas"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "fungo",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Divinópolis registra 262 casos de sífilis em 2026; 21 são congênitos",
@@ -764,6 +855,25 @@
   "c": "atencao"
  },
  {
+  "t": "Defesa Civil envia 51 alertas de temporal nesta quarta-feira (9) e mantém Gabinete Especial da Operação El Niño mobilizado",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-envia-51-alertas-de-temporal-nesta-quarta-feira-9-e-mantem-gabinete-especial-da-operacao-el-nino-mobilizado/",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-49",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Aumentam os casos de meningite em Santa Catarina",
   "u": "https://g1.globo.com/hora1/video/aumentam-os-casos-de-meningite-em-santa-catarina-15319452.ghtml",
   "d": "2026-12-09",
@@ -945,6 +1055,24 @@
   "c": "atencao"
  },
  {
+  "t": "Com alta nos casos de Covid, cidade no ES cancela eventos de Natal e ensaio de escola de samba",
+  "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/09/com-alta-nos-casos-de-covid-cidade-no-es-cancela-eventos-de-natal-e-ensaio-de-escola-de-samba.ghtml",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-49",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "HDT realiza ação de prevenção ao HIV e outras ISTs no Araguaia Shopping",
   "u": "https://goias.gov.br/saude/hdt-realiza-acao-de-prevencao-ao-hiv-e-outras-ists-no-araguaia-shopping/",
   "d": "2026-12-09",
@@ -1033,6 +1161,24 @@
   "se": "2026-49",
   "r": "",
   "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Africa CDC and partners call for urgent action to end childhood lead poisoning in Africa",
+  "u": "https://africacdc.org/news-item/africa-cdc-and-partners-call-for-urgent-action-to-end-childhood-lead-poisoning-in-africa/",
+  "d": "2026-12-09",
+  "df": "09 dez 2026",
+  "f": "Africa CDC",
+  "fn": "Africa CDC | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Intoxicações"
+  ],
+  "p": 5.0,
+  "se": "2026-49",
+  "r": "Health leaders highlight a silent but entirely preventable threat to children’s health and potential, and call for it to be recognised as a continental priority ADDIS ABABA, 9 December 2026 – Africa CDC, the Partnership for a Lead-Free Future (PLF), Pure…",
+  "i": "quimico",
   "m": [],
   "c": "monitoramento"
  },
