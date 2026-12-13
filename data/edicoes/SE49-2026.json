@@ -1,0 +1,694 @@
+{
+ "titulo": "Clipping Epidemiológico",
+ "subtitulo": "Sala de Situação de Saúde - UnB | Residência de Vigilância em Saúde",
+ "instituicoes": [
+  "Sala de Situação de Saúde - UnB",
+  "Residência de Vigilância em Saúde"
+ ],
+ "rodape": "",
+ "se_codigo": "2026-49",
+ "se_numero": "49",
+ "se_ano": 2026,
+ "rotulo": "SE 49/2026",
+ "periodo": "6 a 12 de dezembro de 2026",
+ "data_geracao": "13 de dezembro de 2026",
+ "gerado_em": "2026-12-13T13:41:21+00:00",
+ "panorama": "",
+ "principal": {
+  "ancora": "n1",
+  "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
+  "titulo_original": "Quatro estados estão em nível de alerta para alta de covid-19",
+  "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. Alguns estados entraram recentemente no nível de alerta: Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais. A alta se concentra na região central e mais ao sul do país (Goiás, Mato Grosso, Mato Grosso do Sul, Distrito Federal, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul) e começa a avançar em estados do Nordeste como Bahia, Pernambuco e Sergipe.",
+  "local": "Brasil",
+  "agravo": "COVID-19",
+  "escopo": "DF",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "data": "2026-12-11",
+  "data_fmt": "11 dez 2026",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
+  "dominio": "agenciabrasil.ebc.com.br",
+  "nota_ia": null,
+  "pontuacao": 13.5,
+  "n": 1,
+  "paises": [
+   "BRA"
+  ],
+  "uf": "DF",
+  "icone": "respiratorio",
+  "visual": {
+   "tipo": "mapa",
+   "src": "edicoes/img/SE49-2026/n1.svg"
+  }
+ },
+ "secoes": [
+  {
+   "escopo": "DF",
+   "nome": "Distrito Federal",
+   "itens": [
+    {
+     "ancora": "n4",
+     "titulo": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+     "titulo_original": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+     "resumo": "A Secretaria de Saúde do Distrito Federal (SES-DF) abriu uma investigação epidemiológica para apurar um surto de doença diarreica aguda registrado entre participantes de um lanche coletivo realizado em uma escola particular de Vicente Pires. O evento ocorreu na manhã de sexta-feira (4/12) e mobilizou equipes de vigilância após diversas pessoas procurarem atendimento médico com sintomas semelhantes no mesmo dia. O alerta chegou à pasta por meio de uma notificação feita por um hospital da rede privada, que recebeu os pacientes.",
+     "local": "Brasil",
+     "agravo": "Doenças transmitidas por alimentos e água",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-06",
+     "data_fmt": "06 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549947-secretaria-de-saude-investiga-surto-de-diarreia-apos-lanche-em-escola-de-vicente-pires.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 13.0,
+     "n": 4,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "agua",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n4.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Brasil",
+   "nome": "Brasil",
+   "itens": [
+    {
+     "ancora": "n2",
+     "titulo": "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos dias",
+     "titulo_original": "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos dias",
+     "resumo": "INMET emitiu aviso laranja para tempestades em áreas de seis estados, e o tempo instável deve continuar até o início da próxima semana A previsão indica a persistência de condições de instabilidade atmosférica sobre grande parte do centro-sul do Brasil e países vizinhos, especialmente Paraguai, Uruguai e norte da Argentina.",
+     "local": "",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "INMET | Notícias",
+     "sigla": "INMET",
+     "data": "2026-12-09",
+     "data_fmt": "09 dez 2026",
+     "url": "https://portal.inmet.gov.br/noticias/instabilidades-persistem-no-centro-sul-do-brasil-com-previsão-de-pancadas-fortes-tempestades-e-granizo-nos-próximos-dias",
+     "dominio": "portal.inmet.gov.br",
+     "nota_ia": null,
+     "pontuacao": 13.5,
+     "n": 2,
+     "paises": [
+      "BRA",
+      "PRY",
+      "URY",
+      "ARG"
+     ],
+     "uf": "MS",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n2.svg"
+     }
+    },
+    {
+     "ancora": "n3",
+     "titulo": "Defesa Civil alerta para chuvas intensas, vendavais, raios e granizo em Ibatiba",
+     "titulo_original": "Defesa Civil alerta para chuvas intensas, vendavais, raios e granizo em Ibatiba",
+     "resumo": "",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+     "sigla": "Defesa Civil",
+     "data": "2026-12-08",
+     "data_fmt": "08 dez 2026",
+     "url": "https://www.ibatiba.es.gov.br/noticia/ler/3278/defesa-civil-alerta-para-chuvas-intensas-vendavais-raios-e-granizo-em-ibatiba",
+     "dominio": "ibatiba.es.gov.br",
+     "nota_ia": null,
+     "pontuacao": 13.5,
+     "n": 3,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n3.svg"
+     }
+    },
+    {
+     "ancora": "n6",
+     "titulo": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+     "titulo_original": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+     "resumo": "Adicione o g1 como Fonte Preferida no Google O Piauí contabiliza oito casos confirmados de mpox em 2026, segundo dados do painel epidemiológico do Ministério da Saúde, consultado pelo g1 nesta segunda-feira (7). Outros 21 casos são considerados suspeitos. Segundo a Secretaria de Estado da Saúde (Sesapi), um dos casos confirmados é de um morador de Fortaleza (CE), que recebeu o diagnóstico durante passagem pelo Piauí.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-07",
+     "data_fmt": "07 dez 2026",
+     "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/mpox-piaui-casos-confirmados-e-sob-investigacao.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 6,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "PI",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n6.svg"
+     }
+    },
+    {
+     "ancora": "n7",
+     "titulo": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
+     "titulo_original": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
+     "resumo": "Surto de H5N1 atinge sete continentes, incluindo a Antártida, e vacas leiteiras nos EUA. O maior risco é para quem lida com animais No final de novembro, a Organização Mundial da Saúde (OMS) recebeu dos Estados Unidos a notificação de mais três casos de gripe aviária em humanos no estado de Washington, uma das pessoas morreu. Os infectados trabalhavam em fazendas leiteiras no condado de Yakima. Hoje, são 76 casos confirmados de gripe aviária em humanos e três mortes no país. “O maior surto de gripe aviária da história está acontecendo agora. Chegou a sete continentes.",
+     "local": "",
+     "agravo": "Influenza por novo subtipo",
+     "escopo": "Brasil",
+     "fonte": "Metrópoles",
+     "sigla": "Metrópoles",
+     "data": "2026-12-06",
+     "data_fmt": "06 dez 2026",
+     "url": "https://www.metropoles.com/saude/surto-de-gripe-aviaria-e-o-maior-da-historia-diz-biomedica-virologista",
+     "dominio": "metropoles.com",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 7,
+     "paises": [
+      "BRA",
+      "USA"
+     ],
+     "uf": "",
+     "icone": "respiratorio",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n7.svg"
+     }
+    },
+    {
+     "ancora": "n8",
+     "titulo": "Alagamentos aumentam preocupação com casos de leptospirose na região",
+     "titulo_original": "Alagamentos aumentam preocupação com casos de leptospirose na região",
+     "resumo": "Além dos transtornos provocados pelos temporais que atingem a região nas últimas semanas, a leptospirose também acende um alerta. Água contaminada pode causar a doença.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-10",
+     "data_fmt": "10 dez 2026",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj1-tv-rio-sul/video/alagamentos-aumentam-preocupacao-com-casos-de-leptospirose-na-regiao-15324714.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 12.0,
+     "n": 8,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "agua",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n8.svg"
+     }
+    },
+    {
+     "ancora": "n9",
+     "titulo": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+     "titulo_original": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+     "resumo": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+     "local": "",
+     "agravo": "Mpox",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-12",
+     "data_fmt": "12 dez 2026",
+     "url": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/alerta-para-casos-suspeitos-de-mpox-sesapi-reforca-importancia-de-isolamento-de-pessoas-15330446.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 9,
+     "paises": [
+      "BRA",
+      "UKR"
+     ],
+     "uf": "PI",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE49-2026/n9.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Américas",
+   "nome": "Américas",
+   "itens": [
+    {
+     "ancora": "n5",
+     "titulo": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+     "titulo_original": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+     "resumo": "| | During the second half of 2026, cases of yellow fever have been reported in areas with no previously documented yellow fever transmission in some countries of the Americas Region. In light of this situation, the Pan American Health Organization / World Health Organization (PAHO / WHO) reiterates its call for Member States to strengthen surveillance, intensify vaccination efforts among at-risk populations, and reinforce preventive measures for people traveling to areas with yellow fever transmission, ensuring they receive timely information and have adequate protection.",
+     "local": "",
+     "agravo": "Febre amarela",
+     "escopo": "Américas",
+     "fonte": "OPAS | Alertas e atualizações epidemiológicas",
+     "sigla": "OPAS",
+     "data": "2026-12-10",
+     "data_fmt": "10 dez 2026",
+     "url": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
+     "dominio": "paho.org",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 5,
+     "paises": [],
+     "uf": "",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "icone"
+     }
+    },
+    {
+     "ancora": "n10",
+     "titulo": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+     "titulo_original": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+     "resumo": "| | Given the reporting in 2026 of hantavirus infection cases in areas with no previous or no recent reports, and the increase in cases and in case fatality in some Southern Cone countries, the Pan American Health Organization / World Health Organization (PAHO/WHO) reiterates to Member States the need to strengthen epidemiological surveillance, ensure timely diagnosis and appropriate case management, and promote intersectoral actions to reduce environmental and occupational risks. PAHO/WHO also recommends strengthening prevention measures and risk communication aimed at exposed populations. |",
+     "local": "",
+     "agravo": "Hantavirose",
+     "escopo": "Américas",
+     "fonte": "OPAS | Alertas e atualizações epidemiológicas",
+     "sigla": "OPAS",
+     "data": "2026-12-11",
+     "data_fmt": "11 dez 2026",
+     "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
+     "dominio": "paho.org",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 10,
+     "paises": [],
+     "uf": "",
+     "icone": "animal",
+     "visual": {
+      "tipo": "icone"
+     }
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "ancora": "n1",
+   "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
+   "titulo_original": "Quatro estados estão em nível de alerta para alta de covid-19",
+   "resumo": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. Alguns estados entraram recentemente no nível de alerta: Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais. A alta se concentra na região central e mais ao sul do país (Goiás, Mato Grosso, Mato Grosso do Sul, Distrito Federal, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul) e começa a avançar em estados do Nordeste como Bahia, Pernambuco e Sergipe.",
+   "local": "Brasil",
+   "agravo": "COVID-19",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-11",
+   "data_fmt": "11 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 1,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n1.svg"
+   }
+  },
+  {
+   "ancora": "n2",
+   "titulo": "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos dias",
+   "titulo_original": "Instabilidades persistem no centro-sul do Brasil, com previsão de pancadas fortes, tempestades e granizo nos próximos dias",
+   "resumo": "INMET emitiu aviso laranja para tempestades em áreas de seis estados, e o tempo instável deve continuar até o início da próxima semana A previsão indica a persistência de condições de instabilidade atmosférica sobre grande parte do centro-sul do Brasil e países vizinhos, especialmente Paraguai, Uruguai e norte da Argentina.",
+   "local": "",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "INMET | Notícias",
+   "sigla": "INMET",
+   "data": "2026-12-09",
+   "data_fmt": "09 dez 2026",
+   "url": "https://portal.inmet.gov.br/noticias/instabilidades-persistem-no-centro-sul-do-brasil-com-previsão-de-pancadas-fortes-tempestades-e-granizo-nos-próximos-dias",
+   "dominio": "portal.inmet.gov.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 2,
+   "paises": [
+    "BRA",
+    "PRY",
+    "URY",
+    "ARG"
+   ],
+   "uf": "MS",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n2.svg"
+   }
+  },
+  {
+   "ancora": "n3",
+   "titulo": "Defesa Civil alerta para chuvas intensas, vendavais, raios e granizo em Ibatiba",
+   "titulo_original": "Defesa Civil alerta para chuvas intensas, vendavais, raios e granizo em Ibatiba",
+   "resumo": "",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+   "sigla": "Defesa Civil",
+   "data": "2026-12-08",
+   "data_fmt": "08 dez 2026",
+   "url": "https://www.ibatiba.es.gov.br/noticia/ler/3278/defesa-civil-alerta-para-chuvas-intensas-vendavais-raios-e-granizo-em-ibatiba",
+   "dominio": "ibatiba.es.gov.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 3,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n3.svg"
+   }
+  },
+  {
+   "ancora": "n4",
+   "titulo": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+   "titulo_original": "Secretaria de Saúde investiga surto de diarreia após lanche em escola de Vicente Pires",
+   "resumo": "A Secretaria de Saúde do Distrito Federal (SES-DF) abriu uma investigação epidemiológica para apurar um surto de doença diarreica aguda registrado entre participantes de um lanche coletivo realizado em uma escola particular de Vicente Pires. O evento ocorreu na manhã de sexta-feira (4/12) e mobilizou equipes de vigilância após diversas pessoas procurarem atendimento médico com sintomas semelhantes no mesmo dia. O alerta chegou à pasta por meio de uma notificação feita por um hospital da rede privada, que recebeu os pacientes.",
+   "local": "Brasil",
+   "agravo": "Doenças transmitidas por alimentos e água",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-06",
+   "data_fmt": "06 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7549947-secretaria-de-saude-investiga-surto-de-diarreia-apos-lanche-em-escola-de-vicente-pires.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 13.0,
+   "n": 4,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "agua",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n4.svg"
+   }
+  },
+  {
+   "ancora": "n5",
+   "titulo": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+   "titulo_original": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+   "resumo": "| | During the second half of 2026, cases of yellow fever have been reported in areas with no previously documented yellow fever transmission in some countries of the Americas Region. In light of this situation, the Pan American Health Organization / World Health Organization (PAHO / WHO) reiterates its call for Member States to strengthen surveillance, intensify vaccination efforts among at-risk populations, and reinforce preventive measures for people traveling to areas with yellow fever transmission, ensuring they receive timely information and have adequate protection.",
+   "local": "",
+   "agravo": "Febre amarela",
+   "escopo": "Américas",
+   "fonte": "OPAS | Alertas e atualizações epidemiológicas",
+   "sigla": "OPAS",
+   "data": "2026-12-10",
+   "data_fmt": "10 dez 2026",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
+   "dominio": "paho.org",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 5,
+   "paises": [],
+   "uf": "",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "icone"
+   }
+  },
+  {
+   "ancora": "n6",
+   "titulo": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+   "titulo_original": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+   "resumo": "Adicione o g1 como Fonte Preferida no Google O Piauí contabiliza oito casos confirmados de mpox em 2026, segundo dados do painel epidemiológico do Ministério da Saúde, consultado pelo g1 nesta segunda-feira (7). Outros 21 casos são considerados suspeitos. Segundo a Secretaria de Estado da Saúde (Sesapi), um dos casos confirmados é de um morador de Fortaleza (CE), que recebeu o diagnóstico durante passagem pelo Piauí.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-07",
+   "data_fmt": "07 dez 2026",
+   "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/07/mpox-piaui-casos-confirmados-e-sob-investigacao.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 6,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "PI",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n6.svg"
+   }
+  },
+  {
+   "ancora": "n7",
+   "titulo": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
+   "titulo_original": "\"Surto de gripe aviária é o maior da história\", diz biomédica virologista",
+   "resumo": "Surto de H5N1 atinge sete continentes, incluindo a Antártida, e vacas leiteiras nos EUA. O maior risco é para quem lida com animais No final de novembro, a Organização Mundial da Saúde (OMS) recebeu dos Estados Unidos a notificação de mais três casos de gripe aviária em humanos no estado de Washington, uma das pessoas morreu. Os infectados trabalhavam em fazendas leiteiras no condado de Yakima. Hoje, são 76 casos confirmados de gripe aviária em humanos e três mortes no país. “O maior surto de gripe aviária da história está acontecendo agora. Chegou a sete continentes.",
+   "local": "",
+   "agravo": "Influenza por novo subtipo",
+   "escopo": "Brasil",
+   "fonte": "Metrópoles",
+   "sigla": "Metrópoles",
+   "data": "2026-12-06",
+   "data_fmt": "06 dez 2026",
+   "url": "https://www.metropoles.com/saude/surto-de-gripe-aviaria-e-o-maior-da-historia-diz-biomedica-virologista",
+   "dominio": "metropoles.com",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 7,
+   "paises": [
+    "BRA",
+    "USA"
+   ],
+   "uf": "",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n7.svg"
+   }
+  },
+  {
+   "ancora": "n8",
+   "titulo": "Alagamentos aumentam preocupação com casos de leptospirose na região",
+   "titulo_original": "Alagamentos aumentam preocupação com casos de leptospirose na região",
+   "resumo": "Além dos transtornos provocados pelos temporais que atingem a região nas últimas semanas, a leptospirose também acende um alerta. Água contaminada pode causar a doença.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-10",
+   "data_fmt": "10 dez 2026",
+   "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj1-tv-rio-sul/video/alagamentos-aumentam-preocupacao-com-casos-de-leptospirose-na-regiao-15324714.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 12.0,
+   "n": 8,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "agua",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n8.svg"
+   }
+  },
+  {
+   "ancora": "n9",
+   "titulo": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+   "titulo_original": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+   "resumo": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+   "local": "",
+   "agravo": "Mpox",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-12",
+   "data_fmt": "12 dez 2026",
+   "url": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/alerta-para-casos-suspeitos-de-mpox-sesapi-reforca-importancia-de-isolamento-de-pessoas-15330446.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 9,
+   "paises": [
+    "BRA",
+    "UKR"
+   ],
+   "uf": "PI",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE49-2026/n9.svg"
+   }
+  },
+  {
+   "ancora": "n10",
+   "titulo": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+   "titulo_original": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+   "resumo": "| | Given the reporting in 2026 of hantavirus infection cases in areas with no previous or no recent reports, and the increase in cases and in case fatality in some Southern Cone countries, the Pan American Health Organization / World Health Organization (PAHO/WHO) reiterates to Member States the need to strengthen epidemiological surveillance, ensure timely diagnosis and appropriate case management, and promote intersectoral actions to reduce environmental and occupational risks. PAHO/WHO also recommends strengthening prevention measures and risk communication aimed at exposed populations. |",
+   "local": "",
+   "agravo": "Hantavirose",
+   "escopo": "Américas",
+   "fonte": "OPAS | Alertas e atualizações epidemiológicas",
+   "sigla": "OPAS",
+   "data": "2026-12-11",
+   "data_fmt": "11 dez 2026",
+   "url": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
+   "dominio": "paho.org",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 10,
+   "paises": [],
+   "uf": "",
+   "icone": "animal",
+   "visual": {
+    "tipo": "icone"
+   }
+  }
+ ],
+ "outras": [
+  {
+   "titulo": "Secretaria de Saúde municipal emite alerta após surto de Covid-19 em Cerqueira César",
+   "fonte": "G1",
+   "data_fmt": "11 dez 2026",
+   "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/secretaria-de-saude-municipal-emite-alerta-apos-surto-de-covid-19-em-cerqueira-cesar.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Casos confirmados de Mpox chegam a 35 e doença já atinge quatro cidades de Mato Grosso do Sul",
+   "fonte": "G1",
+   "data_fmt": "11 dez 2026",
+   "url": "https://g1.globo.com/google/amp/ms/mato-grosso-do-sul/noticia/2026/12/11/casos-confirmados-de-mpox-chegam-a-35-e-doenca-ja-atinge-quatro-cidades-de-mato-grosso-do-sul.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Governo libera R$ 1 milhão para ajuda no combate a queimadas no Pará",
+   "fonte": "Agência Brasil",
+   "data_fmt": "10 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-libera-rs-1-milhao-para-ajuda-no-combate-a-queimadas-no-para",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Casos de covid ainda estão em alta no estado do Rio",
+   "fonte": "Agência Brasil",
+   "data_fmt": "10 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação",
+   "fonte": "G1",
+   "data_fmt": "09 dez 2026",
+   "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/guaira-sp-investiga-primeiro-caso-suspeito-de-mpox-paciente-esta-em-observacao.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
+   "fonte": "CNN Brasil",
+   "data_fmt": "09 dez 2026",
+   "url": "https://www.cnnbrasil.com.br/saude/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026/",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Mpox: Piauí registra oito casos confirmados da doença em 2026",
+   "fonte": "G1",
+   "data_fmt": "08 dez 2026",
+   "url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/mpox-piaui-registra-oito-casos-confirmados-da-doenca-em-2026-15316771.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença",
+   "fonte": "G1",
+   "data_fmt": "08 dez 2026",
+   "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/08/mossoro-confirma-primeiro-caso-de-mpox-cidade-tem-outras-seis-notificacoes-da-doenca.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "São João del-Rei registra aumento de casos de sarna e Covid, e Mpox também preocupa",
+   "fonte": "G1",
+   "data_fmt": "08 dez 2026",
+   "url": "https://g1.globo.com/google/amp/mg/zona-da-mata/mg1-zona-da-mata/video/sao-joao-del-rei-registra-aumento-de-casos-de-sarna-e-covid-e-mpox-tambem-preocupa-15318296.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Secretária de Saúde de SC divulga alerta para aumento de casos de meningite",
+   "fonte": "G1",
+   "data_fmt": "08 dez 2026",
+   "url": "https://g1.globo.com/sc/santa-catarina/videos-nsc-noticias/video/secretaria-de-saude-de-sc-divulga-alerta-para-aumento-de-casos-de-meningite-15318763.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Mpox na Paraíba: casos confirmados chegam a 50; índice cresce quase 20% em quatro dias",
+   "fonte": "G1",
+   "data_fmt": "07 dez 2026",
+   "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/07/mpox-na-paraiba-casos-confirmados-chegam-a-50-indice-cresce-em-quatro-dias.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)",
+   "fonte": "Defesa Civil",
+   "data_fmt": "12 dez 2026",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-de-sp-alerta-para-temporais-e-chuva-intensa-ate-domingo-13/",
+   "escopo": "Brasil"
+  }
+ ],
+ "total_coletado": 423,
+ "fontes": [
+  "Africa CDC",
+  "Agência Brasil",
+  "Agência Fiocruz de Notícias",
+  "CDC",
+  "CNN",
+  "CNN Brasil",
+  "Cemaden",
+  "Correio Braziliense",
+  "Defesa Civil",
+  "Defesa Civil Nacional",
+  "ECDC",
+  "G1",
+  "INMET",
+  "Metrópoles",
+  "Ministério da Saúde",
+  "OMS",
+  "OPAS",
+  "SES-GO"
+ ],
+ "ia": false,
+ "contagem_escopo": {
+  "DF": 2,
+  "Brasil": 6,
+  "Américas": 2,
+  "Internacional": 0
+ },
+ "mapa": "edicoes/img/SE49-2026/mapa-semana.svg",
+ "mapa_escuro": "edicoes/img/SE49-2026/mapa-semana-escuro.svg",
+ "pdf": "edicoes/clipping-SE49-2026.pdf"
+}

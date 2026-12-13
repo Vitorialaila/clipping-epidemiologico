@@ -1,5 +1,28 @@
 [
  {
+  "id": "44e75e7b43f092",
+  "titulo": "Mega da Virada vem aí, com premiação de R$ 1 bilhão, muitos sonhos e bolões",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552564-mega-da-virada-vem-ai-com-premiacao-de-rs-1-bilhao-muitos-sonhos-e-boloes.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-13",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-13T13:25:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "e02fd17f498b38",
   "titulo": "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
   "url": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/alerta-para-casos-suspeitos-de-mpox-sesapi-reforca-importancia-de-isolamento-de-pessoas-15330446.ghtml",
@@ -438,6 +461,29 @@
   "motivo": ""
  },
  {
+  "id": "17b1635b1a6250",
+  "titulo": "Arquidiocese de Brasília lamenta morte de padre aos 39 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7553650-arquidiocese-de-brasilia-lamenta-morte-de-padre-aos-39-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-12",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-13T13:25:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "16fff2cb53c209",
   "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19",
@@ -809,6 +855,29 @@
   "termos_evento": [],
   "categoria": "atencao",
   "motivo": "Micoses endêmicas (notificação semanal) · confirma · Brasil"
+ },
+ {
+  "id": "a2cf3ef1ab86e4",
+  "titulo": "Tempestades retornam ao Rio Grande do Sul a partir do fim de semana",
+  "url": "https://www.estado.rs.gov.br/tempestades-retornam-ao-rio-grande-do-sul-a-partir-do-fim-de-semana",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Portal do Estado do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-11",
+  "data_estimada": false,
+  "se": "2026-49",
+  "descricao": "",
+  "coletado_em": "2026-12-13T13:25:42+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "7e38fabf59bf22",
