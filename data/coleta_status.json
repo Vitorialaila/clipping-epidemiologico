@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 2365,
   "novos": 0,
   "exemplos": [
@@ -90,17 +90,17 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
-   "COMMUNIQUE: CONTINUATION OF THE 16TH ORDINARY MEETING OF THE AFRICA CDC GOVERNING BOARD",
+   "Communiqué: Continuation of the 16th Ordinary Meeting of the Africa CDC Governing Board",
    "Africa CDC and partners call for urgent action to end childhood lead poisoning in Africa",
    "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity"
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,17 +120,17 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
    "Santarém tem segunda morte por intoxicação causada por queimadas",
-   "Saúde inaugura base em Recife para agilizar resposta a emergências",
-   "Quatro estados estão em nível de alerta para alta de covid-19"
+   "Saúde inaugura base em Recife para agilizar resposta a emergências"
   ]
  },
  "ses-go": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -140,19 +140,19 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 6,
   "exemplos": [
-   "Governo confirma mais 31 atrações musicais para a posse de Lula",
-   "Mega-Sena sorteia prêmio de R$ 12 milhões neste domingo",
-   "Acesso às praias do Rio terá controle e revista a partir de domingo"
+   "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
+   "Brasil terá CEP Digital para identificar endereços com mais precisão",
+   "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-13T13:25:42+00:00",
-  "lidos": 622,
-  "novos": 0,
+  "em": "2026-12-14T05:04:39+00:00",
+  "lidos": 560,
+  "novos": 2,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
    "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
@@ -160,9 +160,9 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-13T13:25:42+00:00",
-  "lidos": 58,
-  "novos": 0,
+  "em": "2026-12-14T05:04:39+00:00",
+  "lidos": 53,
+  "novos": 1,
   "exemplos": [
    "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
    "Esporotricose: doença que afeta gatos também pode contaminar humanos",
@@ -170,7 +170,7 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -180,27 +180,21 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 27,
   "novos": 0,
   "exemplos": [
+   "It was shaping up to be my best career day. Then came a surprise cancer diagnosis",
    "After months of conflict, CDC changes US measles death total",
-   "What families need to discuss about medical aid in dying",
-   "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants"
+   "What families need to discuss about medical aid in dying"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-13T13:25:42+00:00",
-  "lidos": 31,
-  "novos": 0,
-  "exemplos": [
-   "After months of conflict, CDC changes US measles death total",
-   "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
-   "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think"
-  ]
+  "em": "2026-12-14T05:04:39+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20CDC%20cases%20OR%20virus%20OR%20infections%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
  },
  "inmet": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -210,7 +204,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-13T13:25:42+00:00",
-  "lidos": 22,
-  "novos": 1,
+  "em": "2026-12-14T05:04:39+00:00",
+  "lidos": 31,
+  "novos": 4,
   "exemplos": [
-   "Reconhecida emergência em 18 cidades gaúchas afetadas por desastres",
-   "Reconhecida emergência em 13 cidades gaúchas afetadas por desastres",
-   "Reconhecida emergência em 21 cidades afetadas por desastres"
+   "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
+   "Reconhecida emergência em cidade piauiense afetada pela seca",
+   "Reconhecida emergência em 13 cidades gaúchas afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-13T13:25:42+00:00",
+  "em": "2026-12-14T05:04:39+00:00",
   "lidos": 20,
-  "novos": 2,
+  "novos": 7,
   "exemplos": [
-   "Arquidiocese de Brasília lamenta morte de padre aos 39 anos",
-   "Mega da Virada vem aí, com premiação de R$ 1 bilhão, muitos sonhos e bolões",
-   "PMDF prende suspeito de atacar servidora na Asa Sul com pedrada"
+   "Tiros e morte, na Vila Planalto, marcam noite de sábado (12/12)",
+   "Duas apostas do DF acertam a quina da Mega-Sena e levam quase R$ 27 mil",
+   "Jogador de flag football morre após mal-estar durante campeonato"
   ]
  }
 }
