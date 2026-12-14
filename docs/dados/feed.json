@@ -1,5 +1,224 @@
 [
  {
+  "t": "Casos confirmados de Mpox passam de 9 para 42 em menos de um mês no Maranhão",
+  "u": "https://g1.globo.com/google/amp/ma/maranhao/noticia/2026/12/14/casos-confirmados-de-mpox-passam-de-9-para-42-em-menos-de-um-mes-no-maranhao.ghtml",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-50",
+  "r": "Quatro ruas foram interditadas pelo Corpo de Bombeiros no entorno da Rua 25 de Março, no centro da cidade de São Paulo, devido a um incêndio que atingiu pelo menos sete imóveis na área. Um prédio de cerca de dez andares continua em chamas e há risco de…",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Polícia vai ouvir presidente de time e brigadistas após morte de jogador de flag football",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554323-policia-vai-ouvir-presidente-de-time-e-brigadistas-apos-morte-de-jogador-de-flag-football.html",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Caio Vieira, cineasta mineiro, morre aos 30 anos; família aponta complicação após infecção por mpox",
+  "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/cineasta-mineiro-caio-vieira-morreu-apos-desenvolver-doenca-neurologica-rara-associada-a-mpox-diz-familia.ghtml",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de mpox sobem para 43 no Maranhão e atingem nove cidades",
+  "u": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/casos-de-mpox-sobem-para-43-no-maranhao-e-atingem-nove-cidades-15332974.ghtml",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Maranhão registra mais de 40 casos de mpox no ano, aponta Secretaria de Saúde",
+  "u": "https://g1.globo.com/ma/maranhao/videos-bom-dia-mirante/video/maranhao-registra-mais-de-40-casos-de-mpox-no-ano-aponta-secretaria-de-saude-15331943.ghtml",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Após meses de conflito, CDC altera o total de mortes por sarampo nos EUA",
+  "u": "https://www.cnnbrasil.com.br/saude/apos-meses-de-conflito-cdc-altera-o-total-de-mortes-por-sarampo-nos-eua/",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Américas",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 8.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "El Niño provoca emergências no Peru e no Equador; dengue deixa 193 mortos e chuvas matam 63",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/14/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.ghtml",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Américas",
+  "a": [
+   "Saúde ambiental e clima",
+   "Dengue"
+  ],
+  "p": 7.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Novo livro da Editora Fiocruz discute trabalho em saúde, pandemia e (re)existências",
+  "u": "https://agencia.fiocruz.br/novo-livro-da-editora-fiocruz-discute-trabalho-em-saude-pandemia-e-reexistencias",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "Novo livro da Editora Fiocruz discute trabalho em saúde, pandemia e (re)existências A pandemia de Covid-19 tornou ainda mais visíveis tensões que já atravessavam o cotidiano dos trabalhadores da saúde: precarização, desgaste, desigualdades, sofrimento e…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Nav. ed. pt Estante Trabalho na pandemia",
+  "u": "https://agencia.fiocruz.br/nav-ed-pt-estante-trabalho-na-pandemia",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 5.5,
+  "se": "2026-50",
+  "r": "Nav. ed. pt Estante Trabalho na pandemia Tipo de caixa Duplo horizontal Título Estante: trabalho em saúde e pandemia Imagem Chamada Obra analisa dimensões do trabalho em saúde a partir de experiências de profissionais na pandemia de Covid-19",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Deadly 5.4-magnitude earthquake in freezing northwest China kills more than 60",
+  "u": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 5.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
+  "u": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+  "d": "2026-12-14",
+  "df": "14 dez 2026",
+  "f": "ECDC",
+  "fn": "ECDC | News",
+  "e": "Internacional",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 4.5,
+  "se": "2026-50",
+  "r": "As flu and other respiratory viral infections increase across Europe, the European Centre for Disease Prevention and Control (ECDC) reminds the public and healthcare professionals to take all necessary preventive measures to reduce the spread and protect…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
   "d": "2026-12-13",

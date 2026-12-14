@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
    "World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day",
    "High-income countries spend over 300 times more on health per person than low-income countries – new WHO report",
-   "WHO publishes first global mifepristone quality standards."
+   "WHO publishes first global mifepristone quality standards"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,17 +30,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "PAHO launches regional roadmap to strengthen action on air quality and health",
    "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas",
-   "Latin American and Caribbean countries make progress on primary health care policies, but implementation gaps remain",
-   "Central America launches ALERTO, a US$22.4 million multi-country project to respond to health threats"
+   "Latin American and Caribbean countries make progress on primary health care policies, but implementation gaps remain"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,17 +70,17 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
    "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designat",
-   "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
-   "Ebola disease: Multi-country outbreak 2026"
+   "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU"
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 2365,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,29 +100,29 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Ministério da Saúde inaugura base da Força Nacional do SUS em Recife para agilizar resposta a emergências em saúde",
-   "Ministério da Saúde inaugura novos equipamentos de diagnóstico e serviço de hemodinâmica na Santa Casa do Recife",
-   "Fórum reúne profissionais dos 34 distritos indígenas para aprimorar gestão de licitações e contratos"
+   "Ministério da Saúde lança guia para fortalecer o respeito às tradições das parteiras e dos parteiros indígenas",
+   "Ministério da Saúde lamenta falecimento do Cacique Raoni Metuktire",
+   "Nova sede do Ministério da Saúde no Paraná gera economia de R$ 1 milhão em seis meses"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 7,
   "exemplos": [
-   "Fiocruz recebe presidente eleito da IANPHI",
-   "Fiocruz recebe Medalha Zeferino Vaz da Unicamp por contribuição na área de CT&I",
-   "Nav. ed. pt Giro Saude 11 de dezembro de 2026"
+   "Projeto avalia impactos de incêndios e das primeiras chuvas sobre a qualidade da água no Baixo Tapajós",
+   "Fiocruz lamenta profundamente a morte do cacique Raoni",
+   "Fiocruz e Universidade de Lisboa iniciam estudo no Pantanal"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
    "Santarém tem segunda morte por intoxicação causada por queimadas",
@@ -130,39 +130,33 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Crer promove bazar solidário e arrecada mais de 1,6 mil peças de roupas em ação de Natal",
-   "SES-GO alerta municípios sobre funcionamento das unidades básicas de saúde durante recesso",
-   "Ação especial de Natal leva brinquedos, música e diversão aos pacientes do Hecad"
-  ]
+  "em": "2026-12-14T22:33:58+00:00",
+  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 4,
   "exemplos": [
-   "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
-   "Brasil terá CEP Digital para identificar endereços com mais precisão",
-   "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo"
+   "Solicitação de passaporte passará a ser feita pelo Gov.br",
+   "Defesa Civil de SP começa a avaliar imóveis afetados por incêndio",
+   "Prédio em chamas está sob risco de desabamento próximo à 25 de Março"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "lidos": 560,
-  "novos": 2,
+  "em": "2026-12-14T22:33:58+00:00",
+  "lidos": 528,
+  "novos": 5,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
    "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
-   "Santa Casa investiga primeiro caso suspeito de mpox em Guaíra, SP"
+   "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "lidos": 53,
-  "novos": 1,
+  "em": "2026-12-14T22:33:58+00:00",
+  "lidos": 55,
+  "novos": 0,
   "exemplos": [
    "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
    "Esporotricose: doença que afeta gatos também pode contaminar humanos",
@@ -170,41 +164,47 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 26,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
-   "Cegueira evitável: catarata, glaucoma e retinopatia diabética no SUS",
-   "Dor crônica na coluna gera outros problemas? Kalil e especialistas explicam",
-   "Afogamento: os sinais que pouca gente reconhece e o que fazer"
+   "Anvisa determina apreensão de ácido hialurônico injetável sem registro",
+   "Após meses de conflito, CDC altera o total de mortes por sarampo nos EUA",
+   "Sedentarismo é o maior problema da postura, explica médico a Dr. Kalil"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 27,
   "novos": 0,
   "exemplos": [
-   "It was shaping up to be my best career day. Then came a surprise cancer diagnosis",
+   "Dementia fears fuel an $11B global market in unproven brain supplements",
    "After months of conflict, CDC changes US measles death total",
    "What families need to discuss about medical aid in dying"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20CDC%20cases%20OR%20virus%20OR%20infections%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  "em": "2026-12-14T22:33:58+00:00",
+  "lidos": 37,
+  "novos": 1,
+  "exemplos": [
+   "After months of conflict, CDC changes US measles death total",
+   "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
+   "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think"
+  ]
  },
  "inmet": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
-   "Região Sul concentra as chuvas nos próximos dias, enquanto frente fria pode ampliar as precipitações no Centro-Oeste e S",
-   "Com avisos sobre eventos climáticos, Inmet reforça aplicativo do Governo de apoio ao produtor rural",
-   "BOLETIM AGROCLIMATOLÓGICO MENSAL - DEZEMBRO/2026"
+   "Temperaturas acima da média e pouca chuva elevam o risco de estresse hídrico na soja e no milho em áreas do MATOPIBA",
+   "Frente fria no Oceano Atlântico e cavados em níveis médios e altos da troposfera favorecem a intensificação das chuvas",
+   "INMET divulga previsão para semana de 14 a 21 de dezembro de 2026"
   ]
  },
  "cemaden": {
-  "em": "2026-12-14T05:04:39+00:00",
+  "em": "2026-12-14T22:33:58+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,23 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "lidos": 31,
-  "novos": 4,
+  "em": "2026-12-14T22:33:58+00:00",
+  "lidos": 15,
+  "novos": 0,
   "exemplos": [
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "Reconhecida emergência em cidade piauiense afetada pela seca",
-   "Reconhecida emergência em 13 cidades gaúchas afetadas por desastres"
+   "Reconhecida emergência em 18 cidades gaúchas afetadas por desastres",
+   "Reconhecida emergência em 21 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-14T05:04:39+00:00",
-  "lidos": 20,
-  "novos": 7,
+  "em": "2026-12-14T22:33:58+00:00",
+  "lidos": 21,
+  "novos": 21,
   "exemplos": [
-   "Tiros e morte, na Vila Planalto, marcam noite de sábado (12/12)",
-   "Duas apostas do DF acertam a quina da Mega-Sena e levam quase R$ 27 mil",
-   "Jogador de flag football morre após mal-estar durante campeonato"
+   "Homem quebra barraca de idosa para cobrar dívida do filho",
+   "Polícia descobre rede de comunicação de facção criminosa no DF",
+   "Samu prestou mais de 308 mil atendimentos em 2026"
   ]
  }
 }
