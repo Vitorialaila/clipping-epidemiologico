@@ -1,0 +1,683 @@
+{
+  "edicao": "2026-49",
+  "se": "202649",
+  "origem": {"design_id": "DAHdK1ygC_A", "titulo": "SITREP SE 49/26", "lido_em": "2026-12-15"},
+  "elaboracao": {
+    "eixos": [
+      ["Alerta ambiental", "Sérgio Alves"],
+      ["Síndrome gripal", "Bárbara Gripp"],
+      ["SRAG", "Bárbara Gripp"],
+      ["Imunopreveníveis", "Bárbara Gripp"],
+      ["Arboviroses", "Bárbara Gripp"],
+      ["Ebola", "Sérgio Alves"],
+      ["Atualidades", "Sérgio Alves"]
+    ],
+    "revisao": ["Kamilla Araújo", "Jonas Brant"]
+  },
+  "resumo": "A SE 49 de 2026 foi marcada pela continuidade da expansão da mpox, pelo avanço da covid-19 entre os casos de SRAG e por eventos climáticos extremos associados ao El Niño. O Brasil soma 2.692 casos confirmados de mpox e dois óbitos no ano, com o maior número semanal na SE 46 e o Sudeste concentrando 66% dos casos; o Distrito Federal chega a 125 casos confirmados. O InfoGripe aponta crescimento de SRAG no país, com Alagoas, Maranhão, Mato Grosso do Sul, Minas Gerais e Rio de Janeiro em alerta, risco ou alto risco com tendência de alta, e a covid-19 avança no Centro-Sul e começa a chegar ao Nordeste. A vacinação contra influenza segue abaixo da meta de 90% no DF e na RIDE-DF, exceto entre as gestantes do DF. A dengue soma 46.460 casos prováveis no país nas SE 45 a 48, alta de 13,9%, com Goiás à frente, e a chikungunya segue concentrada em Mato Grosso do Sul; Porto Velho iniciou a liberação de Aedes aegypti com Wolbachia. As Américas somam 61.938 casos confirmados de sarampo e 91 óbitos, e nenhuma região brasileira alcança a meta da segunda dose. A epidemia de Ebola pelo vírus Bundibugyo na República Democrática do Congo chega a 13.037 casos e 6.495 óbitos, e a Nigéria declarou-se livre da doença. No alerta ambiental, a NOAA prevê pico muito forte do El Niño até janeiro, o Inmet emitiu aviso vermelho de onda de calor para a Bahia e Minas Gerais, Santarém (PA) confirmou a primeira morte por intoxicação por fumaça, e temporais deixaram mortos em São Paulo e no Paraguai. Entre as atualidades, os surtos de escabiose chegam a 81 municípios em Minas Gerais e 48 em Mato Grosso do Sul, e a OPAS alertou para o aumento da letalidade da hantavirose nas Américas.",
+  "secoes": [
+    {
+      "id": "ambiental",
+      "nome": "Alerta ambiental",
+      "risco": "Risco 2",
+      "risco_desc": "Inundação, chuva, seca e queimada",
+      "itens": [
+        {
+          "slide": 5,
+          "titulo": "NOAA mantém Aviso de El Niño em 10 de dezembro de 2026 e prevê pico muito forte no Pacífico equatorial até janeiro de 2027",
+          "figura": "Anomalia da temperatura da superfície do mar por região do Pacífico equatorial, novembro de 2026 (°C)",
+          "texto": "A discussão diagnóstica do Climate Prediction Center da NOAA, divulgada em 10 de dezembro de 2026, mantém o Aviso de El Niño e indica que um evento forte a muito forte é provável até o trimestre janeiro a março de 2027, com probabilidade acima de 81%, seguido de enfraquecimento ao longo da primavera do Hemisfério Norte. Em novembro, as anomalias de temperatura da superfície do mar chegaram a +5,0 °C no Niño 1+2, na costa do Peru e do Equador, e a +3,6 °C no Niño 3, enquanto o Niño 3.4 ficou em +2,3 °C, leve queda em relação a outubro. O índice de temperatura subsuperficial diminuiu, mas permanece muito acima da média por causa da termoclina mais profunda no Pacífico leste. A previsão oficial aponta pico muito forte nos próximos um a dois meses. A chance de um evento histórico, com RONI igual ou superior a +2,5 °C no trimestre novembro a janeiro, caiu para 1 em 4, mas a NOAA ressalta que o evento já rivaliza com os mais intensos registrados. Os impactos típicos do El Niño ficam mais prováveis com a maior intensidade, sem garantia de ocorrência. Para o Brasil, o padrão associado é de chuva acima da média no Sul e menor volume no Norte e em parte do Nordeste, com relevância para a vigilância de arboviroses, leptospirose e agravos relacionados ao calor. A próxima discussão está prevista para 14 de janeiro de 2027.",
+          "paineis": [{"r": [588, 248, 915, 494], "p": "Anomalia da TSM por região, nov/2026"}],
+          "indicadores": [
+            {"v": "+5,0 °C", "l": "no Niño 1+2 em novembro", "d": "costa do Peru e do Equador; Niño 3 em +3,6 °C"},
+            {"v": "> 81%", "l": "de chance de El Niño forte a muito forte", "d": "até janeiro a março de 2027"},
+            {"v": "25%", "l": "de chance de El Niño histórico", "d": "RONI ≥ +2,5 °C em novembro a janeiro, em queda"}
+          ],
+          "linha_tempo": [
+            ["11/06", "NOAA confirma o El Niño"],
+            ["Set e out", "Categoria máxima de intensidade"],
+            ["Novembro", "Niño 1+2 em +5,0 °C na média mensal"],
+            ["Dez e jan", "Pico forte a muito forte (> 81% até mar/27)"],
+            ["Mar a mai/27", "Enfraquecimento gradual"]
+          ],
+          "fonte": "NOAA, Climate Prediction Center"
+        },
+        {
+          "slide": 6,
+          "titulo": "Inmet emite aviso vermelho de onda de calor para o centro e o oeste da Bahia e o noroeste de Minas Gerais de 9 a 14 de dezembro de 2026",
+          "figura": "Temperaturas máximas observadas em 9 de dezembro (até 16h) em estações do Nordeste acima de 40 °C e máximas previstas até 13 de dezembro nas capitais do Nordeste (°C)",
+          "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu em 9 de dezembro aviso vermelho de onda de calor, nível de grande perigo, com vigência prevista de 9 a 14 de dezembro. O critério é de temperaturas máximas acima da média por ao menos cinco dias consecutivos, com desvio que pode superar 5 °C em relação à climatologia. O aviso abrange o centro e o oeste da Bahia e o extremo noroeste de Minas Gerais, área com cerca de 3 milhões de habitantes pela estimativa do IBGE para 2026. Piauí, Ceará, Paraíba, Sergipe e Rio Grande do Norte registraram máximas acima de 40 °C fora da área do aviso. Em 9 de dezembro, até as 16h, dez estações do Nordeste superaram 40 °C, com 41,5 °C em São João do Piauí; na véspera, seis estações piauienses já haviam ultrapassado esse limiar. Para as capitais, as máximas previstas até 13 de dezembro vão de 32 °C em Natal a 41 °C em Teresina, e a sensação térmica deve exceder 40 °C em Salvador, Recife e Fortaleza pela umidade elevada. Cerca de 81% das estações do Nordeste apresentam Índice de Inflamabilidade de Nesterov classificado como perigosíssimo, o que sustenta o risco de incêndios em vegetação. No centro-sul, o aviso laranja de tempestades vale para 10 e 11 de dezembro no sul de Mato Grosso do Sul e de Minas Gerais, no Paraná, em São Paulo, no centro e no oeste de Santa Catarina e no noroeste do Rio Grande do Sul, com risco de granizo e rajadas de vento.",
+          "paineis": [
+            {"r": [55, 236, 450, 492], "p": "Máximas observadas em 9/12 (até 16h), estações do Nordeste acima de 40 °C"},
+            {"r": [488, 255, 892, 498], "p": "Máximas previstas até 13/12 nas capitais do Nordeste"}
+          ],
+          "indicadores": [
+            {"v": "41,5 °C", "l": "máxima observada em 9/12", "d": "São João do Piauí (PI)"},
+            {"v": "81%", "l": "das estações do Nordeste", "d": "em risco de fogo perigosíssimo (Índice de Nesterov)"},
+            {"v": "3 milhões", "l": "de habitantes na área do aviso vermelho", "d": "centro e oeste da BA e extremo noroeste de MG"}
+          ],
+          "tabela": {
+            "titulo": "Avisos do Inmet para a SE 49 de 2026",
+            "cab": ["Nível", "Período", "Evento e área"],
+            "linhas": [
+              ["Vermelho", "9 a 14/12", "Onda de calor: centro e oeste da BA e extremo noroeste de MG"],
+              ["Laranja", "10 e 11/12", "Tempestades: sul de MS e de MG, PR, SP, centro e oeste de SC e noroeste do RS"]
+            ]
+          },
+          "fonte": "Inmet"
+        },
+        {
+          "slide": 7,
+          "titulo": "Defesa Civil do Rio Grande do Sul prevê temporais e de 60 a 200 mm de chuva nas Missões, no Noroeste e no Norte do estado de 11 a 14 de dezembro de 2026",
+          "figura": "Áreas com maior chuva prevista no Rio Grande do Sul, 11 a 14 de dezembro de 2026",
+          "texto": "O Centro de Monitoramento da Defesa Civil do Rio Grande do Sul atualizou o prognóstico em 11 de dezembro de 2026, com vigência até segunda-feira, 14 de dezembro. O acumulado previsto no período varia de 60 a 200 mm, com valores pontuais acima de 250 mm nas Missões, no Noroeste e no Norte. Em 11 e 12 de dezembro há condição para tempestades isoladas com granizo e rajadas acima de 70 km/h, com chuva de 20 a 100 mm por dia. No domingo, 13 de dezembro, o quadro é mais severo nas Missões e no Noroeste, com rajadas acima de 90 km/h, possibilidade de granizo de grande tamanho e chuva de 30 a 100 mm por dia, podendo superar 120 mm em 12 horas. Na segunda-feira, 14 de dezembro, a instabilidade se estende a grande parte do estado, com o mesmo potencial de chuva intensa em curto intervalo. O boletim hidrometeorológico de 10 de dezembro já indicava risco de alagamentos e cheias em arroios e rios menores na metade norte. Para a vigilância em saúde, chuva concentrada em poucas horas aumenta a probabilidade de enchentes, desabrigamento e interrupção de serviços de saneamento e de saúde. Nas semanas seguintes, são esperados aumento de casos de leptospirose e de doenças diarreicas agudas, além de agravos associados a abrigos coletivos, o que exige atenção das vigilâncias municipais da região.",
+          "paineis": [{"r": [565, 168, 912, 472]}],
+          "indicadores": [
+            {"v": "60 a 200 mm", "l": "de chuva prevista de 11 a 14/12", "d": "com pontos acima de 250 mm"},
+            {"v": "> 120 mm", "l": "em 12 horas possíveis", "d": "Missões e Noroeste, em 13 e 14/12"},
+            {"v": "> 90 km/h", "l": "de rajadas em 13/12", "d": "com granizo grande nas Missões e no Noroeste"}
+          ],
+          "fonte": "Defesa Civil do RS"
+        },
+        {
+          "slide": 8,
+          "titulo": "Santarém (PA) confirma em 8 de dezembro de 2026 a primeira morte por intoxicação por fumaça de incêndios florestais",
+          "figura": "",
+          "texto": "A Prefeitura de Santarém confirmou a primeira morte por intoxicação pela fumaça das queimadas no município, registrada em 8 de dezembro, sem divulgação de idade, sexo ou local do óbito. No mesmo dia, dez pessoas foram atendidas pelo mesmo motivo: sete de 20 a 59 anos, duas de 1 a 19 anos e uma menor de 1 ano. O município soma 482 atendimentos por intoxicação por fumaça em 2026, e o boletim de qualidade do ar classificou como muito ruim a média entre as 7h de 8 de dezembro e as 7h de 9 de dezembro. A emergência em saúde pública vigora desde 27 de novembro, por 180 dias. A Força Nacional do SUS atua em Santarém desde 7 de dezembro, com 10 profissionais. A assistência indígena, articulada com o Distrito Sanitário Especial Indígena (DSEI) Guamá-Tocantins, abrange 28 aldeias e 2.928 pessoas, nos rios Maró e Arapiuns até 21 de dezembro e no rio Tapajós de 5 a 19 de janeiro de 2027, com manejo de agravos prioritários, fluxos de referência e remoção e monitoramento de clima e saúde pelos Centros de Informação em Saúde e Clima de Belém e Santarém. O combate ao fogo recebeu 10 bombeiros do Distrito Federal, com atuação prevista até 31 de dezembro, na Operação Fênix do Ministério da Justiça e Segurança Pública.",
+          "paineis": [],
+          "indicadores": [
+            {"v": "482", "l": "atendimentos por intoxicação por fumaça", "d": "Santarém, 2026"},
+            {"v": "10", "l": "profissionais da Força Nacional do SUS", "d": "em Santarém desde 07/12"},
+            {"v": "2.928", "l": "indígenas em 28 aldeias", "d": "assistência com o DSEI Guamá-Tocantins"}
+          ],
+          "fonte": "Ministério da Saúde, Prefeitura e Semsa de Santarém, Agência Brasil, IBGE e INPE"
+        },
+        {
+          "slide": 9,
+          "titulo": "Focos de calor no Pará caem 54% na SE 48 de 2026, de 29 de novembro a 5 de dezembro, segundo o INPE",
+          "figura": "Densidade de focos de calor no Pará (focos por 1.000 km²) e focos de calor por semana epidemiológica, SE 45 a 48 de 2026",
+          "texto": "Entre 29 de novembro e 5 de dezembro de 2026 (SE 48), o satélite de referência do INPE registrou 2.089 focos de calor no Pará, queda de 54% em relação aos 4.538 da semana anterior (SE 47). A série das semanas epidemiológicas 45 a 48 foi de 2.413, 2.856, 4.538 e 2.089 focos. Entre os municípios com maior número de focos na semana, Almeirim registrou 207, Portel 151, Prainha 129, Uruará 110 e Mojuí dos Campos 109. Nos municípios com operação de saúde indígena, Santarém somou 77 focos, Óbidos 23 e Belterra 1. A densidade foi calculada por suavização espacial dos focos, com núcleo gaussiano de 30 km, e expressa em focos por 1.000 km². Focos de calor indicam a detecção de anomalia térmica pelo satélite e não equivalem ao número de incêndios nem à área queimada. A queda semanal, isoladamente, não permite afirmar controle dos incêndios.",
+          "paineis": [
+            {"r": [50, 105, 437, 492], "p": "Densidade de focos de calor, SE 48"},
+            {"r": [465, 138, 892, 270], "p": "Focos de calor por semana epidemiológica"}
+          ],
+          "indicadores": [
+            {"v": "2.089", "l": "focos de calor no Pará na SE 48", "d": "29/11 a 05/12"},
+            {"v": "-54%", "l": "em relação à SE 47", "d": "4.538 focos"},
+            {"v": "207", "l": "focos em Almeirim", "d": "maior número na semana"}
+          ],
+          "fonte": "INPE e IBGE"
+        },
+        {
+          "slide": 10,
+          "titulo": "Tempestade deixa ao menos 8 mortos e apagão em Assunção e no Departamento Central (Paraguai) em 9 de dezembro de 2026",
+          "figura": "Atuação dos bombeiros voluntários após a tempestade em Assunção, Paraguai, 9 de dezembro de 2026 (Foto: Bombeiros Voluntários do Paraguai)",
+          "texto": "Forte tempestade atingiu a região metropolitana de Assunção e o Departamento Central, no Paraguai, na madrugada de 9 de dezembro. A imprensa local, citando autoridades, informou ao menos oito mortes; o balanço oficial não havia sido divulgado. Não foram divulgados dados sobre feridos, desaparecidos ou desabrigados, nem medições de vento, chuva ou granizo. A empresa estatal de eletricidade informou cerca de 80% da região metropolitana de Assunção sem energia e de 20% a 25% do restante do país também afetado. Centenas de árvores caíram na capital e o trânsito ficou paralisado. Apagões prolongados comprometem a cadeia de frio de imunobiológicos e medicamentos e o funcionamento de serviços de saúde, e o uso de geradores a combustão eleva o risco de intoxicação por monóxido de carbono. A limpeza de vias e redes elétricas adiciona risco de acidentes. O governo convocou instituições do Estado para coordenar a ajuda às famílias, e as Forças Armadas mobilizaram 200 soldados para apoiar moradores do Bañado Norte, área de várzea da capital. Em 3 de outubro, outra tempestade, com granizo, havia atingido Assunção e o Departamento Central, segundo o monitoramento de ameaças naturais da OPAS.",
+          "paineis": [{"r": [628, 250, 907, 458]}],
+          "indicadores": [
+            {"v": "8", "l": "mortes, no mínimo", "d": "segundo a imprensa local que cita autoridades"},
+            {"v": "80%", "l": "da região metropolitana de Assunção sem energia", "d": "segundo a estatal de eletricidade"},
+            {"v": "20% a 25%", "l": "do restante do país sem energia", "d": "segundo a estatal de eletricidade"}
+          ],
+          "fonte": "OPAS"
+        },
+        {
+          "slide": 11,
+          "titulo": "Ciclone e temporais no estado de São Paulo causam uma morte e deixam 353.937 clientes sem energia entre 7 e 9 de dezembro de 2026",
+          "figura": "",
+          "texto": "Entre 7 e 9 de dezembro, o estado de São Paulo foi atingido por temporais em sequência, associados a um ciclone extratropical no Sul do país e com o solo já saturado por chuvas recentes. Em 7 de dezembro, a Defesa Civil estadual emitiu 27 alertas em menos de sete horas, com rajada máxima de 76,7 km/h em Paranapanema e 157 mm em 24 horas em Rio das Pedras, maior acumulado, que chegou a 203 mm em 72 horas. Houve uma morte por arrastamento em enxurrada em Tarumã, de uma mulher de 43 anos, e seis feridos sem gravidade. Os bombeiros atenderam 191 ocorrências na Grande São Paulo entre 0h e 6h, a maioria quedas de árvores, e 353.937 clientes da Enel ficaram sem energia, com restabelecimento no mesmo dia. Os maiores números de desalojados foram em Capivari, com cerca de 500, dos quais 120 desabrigados, e em Santa Bárbara d'Oeste, com cerca de 400, na região de Campinas. Em 9 de dezembro, novo temporal gerou 678 raios na capital, 51 alertas severos e transbordamento de 8 rios ou córregos. Enchentes e deslizamentos elevam o risco de leptospirose, doenças diarreicas agudas e hepatite A e interrompem o acesso a serviços de saúde. Quedas de energia comprometem a cadeia de frio de imunobiológicos, e geradores a combustão aumentam o risco de intoxicação por monóxido de carbono. O Gabinete Especial da Operação El Niño segue mobilizado, e a Defesa Civil prevê de 11 a 13 de dezembro chuva persistente, temporais, rajadas e possível granizo em todo o estado, com intensificação no domingo, acumulados de 40 a 60 mm na capital e na Baixada Santista e monitoramento de Campinas pelo risco de cheia de rios e deslizamentos.",
+          "paineis": [],
+          "indicadores": [
+            {"v": "1 morte", "l": "em Tarumã", "d": "mulher de 43 anos arrastada por enxurrada (07/12)"},
+            {"v": "353.937", "l": "clientes da Enel sem energia em 07/12", "d": "restabelecidos no mesmo dia"},
+            {"v": "157 mm", "l": "em 24 horas em Rio das Pedras", "d": "203 mm em 72 horas (07/12)"}
+          ],
+          "fonte": "Agência SP (Defesa Civil do Estado de São Paulo)"
+        }
+      ]
+    },
+    {
+      "id": "respiratorio",
+      "nome": "Síndrome gripal e SRAG",
+      "risco": "Risco 2",
+      "risco_desc": "Humanos",
+      "itens": [
+        {
+          "slide": 13,
+          "titulo": "Brasil notifica 261.876 casos de SRAG em 2026 até a SE 48, com 39,1% em menores de 2 anos",
+          "figura": "Vírus detectados em casos de SRAG por faixa etária (% das detecções) e casos notificados por UF de notificação, Brasil, 2026 até a SE 48",
+          "texto": "No acumulado de 2026, até a SE 48, o Brasil registra 261.876 casos notificados de síndrome respiratória aguda grave (SRAG). Os menores de 2 anos concentram 102.431 notificações (39,1%) e as pessoas com 65 anos ou mais, 54.884 (21%). Entre as crianças menores de 2 anos predomina o vírus sincicial respiratório (VSR), com 44,3% das detecções, seguido pelo rinovírus, com 26,2%. Entre 2 e 14 anos o rinovírus é o vírus mais frequente, com 37,4% entre 2 e 4 anos e 44,8% entre 5 e 14 anos. A partir dos 15 anos, a influenza A passa a ser o vírus mais detectado, com 42,7% entre 15 e 29 anos e 36,1% entre os idosos, faixa em que o SARS-CoV-2 responde por 16,7% das detecções. São Paulo, Minas Gerais e Paraná somam 45,4% dos casos notificados no país. Os dados são preliminares e sujeitos a alteração.",
+          "paineis": [
+            {"r": [72, 203, 472, 482], "p": "Vírus detectados por faixa etária (% das detecções)"},
+            {"r": [545, 160, 912, 502], "p": "Casos de SRAG por UF de notificação até a SE 48"}
+          ],
+          "indicadores": [
+            {"v": "261.876", "l": "casos de SRAG notificados", "d": "2026 até a SE 48"},
+            {"v": "39,1%", "l": "em menores de 2 anos", "d": "102.431 casos"},
+            {"v": "21%", "l": "em pessoas com 65 anos ou mais", "d": "54.884 casos"}
+          ],
+          "fonte": "SIVEP-Gripe (Ministério da Saúde) e InfoGripe (Fiocruz)"
+        },
+        {
+          "slide": 14,
+          "titulo": "InfoGripe aponta crescimento de SRAG no Brasil na SE 48 de 2026, com AL, MA, MS, MG e RJ em alerta, risco ou alto risco e tendência de alta",
+          "figura": "Incidência semanal de SRAG no Brasil por SE de primeiros sintomas e nível de atividade e tendência de SRAG por UF, SE 48 de 2026",
+          "texto": "Segundo o InfoGripe, com dados até a SE 48, a SRAG no Brasil tem sinal de crescimento nas tendências de longo e de curto prazo. Nas últimas quatro semanas, entre os casos com vírus identificado, o SARS-CoV-2 representa 35,7%, o rinovírus 35,5% e a influenza A 7,2%. Cinco das 27 unidades da Federação combinam incidência em nível de alerta, risco ou alto risco com tendência de crescimento: Alagoas, Maranhão, Mato Grosso do Sul, Minas Gerais e Rio de Janeiro. Em Minas Gerais e Mato Grosso do Sul o aumento é impulsionado pela covid-19. No Rio de Janeiro somam-se a influenza A, em idosos, e o metapneumovírus, em crianças. Em Alagoas e no Maranhão o aumento ocorre em crianças de até quatro anos, sem dados laboratoriais suficientes para identificar o vírus. Os casos graves de covid-19 aumentam no Centro-Sul e começam a avançar na Bahia, em Pernambuco e em Sergipe. O Distrito Federal tem SRAG por covid-19 em crescimento, com incidência de moderada a alta. Mato Grosso está em alerta ou risco, sem tendência de crescimento. Os dados são preliminares e sujeitos a alteração.",
+          "paineis": [
+            {"r": [68, 132, 452, 362], "p": "Casos novos de SRAG por SE de primeiros sintomas, Brasil"},
+            {"r": [512, 132, 928, 422], "p": "Nível de atividade e tendência de SRAG por UF, SE 48"}
+          ],
+          "indicadores": [
+            {"v": "5 UFs", "l": "em alerta, risco ou alto risco com crescimento", "d": "AL, MA, MS, MG e RJ"},
+            {"v": "35,7%", "l": "de SARS-CoV-2 entre os positivos", "d": "últimas quatro semanas"},
+            {"v": "35,5%", "l": "de rinovírus entre os positivos", "d": "últimas quatro semanas"}
+          ],
+          "fonte": "InfoGripe (Fiocruz)"
+        },
+        {
+          "slide": 16,
+          "titulo": "Vigilância sentinela de síndrome gripal do Distrito Federal processa 92% das amostras da SE 47, 78% da SE 48 e 41% da SE 49 de 2026",
+          "figura": "Distribuição dos vírus identificados pela vigilância sentinela de síndrome gripal do Distrito Federal, por SE, 2026 (% das amostras por agente etiológico)",
+          "texto": "A vigilância sentinela de síndrome gripal no Distrito Federal depende da coleta e do processamento laboratorial das amostras, e as semanas mais recentes ainda estão incompletas. Na SE 47 foram coletadas 62 amostras e processadas 57, o que corresponde a 92%. Na SE 48 foram 58 coletadas e 45 processadas (78%). Na SE 49, em andamento, foram 22 coletadas e 9 processadas (41%). Como a proporção de cada agente é calculada sobre as amostras já processadas, as semanas mais recentes tendem a mudar quando os resultados pendentes forem concluídos. Os dados são preliminares e sujeitos a alteração.",
+          "paineis": [{"r": [38, 118, 672, 502]}],
+          "indicadores": [
+            {"v": "92%", "l": "das amostras processadas na SE 47", "d": "57 de 62"},
+            {"v": "78%", "l": "das amostras processadas na SE 48", "d": "45 de 58"},
+            {"v": "41%", "l": "das amostras processadas na SE 49", "d": "9 de 22, semana em andamento"}
+          ],
+          "fonte": "SIVEP-Gripe"
+        },
+        {
+          "slide": 17,
+          "titulo": "Distrito Federal acumula 5.812 casos e 69 óbitos por SRAG em 2026 até a SE 47, com rinovírus e VSR à frente",
+          "figura": "Vírus respiratórios detectados em casos de SRAG por SE de início dos sintomas e incidência de SRAG por região administrativa de residência (SE 48), Distrito Federal, 2026",
+          "texto": "No Distrito Federal, até a SE 47 de 2026, foram notificados 5.812 casos de SRAG em residentes e 69 óbitos. Entre os casos, 2,7% foram classificados como SRAG por covid-19, 9,8% por influenza e 59,6% estão associados a outros vírus respiratórios, como rinovírus, metapneumovírus e VSR. Outros 26,3% são SRAG não especificada, sem identificação do agente. Entre os casos com identificação laboratorial de vírus, que somam 72,1%, predominam o rinovírus (1.842) e o VSR (1.386), seguidos por metapneumovírus (458), adenovírus (383), influenza A (301), influenza B (260) e SARS-CoV-2 (153). Crianças menores de 10 anos representam 80,9% das notificações, e a maior incidência está nos menores de 2 anos. A maior mortalidade concentra-se nos maiores de 60 anos e nos menores de 2 anos. Entre as regiões administrativas, a maior incidência foi registrada no SCIA/Estrutural. Entre os óbitos, 37 (53,6%) são de SRAG não especificada; dos demais, com agente identificado, 17 foram por influenza, 7 por rinovírus, 3 por VSR, 3 por SARS-CoV-2 e 2 por metapneumovírus. A redução recente nas notificações possivelmente reflete o intervalo até a inserção dos casos no sistema.",
+          "paineis": [
+            {"r": [40, 188, 532, 428], "p": "Vírus respiratórios detectados por SE de início dos sintomas"},
+            {"r": [548, 140, 945, 448], "p": "Incidência de SRAG por RA de residência, SE 48"}
+          ],
+          "indicadores": [
+            {"v": "5.812", "l": "casos de SRAG em residentes", "d": "até a SE 47"},
+            {"v": "69", "l": "óbitos por SRAG", "d": "37 (53,6%) sem agente especificado"},
+            {"v": "80,9%", "l": "das notificações em menores de 10 anos", "d": "maior incidência em menores de 2 anos"}
+          ],
+          "fonte": "SES-DF"
+        },
+        {
+          "slide": 18,
+          "titulo": "Águas Lindas de Goiás lidera os casos de SRAG na RIDE-DF nas SE 45 a 48 de 2026, com 23 registros",
+          "figura": "Municípios da RIDE-DF com maior número de casos de SRAG e incidência por 100 mil habitantes, SE 45 a 48 de 2026",
+          "texto": "Dezessete municípios da RIDE-DF tiveram ao menos um caso de SRAG entre as SE 45 e 48 de 2026. Em número absoluto, Águas Lindas de Goiás lidera, com 23 casos, seguida por Luziânia, com 22, Novo Gama e Valparaíso de Goiás, com 18 cada, Unaí, em Minas Gerais, com 15, e Planaltina, com 13. Os cinco primeiros somam 96 casos, cerca de dois terços do total. Na incidência, a ordem muda: Alexânia, com 17,7 por 100 mil habitantes, Novo Gama, com 16,7, e Unaí, com 16,4, passam à frente, enquanto Águas Lindas de Goiás registra 9,4 e Luziânia, 9,9. Os dados são preliminares e sujeitos a alteração.",
+          "paineis": [
+            {"r": [28, 208, 522, 478], "p": "Municípios com maior número de casos de SRAG"},
+            {"r": [522, 172, 945, 498], "p": "Incidência e casos de SRAG por 100 mil habitantes"}
+          ],
+          "indicadores": [
+            {"v": "23", "l": "casos em Águas Lindas de Goiás", "d": "maior número absoluto"},
+            {"v": "17,7", "l": "por 100 mil hab. em Alexânia", "d": "maior incidência"},
+            {"v": "17", "l": "municípios com ao menos um caso", "d": "SE 45 a 48"}
+          ],
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 19,
+          "titulo": "Rinovírus responde por 48,7% das 78 detecções virais em casos de SRAG na RIDE-DF nas SE 45 a 48 de 2026",
+          "figura": "Detecções virais nos casos de SRAG por município de residência e vírus, RIDE-DF, SE 45 a 48 de 2026",
+          "texto": "Entre as SE 45 e 48 de 2026, os casos de SRAG em residentes da RIDE-DF somaram 78 detecções virais por RT-PCR. O rinovírus lidera, com 38 detecções (48,7%), seguido pelo SARS-CoV-2, com 13 (16,7%), pelo adenovírus e pelo VSR, com 12 cada (15,4%), e pela influenza A, com 3 (3,8%). Não houve detecção de influenza B. Por município, Novo Gama concentra 9 detecções, Santo Antônio do Descoberto e Águas Lindas de Goiás, 5 cada, e Valparaíso de Goiás, Luziânia, Planaltina e Cidade Ocidental, 4 cada. O SARS-CoV-2 foi o único agente detectado em Unaí. As três detecções de influenza A ocorreram em Águas Lindas de Goiás, Cidade Ocidental e Santo Antônio do Descoberto. Os dados são preliminares e sujeitos a alteração.",
+          "paineis": [{"r": [495, 168, 945, 462]}],
+          "tabela": {
+            "titulo": "Detecções virais em casos de SRAG na RIDE-DF, SE 45 a 48 de 2026",
+            "cab": ["Vírus", "Detecções (n)", "% das detecções"],
+            "linhas": [
+              ["Rinovírus", "38", "48,7%"],
+              ["SARS-CoV-2", "13", "16,7%"],
+              ["Adenovírus", "12", "15,4%"],
+              ["VSR", "12", "15,4%"],
+              ["Influenza A", "3", "3,8%"],
+              ["Influenza B", "0", "0,0%"]
+            ],
+            "total": ["Total", "78", "100%"]
+          },
+          "fonte": "Ministério da Saúde"
+        }
+      ]
+    },
+    {
+      "id": "vacinal",
+      "nome": "Cobertura vacinal",
+      "risco": "Risco 2",
+      "risco_desc": "Humanos",
+      "itens": [
+        {
+          "slide": 20,
+          "titulo": "Cobertura vacinal contra influenza no DF e na RIDE-DF em 2026 só ultrapassa a meta de 90% entre as gestantes do Distrito Federal",
+          "figura": "Cobertura vacinal contra influenza em crianças de 6 meses a menores de 6 anos, gestantes e idosos, por município, DF e RIDE-DF, 2026",
+          "texto": "A cobertura vacinal contra influenza segue abaixo da meta de 90% em todos os grupos prioritários do Distrito Federal e da RIDE-DF, com exceção das gestantes do DF. No Distrito Federal, a cobertura é de 62,8% em crianças de 6 meses a menores de 6 anos, 105,4% em gestantes e 56,1% em idosos. Na RIDE-DF, considerando os 33 municípios sem o DF, os valores são de 47,5% em crianças, 84,8% em gestantes e 40,1% em idosos. Em todos os grupos, a cobertura da RIDE-DF fica abaixo da do DF, e os idosos da RIDE-DF têm o menor valor, menos da metade da meta.",
+          "paineis": [{"r": [55, 156, 935, 500], "apagar": [[70, 408, 920, 452]]}],
+          "tabela": {
+            "titulo": "Cobertura vacinal contra influenza em grupos prioritários, DF e RIDE-DF, 2026",
+            "cab": ["Grupo", "DF", "RIDE-DF", "Diferença (p.p.)"],
+            "linhas": [
+              ["Crianças de 6 meses a menores de 6 anos", "62,8%", "47,5%", "15,3"],
+              ["Gestantes", "105,4%", "84,8%", "20,6"],
+              ["Idosos", "56,1%", "40,1%", "16,0"]
+            ],
+            "nota": "Meta: 90%."
+          },
+          "fonte": "Ministério da Saúde"
+        }
+      ]
+    },
+    {
+      "id": "arboviroses",
+      "nome": "Arboviroses",
+      "risco": "Risco 2",
+      "risco_desc": "Humanos",
+      "itens": [
+        {
+          "slide": 21,
+          "titulo": "Brasil registra 46.460 casos prováveis de dengue nas SE 45 a 48 de 2026, alta de 13,9%, com Goiás à frente em incidência e casos graves",
+          "figura": "Incidência de casos prováveis e de casos graves de dengue por 100 mil habitantes e letalidade em casos graves (%), por UF, Brasil, SE 45 a 48 de 2026",
+          "texto": "Entre as SE 45 e 48 de 2026, o Brasil registrou 46.460 casos prováveis de dengue, incidência de 21,8 por 100 mil habitantes, 13,9% acima do publicado para as SE 44 a 47. Os casos graves e com sinais de alarme somaram 388, alta de 11,8%, e houve 3 óbitos confirmados, no Acre, em Goiás e em Mato Grosso, além de 57 em investigação, sem óbitos confirmados no Distrito Federal. Goiás concentra o cenário mais relevante, com 12.417 casos, incidência de 167,3 por 100 mil habitantes e 188 casos graves, com letalidade de 0,5% entre eles. Em Mato Grosso, o único óbito entre 17 casos graves resulta em letalidade de 5,9%. Depois de Goiás, as maiores incidências de casos prováveis estão no Espírito Santo, com 48,0 por 100 mil, no Acre, com 43,9, em Minas Gerais, com 40,8, e em Tocantins, com 36,9.",
+          "paineis": [{"r": [55, 168, 935, 480]}],
+          "indicadores": [
+            {"v": "46.460", "l": "casos prováveis de dengue", "d": "alta de 13,9% em relação às SE 44 a 47"},
+            {"v": "388", "l": "casos graves e com sinais de alarme", "d": "alta de 11,8%"},
+            {"v": "3", "l": "óbitos confirmados", "d": "AC, GO e MT; 57 em investigação"}
+          ],
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 22,
+          "titulo": "Mato Grosso do Sul concentra 2.226 dos 4.594 casos prováveis de chikungunya do Brasil nas SE 45 a 48 de 2026",
+          "figura": "Estados com maiores incidências de casos prováveis de chikungunya por 100 mil habitantes, Brasil, SE 45 a 48 de 2026",
+          "texto": "Entre as SE 45 e 48 de 2026, o Brasil registrou 4.594 casos prováveis de chikungunya, incidência de 2,2 por 100 mil habitantes, 6,7% acima do publicado para as SE 44 a 47. Há 5 óbitos em investigação e nenhum confirmado. A transmissão está concentrada em Mato Grosso do Sul, com 2.226 casos, 48,5% do total nacional, e incidência de 76,1 por 100 mil habitantes, cerca de 35 vezes a média do país. Em seguida, em incidência, vêm Minas Gerais, com 653 casos e 3,1 por 100 mil, o Rio de Janeiro, com 476 casos e 2,8, Tocantins, com 33 casos e 2,1, e Pernambuco, com 190 casos e 2,0. Tocantins passou a figurar entre os estados de maior incidência, posição que não ocupava na análise anterior. Minas Gerais teve a maior alta relativa entre os estados listados, de 32,2%, enquanto Pernambuco registrou queda de 5,0%.",
+          "paineis": [{"r": [495, 158, 915, 500]}],
+          "tabela": {
+            "titulo": "Estados com maior incidência de casos prováveis de chikungunya, SE 45 a 48 de 2026",
+            "cab": ["UF", "Casos prováveis", "Por 100 mil hab.", "Variação*"],
+            "linhas": [
+              ["Mato Grosso do Sul", "2.226", "76,1", "alta de 6,7%"],
+              ["Minas Gerais", "653", "3,1", "alta de 32,2%"],
+              ["Rio de Janeiro", "476", "2,8", "alta de 9,2%"],
+              ["Tocantins", "33", "2,1", "-"],
+              ["Pernambuco", "190", "2,0", "queda de 5,0%"]
+            ],
+            "nota": "*Em relação ao publicado para as SE 44 a 47."
+          },
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 23,
+          "titulo": "Distrito Federal soma 4.946 casos prováveis de dengue em 2026 até a SE 48, com predomínio do DENV-3",
+          "figura": "Sorotipos de dengue identificados por RT-PCR por SE de coleta (N = 173) e incidência de casos prováveis por 100 mil habitantes (SE 45 a 48), Distrito Federal, 2026",
+          "texto": "No Distrito Federal, até a SE 48 de 2026, foram notificados 14.130 casos suspeitos de dengue em residentes, dos quais 4.946 classificados como prováveis, 115 a mais que no acumulado até a semana anterior, aumento de 2,4%. Foram confirmados 239 casos, 15 deles com sinais de alarme, e não há óbitos. Em relação a 2025, houve redução de 52,7% nos casos prováveis e de 91,7% nos confirmados. As maiores incidências acumuladas estão nas regiões de saúde Sul, com 194,4 por 100 mil habitantes, Leste, com 193,6, e Oeste, com 161,6, enquanto a Sudoeste reúne o maior número absoluto, 1.235 casos. Entre 173 amostras com RT-PCR detectável, predomina o DENV-3, com 111, seguido do DENV-2, com 40, e do DENV-1, com 2, sem detecção de DENV-4; outras 20 tiveram relação temporal com a vacina atenuada.",
+          "paineis": [
+            {"r": [58, 316, 542, 500], "p": "Sorotipos de dengue identificados por RT-PCR, por SE de coleta"},
+            {"r": [560, 155, 872, 428], "p": "Incidência de casos prováveis por 100 mil hab., SE 45 a 48"}
+          ],
+          "indicadores": [
+            {"v": "4.946", "l": "casos prováveis de dengue", "d": "alta de 2,4% (115 casos)"},
+            {"v": "239", "l": "casos confirmados", "d": "15 com sinais de alarme; nenhum óbito"},
+            {"v": "111", "l": "detecções de DENV-3", "d": "de 173 amostras com RT-PCR detectável"}
+          ],
+          "fonte": "SES-DF"
+        },
+        {
+          "slide": 25,
+          "titulo": "Porto Velho (RO) inicia em 9 de dezembro de 2026 a liberação de Aedes aegypti com Wolbachia em 27 bairros",
+          "figura": "Bactéria Wolbachia, utilizada no método de controle de arboviroses",
+          "texto": "Em 9 de dezembro, a Prefeitura de Porto Velho iniciou a liberação de Aedes aegypti com Wolbachia em 27 bairros, com 7.796 pontos de liberação e mais de 276 mil moradores beneficiados. As liberações seguem por 26 semanas, cerca de seis meses, com ovos e ração enviados por uma biofábrica ao insetário local. O Método Wolbachia é conduzido pela Fiocruz com o Ministério da Saúde e consta das diretrizes federais de arboviroses desde 2025; está presente em 16 cidades, com mais de 8 milhões de pessoas protegidas. A Wolbachia é uma bactéria presente naturalmente em mais da metade das espécies de insetos, mas não no Aedes aegypti. Introduzida no mosquito, reduz a replicação dos vírus da dengue, zika e chikungunya e, assim, sua transmissão. É herdada por via materna e se espalha na população de campo após as liberações. O monitoramento combina ovitrampas e acompanhamento epidemiológico, e o método é complementar à eliminação de criadouros. Em Niterói (RJ), com a cepa wMel, estudo publicado em 2021 estimou redução de cerca de 70% dos casos de dengue, 60% dos de chikungunya e 40% dos de zika. Em Yogyakarta (Indonésia), ensaio randomizado mostrou 77% menos casos de dengue e 86% menos internações. A divulgação não traz meta numérica de redução de casos para Porto Velho.",
+          "paineis": [{"r": [588, 168, 802, 254]}],
+          "indicadores": [
+            {"v": "27", "l": "bairros com liberações", "d": "início em 9/12/2026"},
+            {"v": "7.796", "l": "pontos de liberação", "d": "26 semanas de liberações"},
+            {"v": "276 mil", "l": "moradores beneficiados", "d": "mais de 8 milhões protegidos em 16 cidades"}
+          ],
+          "fonte": "Fiocruz"
+        }
+      ]
+    },
+    {
+      "id": "mpox",
+      "nome": "Mpox",
+      "risco": "Risco 2",
+      "risco_desc": "Humanos",
+      "itens": [
+        {
+          "slide": 26,
+          "titulo": "Brasil soma 2.692 casos confirmados de mpox em 2026 até 11 de dezembro, com maior número semanal na SE 46",
+          "figura": "Casos confirmados e prováveis de mpox por SE, Brasil, 2026 (SE 48 incompleta)",
+          "texto": "Até 11 de dezembro, o painel de mpox do Ministério da Saúde registra no Brasil 2.692 casos confirmados, 95 prováveis e 2.575 suspeitos em investigação, além de 2 óbitos. A série semanal de casos confirmados e prováveis teve alta a partir da SE 38, quando foram 29 casos, e o maior número semanal até agora foi registrado na SE 46, com 410 casos, seguido de 372 na SE 47. As SE 48 e 49 ainda estão em consolidação, sujeitas a atraso de notificação e digitação, e tendem a ser revistas para cima. A manutenção desse crescimento por cerca de dois meses indica transmissão ativa e ampliada, e não um aumento pontual. A letalidade é baixa, de 0,07% entre os confirmados.",
+          "paineis": [{"r": [325, 122, 918, 500]}],
+          "indicadores": [
+            {"v": "2.692", "l": "casos confirmados", "d": "dados até 11/12"},
+            {"v": "2.575", "l": "casos suspeitos em investigação", "d": "e 95 prováveis"},
+            {"v": "2", "l": "óbitos registrados", "d": "letalidade de 0,07%"}
+          ],
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 27,
+          "titulo": "Sudeste concentra 66% dos casos de mpox do Brasil nas SE 1 a 49 de 2026, e o Rio de Janeiro lidera em incidência",
+          "figura": "Incidência de casos confirmados e prováveis de mpox por UF, Brasil, SE 1 a 49 de 2026",
+          "texto": "Entre as SE 1 e 49 de 2026, o Ministério da Saúde registra 2.692 casos confirmados de mpox, incidência de 1,3 por 100 mil habitantes; a SE 49 é preliminar. A Região Sudeste concentra 66% dos casos, com 1.828, e São Paulo tem o maior número absoluto, 901, com incidência de 1,96 por 100 mil. O Rio de Janeiro vem em seguida, com 801 casos, e lidera a incidência, com 4,65 por 100 mil, seguido pelo Distrito Federal, com 125 casos e 4,24, e pelo Ceará, com 371 casos e 4,00. Homens são 95% dos casos, e a idade mediana é de 33 anos.",
+          "paineis": [{"r": [500, 172, 915, 502]}],
+          "tabela": {
+            "titulo": "Unidades da Federação com maior incidência de mpox, SE 1 a 49 de 2026",
+            "cab": ["UF", "Casos", "Por 100 mil hab."],
+            "linhas": [
+              ["Rio de Janeiro", "801", "4,65"],
+              ["Distrito Federal", "125", "4,24"],
+              ["Ceará", "371", "4,00"],
+              ["São Paulo", "901", "1,96"],
+              ["Paraíba", "69", "1,66"]
+            ],
+            "nota": "Incidência no Brasil: 1,3 por 100 mil habitantes."
+          },
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 28,
+          "titulo": "Distrito Federal chega a 125 casos confirmados de mpox em 2026, com dados até 8 de dezembro, segundo a SES-DF",
+          "figura": "Casos confirmados de mpox por SE de início dos sintomas, Distrito Federal, 2026",
+          "texto": "A Secretaria de Saúde do Distrito Federal confirma, com dados até 8 de dezembro, 125 casos de mpox em 2026, dos quais 113 em residentes no DF. Entre os casos, 93,6% são do sexo masculino e 48,8% têm entre 30 e 39 anos. A curva por semana epidemiológica de início dos sintomas mostra casos isolados até a SE 39 e elevação a partir da SE 40, com o maior número semanal na SE 44, com 21 casos, precedida por 19 na SE 43 e seguida por 14 na SE 45. As semanas mais recentes estão em andamento e devem ser completadas com a inserção de novos casos.",
+          "paineis": [{"r": [325, 150, 915, 490]}],
+          "indicadores": [
+            {"v": "125", "l": "casos confirmados", "d": "dados até 08/12"},
+            {"v": "113", "l": "residentes no DF", "d": ""},
+            {"v": "93,6%", "l": "do sexo masculino", "d": "48,8% entre 30 e 39 anos"}
+          ],
+          "fonte": "SES-DF"
+        }
+      ]
+    },
+    {
+      "id": "sarampo",
+      "nome": "Sarampo",
+      "risco": "Risco 4",
+      "risco_desc": "Humanos",
+      "itens": [
+        {
+          "slide": 29,
+          "titulo": "Região das Américas acumula 61.938 casos confirmados e 91 óbitos por sarampo em 2026, com Guatemala, México e Estados Unidos somando 92% dos casos",
+          "figura": "Casos acumulados confirmados de sarampo e coeficiente de incidência por 100 mil habitantes, Região das Américas, 2026",
+          "texto": "Em 2026, a Região das Américas soma 61.938 casos confirmados de sarampo e 91 óbitos, segundo as fontes nacionais e a OPAS compiladas nesta atualização. Três países concentram 92% dos casos: a Guatemala, com 35.025 casos e 53 óbitos, o México, com 14.191 casos e 23 óbitos, e os Estados Unidos, com 7.828 casos e 13 óbitos. Em seguida vêm o Peru, com 3.429 casos e 1 óbito, e o Canadá, com 1.128 casos e nenhum óbito. A Bolívia notifica 127 casos e 1 óbito, com dados até a SE 44. O Brasil registra 79 casos confirmados e nenhum óbito.",
+          "paineis": [{"r": [540, 118, 925, 512]}],
+          "tabela": {
+            "titulo": "Casos confirmados e óbitos por sarampo na Região das Américas, 2026",
+            "cab": ["País", "Confirmados", "Última SE", "Óbitos"],
+            "linhas": [
+              ["Guatemala", "35.025", "48", "53"],
+              ["México", "14.191", "49", "23"],
+              ["Estados Unidos", "7.828", "49", "13"],
+              ["Peru", "3.429", "48", "1"],
+              ["Canadá", "1.128", "46", "0"],
+              ["Bolívia", "127", "44", "1"],
+              ["Brasil", "79", "46", "0"],
+              ["El Salvador", "58", "30", "0"],
+              ["Colômbia", "19", "43", "0"],
+              ["Belize", "19", "43", "0"],
+              ["Honduras", "16", "43", "0"],
+              ["Panamá", "9", "23", "0"],
+              ["Costa Rica", "5", "15", "0"],
+              ["Outros", "5", "-", "0"]
+            ],
+            "total": ["Total", "61.938", "-", "91"]
+          },
+          "fonte": "OPAS, DGE/SSA, CDC, PA DOH, Minsa/DGE, PHAC, MSPAS, Minsalud e Ministério da Saúde"
+        },
+        {
+          "slide": 30,
+          "titulo": "Estados Unidos somam 7.828 casos confirmados e 13 óbitos por sarampo em 2026, com alta de 12,7% entre as SE 48 e 49",
+          "figura": "Casos confirmados de sarampo por semana de início do exantema, Estados Unidos, 2026",
+          "texto": "Os Estados Unidos acumulam 7.828 casos confirmados de sarampo em 2026, segundo o CDC. O total inclui 7.809 casos de residentes, distribuídos em 47 jurisdições, e 19 casos entre visitantes internacionais. Em relação ao total de 6.943 da atualização anterior, foram 885 casos a mais (12,7%) entre as SE 48 e 49. Foram notificados 13 óbitos, número sujeito a alteração. Dos casos confirmados, 843 (11%) foram hospitalizados, e 97% eram não vacinados ou de status vacinal desconhecido. O controle depende da interrupção rápida das cadeias locais, com busca de contatos, vacinação de bloqueio e ampliação da cobertura nas comunidades afetadas. Para o Brasil, a relevância está no fluxo de viajantes entre os dois países e na circulação simultânea no México, na Guatemala e no Peru.",
+          "paineis": [{"r": [178, 255, 748, 500], "apagar": [[290, 250, 660, 266]]}],
+          "indicadores": [
+            {"v": "7.828", "l": "casos confirmados", "d": "alta de 12,7% (885 casos)"},
+            {"v": "13", "l": "óbitos", "d": "número informado pelo CDC"},
+            {"v": "97%", "l": "não vacinados ou sem informação", "d": "11% hospitalizados (843)"}
+          ],
+          "fonte": "CDC"
+        },
+        {
+          "slide": 31,
+          "titulo": "Pensilvânia, Wisconsin e Carolina do Sul concentram 54% dos casos de sarampo dos Estados Unidos em 2026, até 10 de dezembro",
+          "figura": "Casos confirmados de sarampo por jurisdição, Estados Unidos, 2026",
+          "texto": "Os Estados Unidos somam 7.809 casos de sarampo em residentes, distribuídos em 45 estados, em Washington D.C. e na cidade de Nova York. Os três estados com mais casos são a Pensilvânia, com 1.891, o Wisconsin, com 1.647, e a Carolina do Sul, com 671; juntos, concentram 54% do total nacional (24,2%, 21,1% e 8,6%, respectivamente). Na atualização mais recente, a Pensilvânia teve alta de 4% (73 casos), o Wisconsin, de 45,4% (514 casos), e a Carolina do Sul, de 63,4% (426 casos). Em seguida vêm Utah, com 536 casos, Nova York, com 365, Indiana, com 324, Ohio, com 318, e Minnesota, com 310. Cinco estados não registram casos em 2026.",
+          "paineis": [{"r": [488, 135, 935, 422]}],
+          "tabela": {
+            "titulo": "Estados com maior número de casos de sarampo, Estados Unidos, 2026, até 10 de dezembro",
+            "cab": ["Estado", "Casos", "Aumento na atualização"],
+            "linhas": [
+              ["Pensilvânia", "1.891", "4,0% (73 casos)"],
+              ["Wisconsin", "1.647", "45,4% (514 casos)"],
+              ["Carolina do Sul", "671", "63,4% (426 casos)"]
+            ],
+            "nota": "45 estados afetados."
+          },
+          "fonte": "CDC"
+        },
+        {
+          "slide": 32,
+          "titulo": "México registra 14.191 casos confirmados e 23 óbitos por sarampo em 2026, 115% acima de 2025, segundo o informe de 11 de dezembro",
+          "figura": "Incidência de casos confirmados de sarampo por 100 mil habitantes, por município, e casos confirmados por SE, México, 2026",
+          "texto": "O México registra 14.191 casos confirmados de sarampo em 2026 e 23 óbitos, segundo o informe diário de 11 de dezembro, com incidência de 10,56 por 100 mil habitantes. O total é 115% maior que o de 2025, que somou 6.614 casos. Considerando 2025 e 2026 em conjunto, o surto acumula 20.805 casos confirmados e 50 óbitos. Em 2026, Jalisco concentra 7.547 casos, seguido por Chiapas, com 1.135, Cidade do México, com 1.033, Durango, com 737, e Quintana Roo, com 420. Em relação ao informe anterior foram 7 casos a mais, aumento de 0,05%.",
+          "paineis": [
+            {"r": [35, 125, 500, 432], "p": "Incidência por 100 mil habitantes"},
+            {"r": [512, 132, 915, 392], "p": "Casos confirmados por SE"}
+          ],
+          "indicadores": [
+            {"v": "14.191", "l": "casos confirmados", "d": "7 a mais que no informe de 10/12"},
+            {"v": "23", "l": "óbitos", "d": "2026"},
+            {"v": "115%", "l": "acima de 2025", "d": "6.614 casos em 2025"}
+          ],
+          "fonte": "Gobierno de México"
+        },
+        {
+          "slide": 33,
+          "titulo": "Peru registra 3.429 casos confirmados e 1 óbito por sarampo em 2026, com 101 casos a mais na última atualização",
+          "figura": "Casos de sarampo por departamento e casos confirmados por SE, Peru, 2026",
+          "texto": "O Peru contabiliza 3.429 casos confirmados de sarampo em 2026 e 1 óbito, segundo o Ministerio de Salud. Na atualização mais recente foram 101 casos a mais, aumento de 3% em relação à SE 47. A incidência nacional é de 9,9 por 100 mil habitantes, e as maiores são as de Puno, com 123,1, Madre de Dios, com 115,6, Loreto, com 38,8, Arequipa, com 36,4, Amazonas, com 16,9, e Cusco, com 10,8. A série por janelas de duas semanas teve pico de 340 casos nas SE 35 e 36, queda até as SE 43 e 44 e nova alta nas SE 45 e 46, com 166 casos; a última janela está em consolidação. O Peru faz fronteira com o Acre e o Amazonas, e o surto do Alto Solimões foi iniciado por casos procedentes do Peru, o que torna o acompanhamento peruano relevante para o risco de importação. A transmissão em área de fronteira exige vigilância ativa e vacinação dessas populações.",
+          "paineis": [
+            {"r": [45, 130, 422, 482], "p": "Número de casos por departamento"},
+            {"r": [430, 252, 915, 512], "p": "Casos confirmados por SE"}
+          ],
+          "indicadores": [
+            {"v": "3.429", "l": "casos confirmados", "d": "alta de 3% (101 casos)"},
+            {"v": "1", "l": "óbito", "d": "2026"},
+            {"v": "9,9", "l": "casos por 100 mil hab.", "d": "Puno com 123,1"}
+          ],
+          "fonte": "Ministerio de Salud del Perú"
+        },
+        {
+          "slide": 36,
+          "titulo": "Cobertura vacinal contra o sarampo no Brasil em 2026 atinge a meta de 95% na primeira dose em quatro das cinco regiões, e nenhuma região alcança a meta na segunda dose",
+          "figura": "",
+          "texto": "Em 2026, a cobertura vacinal contra o sarampo no Brasil varia, na primeira dose, de 92,3% no Norte a 99,9% no Sul e, na segunda dose, de 72,9% no Norte a 86,1% no Sul. A meta é de 95%. Na primeira dose, só o Norte fica abaixo da meta. O principal problema está na segunda dose, necessária para o esquema completo: nenhuma região se aproxima de 95%, e o maior valor, 86,1%, está quase nove pontos percentuais abaixo da meta. Isso deixa parte da população com proteção incompleta, situação relevante diante das importações de casos. Como medida de resposta, a Nota Técnica 325/2026 orienta a dose zero em crianças indígenas de 6 a 11 meses nos Distritos Sanitários Especiais Indígenas de fronteira com o Peru e a Bolívia.",
+          "paineis": [],
+          "tabela": {
+            "titulo": "Cobertura vacinal contra o sarampo por região, Brasil, 2026",
+            "calor": true,
+            "cab": ["Região", "1ª dose", "2ª dose"],
+            "linhas": [
+              ["Norte", "92,3%", "72,9%"],
+              ["Nordeste", "95,1%", "80,5%"],
+              ["Centro-Oeste", "96,1%", "78,4%"],
+              ["Sudeste", "97,0%", "83,8%"],
+              ["Sul", "99,9%", "86,1%"]
+            ],
+            "nota": "Meta: 95%."
+          },
+          "fonte": "Ministério da Saúde"
+        }
+      ]
+    },
+    {
+      "id": "ebola",
+      "nome": "Ebola",
+      "risco": "Risco 4",
+      "risco_desc": "Humanos, primatas não humanos e animais silvestres",
+      "itens": [
+        {
+          "slide": 37,
+          "titulo": "República Democrática do Congo acumula 13.037 casos confirmados e 6.495 óbitos por Ebola Bundibugyo até 9 de dezembro de 2026",
+          "figura": "Casos confirmados de Ebola por semana epidemiológica, República Democrática do Congo, SE 19 a 49 de 2026 (SE 49 parcial, até 09/12)",
+          "texto": "Até 9 de dezembro, a República Democrática do Congo acumulava 13.037 casos confirmados de doença pelo vírus Bundibugyo e 6.495 óbitos, letalidade de 49,8%, segundo o boletim nº 209 do Instituto Nacional de Saúde Pública (INSP). Os recuperados somavam 3.671 e 1.082 pacientes estavam em isolamento. Em relação a 2 de dezembro, foram 487 casos e 286 óbitos adicionais, aumentos de 3,9% e 4,6%. O ECDC, em atualização de 10 de dezembro, registra 12.956 casos e 6.445 óbitos com dados até 8 de dezembro, valores coerentes com a série do INSP. Por semana epidemiológica, a SE 48 (29 de novembro a 5 de dezembro) registrou 440 casos confirmados, contra 497 na SE 47, queda de 11,5%. Nos quatro dias já notificados da SE 49 foram 279 casos, média de 70 por dia, acima dos 63 por dia da SE 48. A transmissão permanece em patamar elevado, entre 430 e 510 casos por semana desde outubro, sem tendência sustentada de queda. Em 9 de dezembro foram notificados 81 casos novos e 50 óbitos confirmados, 35 deles na comunidade. Ituri e Nord-Kivu concentravam 94,2% dos casos acumulados. O seguimento de contatos foi de 83,8%, contra 81,6% no dia anterior, abaixo da meta de 95%. Foram afetados 272 profissionais de linha de frente, 180 deles em Ituri. A OMS alertou, em 6 de dezembro, que os confrontos armados em Ituri, Haut-Uélé e Nord-Kivu comprometem a resposta.",
+          "paineis": [{"r": [405, 168, 940, 522]}],
+          "indicadores": [
+            {"v": "13.037", "l": "casos confirmados", "d": "alta de 3,9% desde 02/12"},
+            {"v": "6.495", "l": "óbitos", "d": "letalidade de 49,8%; alta de 4,6%"},
+            {"v": "83,8%", "l": "dos contatos acompanhados", "d": "meta de 95%"}
+          ],
+          "fonte": "MSPHP (RDC), INSP SitRep nº 209, e ECDC"
+        },
+        {
+          "slide": 38,
+          "titulo": "Ituri e Nord-Kivu concentram 94% dos casos de Ebola na República Democrática do Congo até 9 de dezembro de 2026",
+          "figura": "Áreas afetadas pelo surto de Ebola por zona de saúde, República Democrática do Congo, até 09/12/2026",
+          "texto": "O surto de Bundibugyo na República Democrática do Congo é geograficamente concentrado. Cinco zonas de saúde, Bunia, Rwampara, Beni, Nizi e Mongbwalu, reúnem 6.581 casos confirmados, 50,5% do total nacional até 9 de dezembro, e dez zonas respondem por 71,9%. Entre as cinco primeiras, quatro ficam em Ituri e apenas Beni em Nord-Kivu. Ituri soma 8.530 casos e 4.052 óbitos, com letalidade de 47,5%. Nord-Kivu tem 28,8% dos casos, mas 33,0% dos óbitos, e sua letalidade, de 57,1%, supera a de Ituri em 9,6 pontos percentuais. Haut-Uélé, terceira província mais afetada, acumula 601 casos e 252 óbitos. O seguimento de contatos em 9 de dezembro foi de 92,5% em Ituri e 93,9% em Tshopo, mas de apenas 80,5% em Nord-Kivu e 79,7% em Haut-Uélé, todos abaixo da meta de 95%; Nord-Ubangi, Sud-Ubangi e Bas-Uélé não informaram contatos. As outras cinco províncias somam 149 casos, contagem que torna a letalidade provincial instável e pouco comparável. A detecção em Nord-Ubangi e Sud-Ubangi, no noroeste do país e na fronteira com a República Centro-Africana, mostra disseminação para áreas distantes do foco inicial no leste. Nenhuma zona de saúde nova foi afetada em 9 de dezembro, e 19 zonas completaram ao menos 42 dias sem casos.",
+          "paineis": [{"r": [575, 135, 915, 500]}],
+          "tabela": {
+            "titulo": "Casos confirmados, óbitos e letalidade por Ebola por província, República Democrática do Congo, até 09/12/2026",
+            "cab": ["Província", "Casos confirmados", "Óbitos", "Letalidade", "Zonas afetadas"],
+            "linhas": [
+              ["Ituri", "8.530", "4.052", "47,5%", "28 de 36"],
+              ["Nord-Kivu", "3.757", "2.146", "57,1%", "18 de 34"],
+              ["Haut-Uélé", "601", "252", "41,9%", "8 de 13"],
+              ["Tshopo", "121", "38", "31,4%", "7 de 23"],
+              ["Bas-Uélé", "13", "4", "30,8%", "4 de 11"],
+              ["Nord-Ubangi", "10", "1", "10,0%", "2 de 11"],
+              ["Sud-Kivu", "3", "1", "33,3%", "1 de 34"],
+              ["Sud-Ubangi", "2", "1", "50,0%", "1 de 16"]
+            ],
+            "total": ["Total RDC", "13.037", "6.495", "49,8%", "69 de 178"]
+          },
+          "fonte": "MSPHP (RDC)"
+        },
+        {
+          "slide": 39,
+          "titulo": "Uganda, Quênia, Nigéria e França somam 31 casos confirmados e 4 óbitos por Ebola Bundibugyo fora da República Democrática do Congo até 10 de dezembro de 2026",
+          "figura": "Países com casos de Ebola fora da República Democrática do Congo, até 10/12/2026",
+          "texto": "Uganda, Quênia, Nigéria e França somam 31 casos confirmados e quatro óbitos por vírus Bundibugyo, letalidade de 12,9%, calculada sobre número pequeno de casos. A soma não inclui os pacientes evacuados da República Democrática do Congo para tratamento na Europa. A Nigéria declarou-se livre do Ebola em 7 de dezembro, após 42 dias sem novos casos, critério da OMS equivalente a duas vezes o período máximo de incubação. O único caso foi importado, confirmado em 20 de outubro, e a paciente foi evacuada para a Suíça, onde se recuperou e recebeu alta em 11 de novembro. Os 62 contatos concluíram o monitoramento de 21 dias em meados de novembro, sem transmissão secundária, inclusive entre profissionais de saúde. O desfecho mostra o efeito da detecção precoce, mas não elimina o risco de novas importações enquanto a transmissão persiste na República Democrática do Congo. No Quênia, os oito casos secundários formaram um único agrupamento, com quatro familiares do caso índice e quatro profissionais de saúde. Sem casos novos desde 19 de outubro, a contagem de 42 dias deve terminar em 23 de dezembro. O surto em Uganda foi declarado encerrado pela OMS em 27 de agosto, e o caso francês não gerou outras infecções.",
+          "paineis": [{"r": [55, 100, 552, 412]}],
+          "tabela": {
+            "titulo": "Casos de Ebola fora da República Democrática do Congo, até 10/12/2026",
+            "cab": ["País", "Casos", "Óbitos", "Situação"],
+            "linhas": [
+              ["Uganda", "20", "2", "Surto encerrado pela OMS em 27/08"],
+              ["Quênia", "9", "2", "1 importado e 8 secundários; contagem de 42 dias até 23/12"],
+              ["Nigéria", "1", "0", "Caso importado; livre do Ebola desde 07/12"],
+              ["França", "1", "0", "Médico que retornou da RDC; sem transmissão secundária"]
+            ],
+            "total": ["Total", "31", "4", "4 países afetados"]
+          },
+          "fonte": "ECDC, MSPHP (RDC) e OMS"
+        }
+      ]
+    },
+    {
+      "id": "atualidades",
+      "nome": "Atualidades",
+      "risco": "",
+      "risco_desc": "",
+      "itens": [
+        {
+          "slide": 40,
+          "titulo": "Surtos de escabiose atingem 81 municípios em Minas Gerais e 48 em Mato Grosso do Sul em 2026, até 10 de dezembro",
+          "figura": "Municípios com surtos de escabiose, Mato Grosso do Sul (20/10 a 10/12) e Minas Gerais (até 10/12), 2026",
+          "texto": "Em Minas Gerais, a Secretaria de Estado de Saúde contabilizou surtos de escabiose em 81 municípios em 2026 até 10 de dezembro, ante 59 em 2 de dezembro e 43 em 26 de novembro. O critério de comunicação é de dois ou mais casos com vínculo epidemiológico, e na maior parte dos surtos o diagnóstico foi clínico, sem definição padronizada de caso. A lista é cumulativa no ano, e a inclusão de um município não indica surto em atividade. Em Mato Grosso do Sul, o balanço de 10 de dezembro somou 160 surtos em 48 municípios desde 20 de outubro, contra 114 surtos em 42 municípios em 30 de novembro. O critério estadual é de três ou mais casos positivos no mesmo local, e cada surto só é encerrado 45 dias após o último caso. Cerca de 85% dos surtos ocorreram em escolas e creches, e 123 locais, 77% do total, estavam sem casos novos havia mais de 10 dias; o Centro de Operações de Emergências da SES-MS monitora os surtos. A escabiose não integra a lista nacional de notificação compulsória individual, que se restringe à ocorrência de surtos, de modo que não há total oficial de casos nos dois estados, e as contagens refletem comunicações de surtos, não incidência. A diferença de definição de surto entre as unidades da Federação limita a comparação direta. O período de incubação de quatro a seis semanas na primoinfestação permite transmissão antes do aparecimento de sintomas, o que retarda a identificação das cadeias.",
+          "paineis": [{"r": [355, 205, 910, 505]}],
+          "indicadores": [
+            {"v": "81", "l": "municípios com surtos em MG", "d": "59 em 02/12 e 43 em 26/11"},
+            {"v": "160", "l": "surtos em 48 municípios de MS", "d": "desde 20/10, cerca de 85% em escolas e creches"},
+            {"v": "77%", "l": "dos locais em MS sem casos novos", "d": "há mais de 10 dias (123 de 160)"}
+          ],
+          "fonte": "SES-MG e SES-MS"
+        },
+        {
+          "slide": 41,
+          "titulo": "Secretaria de Saúde do Distrito Federal investiga surto de diarreia após lanche em escola particular de Vicente Pires em 4 de dezembro de 2026",
+          "figura": "",
+          "texto": "A Secretaria de Saúde do Distrito Federal investiga surto de doença diarreica aguda entre participantes de um lanche realizado em 4 de dezembro em escola particular de Vicente Pires. A notificação partiu de um hospital da rede privada. Até 6 de dezembro, não haviam sido informados o número de casos, o agente etiológico nem o alimento envolvido. O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs-DF) e a Gerência de Vigilância das Doenças Imunopreveníveis e de Transmissão Hídrica e Alimentar (Gecamp), vinculada à Diretoria de Vigilância Epidemiológica (Divep), conduzem a investigação, com questionários a alunos, familiares e funcionários participantes, busca ativa de casos nos serviços de saúde, acompanhamento dos pacientes ainda assistidos no hospital privado e coleta de amostras clínicas para análise laboratorial. Surtos de Doenças de Transmissão Hídrica e Alimentar (DTHA) são de notificação compulsória imediata, em até 24 horas, com registro no Sinan em até sete dias. Configura surto a ocorrência de sinais e sintomas semelhantes em duas ou mais pessoas após a ingestão de alimento ou água da mesma origem. Dados preliminares do Ministério da Saúde mostram, de 2014 a 2023, 6.874 surtos de DTHA no país, média de 687 por ano, com 110.614 doentes, 12.346 hospitalizações e 121 óbitos, o que corresponde a hospitalização de 11,2% e letalidade de 0,11% entre os doentes.",
+          "paineis": [],
+          "indicadores": [
+            {"v": "6.874", "l": "surtos de DTHA no Brasil", "d": "2014 a 2023, dados preliminares"},
+            {"v": "110.614", "l": "doentes", "d": "12.346 hospitalizações"},
+            {"v": "121", "l": "óbitos", "d": "letalidade de 0,11%"}
+          ],
+          "fonte": "SES-DF e Ministério da Saúde"
+        },
+        {
+          "slide": 42,
+          "titulo": "Fiocruz anuncia em 10 de dezembro de 2026 o avanço da vacina Sm14 contra a esquistossomose para a fase III no Senegal",
+          "figura": "",
+          "texto": "A esquistossomose é causada pelo Schistosoma mansoni, a única espécie com transmissão nas Américas, e está associada ao saneamento precário. Os ovos eliminados nas fezes eclodem em água doce e as larvas infectam caramujos do gênero Biomphalaria. Cerca de quatro semanas depois, os caramujos liberam cercárias, que penetram ativamente na pele de quem entra em contato com a água. Em 2024, a OMS estimou que 253,7 milhões de pessoas precisaram de tratamento preventivo, e 100,5 milhões o receberam. Em 10 de dezembro, a Fiocruz informou o avanço da vacina SchistoVac, de princípio ativo Sm14, apresentada no 18º Simpósio Internacional sobre Esquistossomose, para ensaio de fase III em áreas endêmicas do Senegal. Na fase inicial, no Rio de Janeiro, foram incluídos 20 homens adultos saudáveis e depois 10 mulheres, com boa tolerabilidade. No Senegal, entre 2016 e 2022, participaram 95 crianças de 8 a 11 anos e 120 homens adultos, com eventos locais leves, aumento de anticorpos anti-Sm14 e resposta de células T. Na fase III, crianças tratadas com praziquantel receberão Sm14 ou placebo, e o desfecho será o tempo até nova infecção, avaliada pelo método de Kato-Katz. Uma variante da Sm14 permaneceu estável por 30 meses em temperatura ambiente, em laboratório. Bio-Manguinhos fabricará e distribuirá a vacina. A eficácia só será conhecida após a fase III.",
+          "paineis": [],
+          "indicadores": [
+            {"v": "253,7 milhões", "l": "precisaram de tratamento preventivo", "d": "OMS, 2024"},
+            {"v": "215", "l": "participantes no Senegal (2016 a 2022)", "d": "95 crianças e 120 adultos"},
+            {"v": "30 meses", "l": "de estabilidade em temperatura ambiente", "d": "variante da Sm14, em laboratório"}
+          ],
+          "linha_tempo": [
+            ["Fases iniciais", "Brasil: 20 homens e 10 mulheres, boa tolerabilidade"],
+            ["2016 a 2022", "Senegal: 95 crianças e 120 adultos, resposta imune"],
+            ["24/11/2026", "Apresentação no 18º Simpósio Internacional sobre Esquistossomose"],
+            ["Fase III", "Senegal: Sm14 ou placebo, desfecho é a reinfecção"]
+          ],
+          "fonte": "Agência Fiocruz de Notícias, OMS e Ministério da Saúde"
+        },
+        {
+          "slide": 43,
+          "titulo": "FAO, PNUMA, OMS e OMSA lançam painel independente sobre resistência antimicrobiana em Abuja (Nigéria) em 7 de dezembro de 2026",
+          "figura": "",
+          "texto": "A Organização das Nações Unidas para a Alimentação e a Agricultura (FAO), o Programa das Nações Unidas para o Meio Ambiente (PNUMA), a OMS e a Organização Mundial de Saúde Animal (OMSA) lançaram em Abuja, em 7 de dezembro, durante a 5ª Conferência Ministerial Global sobre Resistência Antimicrobiana, o Painel Independente de Evidências para Ação contra a Resistência Antimicrobiana (IPEA). São 30 especialistas de saúde humana, animal e vegetal, agroalimentos e ambiente, com secretariado no PNUMA, encarregados de avaliar evidências, identificar e priorizar riscos emergentes e apresentar opções aos países. A resistência antimicrobiana pode causar diretamente 39 milhões de mortes entre 2025 e 2050, cerca de três por minuto. Projeta-se custo anual de 3,8% do PIB global, perdas de até 1,7 trilhão de dólares por ano na pecuária e mais de 28 milhões de pessoas levadas à pobreza até 2050. No Brasil, a versão preliminar do Plano de Ação Nacional de Prevenção e Controle da Resistência aos Antimicrobianos (PAN-BR 2026-2030) prevê rede sentinela de vigilância, redução de 10% no consumo de antimicrobianos na saúde humana e ampliação para 70% do uso de antibióticos do grupo Acesso até 2030. Este último percentual coincide com a meta da Declaração Política da Assembleia Geral da ONU de 2024, que também estabelece redução de 10% nas mortes associadas à resistência bacteriana até 2030, em relação a 2019.",
+          "paineis": [],
+          "indicadores": [
+            {"v": "39 milhões", "l": "de mortes diretas projetadas", "d": "2025 a 2050, cerca de três por minuto"},
+            {"v": "3,8%", "l": "do PIB global ao ano", "d": "custo projetado (Banco Mundial)"},
+            {"v": "30", "l": "especialistas independentes no painel", "d": "secretariado no PNUMA"}
+          ],
+          "fonte": "OMS e Ministério da Saúde (PAN-BR 2026-2030)"
+        },
+        {
+          "slide": 44,
+          "titulo": "Brasil e Cuba discutem vacina de mRNA contra o câncer em Havana entre 6 e 8 de dezembro de 2026",
+          "figura": "Reunião do Comitê Gestor Binacional Brasil-Cuba em Havana, dezembro de 2026",
+          "texto": "Entre 6 e 8 de dezembro, o ministro da Saúde, Alexandre Padilha, cumpriu agenda oficial em Havana, com visita ao Centro de Imunologia Molecular e participação na 11ª reunião do Comitê Gestor Binacional Brasil-Cuba. Criado em 2011 e reativado em 2023, o comitê definiu 22 projetos prioritários para os próximos quatro anos, nos eixos de oncologia, doenças crônicas não transmissíveis, arboviroses, diagnóstico e saúde pública. No eixo de oncologia, o Instituto de Tecnologia em Imunobiológicos (Bio-Manguinhos/Fiocruz) enviou ao Instituto Finlay de Vacunas uma proposta de produção colaborativa de lotes clínicos de uma candidata cubana a vacina terapêutica de mRNA contra o câncer. A fase de desenvolvimento e o tipo de tumor não foram informados. Também se avalia associar a vacina a biossimilares de inibidores de checkpoint imunológico, como pembrolizumabe ou nivolumabe, e o Instituto Nacional de Câncer participa da avaliação da tecnologia. Segundo o relato oficial, Cuba informou aumento de cerca de 30% na incidência de câncer, hoje a principal causa de morte prematura no país. O Brasil entregou 115.200 comprimidos de rifapentina, para tratamento preventivo da tuberculose, e 150 frascos de hipoclorito de sódio. Trata-se de proposta de cooperação, sem resultado clínico divulgado.",
+          "paineis": [{"r": [52, 212, 336, 382]}],
+          "indicadores": [
+            {"v": "22", "l": "projetos prioritários", "d": "para os próximos quatro anos"},
+            {"v": "30%", "l": "de aumento na incidência de câncer", "d": "informado por Cuba"},
+            {"v": "115.200", "l": "comprimidos de rifapentina doados", "d": "tratamento preventivo da tuberculose"}
+          ],
+          "fonte": "Ministério da Saúde"
+        },
+        {
+          "slide": 45,
+          "titulo": "OPAS alerta em 11 de dezembro de 2026 para aumento de casos e da letalidade de hantavirose nas Américas, com 265 casos e 76 óbitos no ano",
+          "figura": "Letalidade por hantavirose nas Américas, por país, 2022 a 2026",
+          "texto": "A OPAS publicou em 11 de dezembro de 2026 alerta epidemiológico sobre hantavirose nas Américas, motivado pelo aumento de casos e da letalidade no Cone Sul e por registros em áreas sem notificação recente. Em 2026 foram confirmados 265 casos e 76 óbitos em 10 países: a Argentina soma 69 casos e 23 óbitos, o Chile, 60 casos e 23 óbitos (letalidade de 38%), a Bolívia, 52 casos e 10 óbitos, até a SE 47, e o Brasil, 26 casos e 8 óbitos até a SE 48 (letalidade de 31%). Na temporada 2025-26, a Argentina teve 112 casos e 38 óbitos, letalidade de 33,9%, acima do máximo de 21,5% das sete temporadas anteriores. Houve o primeiro caso autóctone em San Borja, na Bolívia, e casos em Anzoátegui, na Venezuela, os primeiros desde 1999. O vírus Andes predomina no Cone Sul e pode ser transmitido entre pessoas em contato próximo e prolongado, em geral no domicílio ou no período prodrômico do caso índice, como no conglomerado familiar de Chubut e no surto do navio MV Hondius, com 13 casos, 3 óbitos e contatos monitorados por 42 dias. O Chile mantém alerta sanitário até 31 de julho de 2027. A suspeita clínica considera febre, mialgia e mal-estar com exposição compatível nas seis semanas anteriores, e a queda de plaquetas pode ser a primeira alteração laboratorial.",
+          "paineis": [{"r": [55, 190, 508, 500]}],
+          "indicadores": [
+            {"v": "265", "l": "casos confirmados em 10 países", "d": "2026"},
+            {"v": "76", "l": "óbitos", "d": "2026"},
+            {"v": "33,9%", "l": "de letalidade na Argentina", "d": "temporada 2025-26"}
+          ],
+          "tabela": {
+            "titulo": "Países com mais casos de hantavirose nas Américas, 2026",
+            "cab": ["País", "Casos", "Óbitos"],
+            "linhas": [
+              ["Argentina", "69", "23"],
+              ["Chile", "60", "23"],
+              ["Bolívia", "52", "10"],
+              ["Brasil", "26", "8"]
+            ],
+            "total": ["Américas (10 países)", "265", "76"]
+          },
+          "fonte": "OPAS"
+        }
+      ]
+    }
+  ]
+}

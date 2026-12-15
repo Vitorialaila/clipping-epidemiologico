@@ -1,0 +1,53 @@
+{
+ "edicao": "2026-49",
+ "se_codigo": "2026-49",
+ "rotulo": "SE 49/2026",
+ "se_numero": "49",
+ "se_ano": 2026,
+ "periodo": "6 a 12 de dezembro de 2026",
+ "pdf": "boletins/boletim-SE49-2026.pdf",
+ "resumo": "A SE 49 de 2026 foi marcada pela continuidade da expansão da mpox, pelo avanço da covid-19 entre os casos de SRAG e por eventos climáticos extremos associados ao El Niño. O Brasil soma 2.692 casos confirmados de mpox e dois óbitos no ano, com o maior número semanal na SE 46 e o Sudeste concentrando 66% dos casos; o Distrito Federal chega a 125 casos confirmados. O InfoGripe aponta crescimento de SRAG no país, com Alagoas, Maranhão, Mato Grosso do Sul, Minas Gerais e Rio de Janeiro em alerta, risco ou alto risco com tendência de alta, e a covid-19 avança no Centro-Sul e começa a chegar ao Nordeste. A vacinação contra influenza segue abaixo da meta de 90% no DF e na RIDE-DF, exceto entre as gestantes do DF. A dengue soma 46.460 casos prováveis no país nas SE 45 a 48, alta de 13,9%, com Goiás à frente, e a chikungunya segue concentrada em Mato Grosso do Sul; Porto Velho iniciou a liberação de Aedes aegypti com Wolbachia. As Américas somam 61.938 casos confirmados de sarampo e 91 óbitos, e nenhuma região brasileira alcança a meta da segunda dose. A epidemia de Ebola pelo vírus Bundibugyo na República Democrática do Congo chega a 13.037 casos e 6.495 óbitos, e a Nigéria declarou-se livre da doença. No alerta ambiental, a NOAA prevê pico muito forte do El Niño até janeiro, o Inmet emitiu aviso vermelho de onda de calor para a Bahia e Minas Gerais, Santarém (PA) confirmou a primeira morte por intoxicação por fumaça, e temporais deixaram mortos em São Paulo e no Paraguai. Entre as atualidades, os surtos de escabiose chegam a 81 municípios em Minas Gerais e 48 em Mato Grosso do Sul, e a OPAS alertou para o aumento da letalidade da hantavirose nas Américas.",
+ "secoes": [
+  {
+   "nome": "Alerta ambiental",
+   "risco": "Risco 2",
+   "itens": 7
+  },
+  {
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "itens": 6
+  },
+  {
+   "nome": "Cobertura vacinal",
+   "risco": "Risco 2",
+   "itens": 1
+  },
+  {
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "itens": 4
+  },
+  {
+   "nome": "Mpox",
+   "risco": "Risco 2",
+   "itens": 3
+  },
+  {
+   "nome": "Sarampo",
+   "risco": "Risco 4",
+   "itens": 6
+  },
+  {
+   "nome": "Ebola",
+   "risco": "Risco 4",
+   "itens": 3
+  },
+  {
+   "nome": "Atualidades",
+   "risco": "",
+   "itens": 6
+  }
+ ],
+ "gerado_em": "2026-12-15T17:10:27+00:00"
+}
