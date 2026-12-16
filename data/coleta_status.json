@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 40,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "WHO launches HorizonX to test health emergency preparedness before the next crisis strikes",
-   "WHO redesignates Institut Pasteur as a Collaborating Centre for Salmonella",
-   "World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day"
+   "Strengthening health security and building resilience together: the Netherlands and WHO",
+   "Bhutan certified malaria-free by WHO",
+   "Zimbabwe makes history in medicines and vaccines regulation as Kenya reaches major milestone"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,19 +70,19 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
    "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-   "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
-   "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designat"
+   "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe"
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 2366,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns - United States, 2018-2024",
    "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United St",
@@ -90,97 +90,79 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola",
-   "Communiqué: Continuation of the 16th Ordinary Meeting of the Africa CDC Governing Board",
-   "Africa CDC and partners call for urgent action to end childhood lead poisoning in Africa"
-  ]
- },
- "ms-noticias": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 15,
-  "novos": 4,
-  "exemplos": [
-   "Em Salvador (BA), Ministério da Saúde capacita entregadores para prestar primeiros socorros no trânsito",
-   "Hospital Regional dos Sertões de Crateús será referência em saúde para mais de 292 mil pessoas no Ceará",
-   "Trabalhadores do Ministério da Saúde recebem Carteira Nacional de Sanitarista"
-  ]
- },
- "fiocruz": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Seminário debate juventude e a Política Nacional de Cuidados",
-   "Seminário sobre impactos de agrotóxicos em territórios indígenas fortalece vigilância",
-   "Projeto avalia impactos de incêndios e das primeiras chuvas sobre a qualidade da água no Baixo Tapajós"
-  ]
- },
- "agencia-brasil-saude": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 10,
-  "novos": 3,
-  "exemplos": [
-   "Brasil chega a quase 3 mil casos de mpox em 2026",
-   "Farmácia Popular vai ofertar medicamentos manipulados pediátricos",
-   "Fachin passa mal após sessão do CNJ e é levado a hospital em Brasília"
-  ]
- },
- "ses-go": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
   "novos": 2,
   "exemplos": [
-   "Natal em Cada Leito: ação humanizada leva música, acolhimento e esperança aos pacientes do HEJ",
-   "HDS realiza Sarau Científico com apresentação de mais de 60 trabalhos desenvolvidos em 2026",
-   "Extrato da Portaria nº 3365/2026 – SES/GO"
+   "Institutional Response to Recent Petitions, Anonymous Correspondence and Allegations Concerning Africa CDC",
+   "Ghana Joins the African Pooled Procurement Mechanism (APPM), Strengthening Continental Drive for Health Sovereignty",
+   "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola"
   ]
  },
- "agencia-brasil-geral": {
-  "em": "2026-12-16T08:03:32+00:00",
+ "ms-noticias": {
+  "em": "2026-12-16T18:56:46+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+ },
+ "fiocruz": {
+  "em": "2026-12-16T18:56:46+00:00",
+  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x76b6fb3a2180>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
+ },
+ "agencia-brasil-saude": {
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 10,
-  "novos": 3,
+  "novos": 1,
   "exemplos": [
-   "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
-   "São Paulo fará intervenção em duas linhas de trem da Via Mobilidade",
-   "Site da Latam fica instável; empresa diz que voos seguem normais"
+   "Fachin recebe alta após noite em hospital e preside sessão do STF",
+   "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "Farmácia Popular vai ofertar medicamentos manipulados pediátricos"
+  ]
+ },
+ "ses-go": {
+  "em": "2026-12-16T18:56:46+00:00",
+  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x76b6fb463140>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
+ },
+ "agencia-brasil-geral": {
+  "em": "2026-12-16T18:56:46+00:00",
+  "lidos": 10,
+  "novos": 6,
+  "exemplos": [
+   "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
+   "Mulher preta é a que mais faz trabalho doméstico não remunerado",
+   "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 501,
+  "em": "2026-12-16T18:56:46+00:00",
+  "lidos": 500,
   "novos": 4,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
    "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
-   "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação"
+   "Santa Casa investiga primeiro caso suspeito de mpox em Guaíra, SP"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 73,
+  "em": "2026-12-16T18:56:46+00:00",
+  "lidos": 68,
   "novos": 0,
   "exemplos": [
-   "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
    "Esporotricose: doença que afeta gatos também pode contaminar humanos",
-   "Chuvas acendem alerta e casos de leptospirose crescem 24% em Minas"
+   "Estado de São Paulo confirma segunda morte por mpox em 2026",
+   "São Paulo confirma primeira morte por mpox em 2026. Vítima tinha 30 anos"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 26,
   "novos": 2,
   "exemplos": [
-   "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
-   "Mpox pode ser transmitida por aparelhos de academia, confirma especialista",
-   "Mpox: quais cuidados para evitar a doença no Natal e no Réveillon"
+   "SP confirma 2ª morte por Mpox do ano; estado já contabiliza 932 casos",
+   "IA da Fiocruz antecipa surtos e pode virar exemplo para outros países",
+   "Anvisa rejeita regras e suspende importação para canetas manipuladas"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -190,53 +172,41 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 43,
-  "novos": 1,
+  "em": "2026-12-16T18:56:46+00:00",
+  "lidos": 42,
+  "novos": 0,
   "exemplos": [
    "After months of conflict, CDC changes US measles death total",
-   "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think",
-   "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants"
+   "How much snow? Another sad snow storm means more gross weather for much of the East",
+   "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
   ]
  },
  "inmet": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Temperaturas acima da média e pouca chuva elevam o risco de estresse hídrico na soja e no milho em áreas do MATOPIBA",
-   "Frente fria no Oceano Atlântico e cavados em níveis médios e altos da troposfera favorecem a intensificação das chuvas",
-   "INMET divulga previsão para semana de 14 a 21 de dezembro de 2026"
-  ]
+  "em": "2026-12-16T18:56:46+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x76b6fd535af0>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
  },
  "cemaden": {
-  "em": "2026-12-16T08:03:32+00:00",
-  "lidos": 8,
-  "novos": 0,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-12-16T18:56:46+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "defesa-civil-busca": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 23,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "Reconhecida emergência em cidade piauiense afetada pela seca",
-   "MIDR apresenta avanços em participação social, diversidade e proteção e defesa civil"
+   "MIDR apresenta avanços em participação social, diversidade e proteção e defesa civil",
+   "Reconhecida emergência em 31 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-16T08:03:32+00:00",
+  "em": "2026-12-16T18:56:46+00:00",
   "lidos": 20,
-  "novos": 20,
+  "novos": 12,
   "exemplos": [
-   "Nota Legal: veja como transformar notas fiscais em desconto em 2027",
-   "Moradores organizam mutirão para limpar praça em Águas Claras",
-   "Solidariedade transforma Natal de crianças na Cidade Estrutural"
+   "Investigação liga negócios do BRB a suspeitas envolvendo Ibaneis Rocha",
+   "DF tem semana de chuva e alerta para novos temporais até sábado",
+   "Fiscalização contra transporte irregular é prorrogada até 8 de janeiro"
   ]
  }
 }
