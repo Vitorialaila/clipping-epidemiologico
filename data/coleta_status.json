@@ -1,8 +1,8 @@
 {
  "oms-don": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 30,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "WHO’s Global Public Health Intelligence Activities – 2025",
    "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 40,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "WHO launches HorizonX to test health emergency preparedness before the next crisis strikes",
    "WHO redesignates Institut Pasteur as a Collaborating Centre for Salmonella",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,9 +70,9 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
    "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
@@ -80,19 +80,19 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 2365,
-  "novos": 0,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 2366,
+  "novos": 1,
   "exemplos": [
+   "Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns - United States, 2018-2024",
    "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United St",
-   "Severe Pertussis - United States, 2016-2024",
-   "Prevalence of Diabetic Retinopathy Assessments Among Adults with Diabetes - United States, 2022-2024"
+   "Severe Pertussis - United States, 2016-2024"
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola",
    "Communiqué: Continuation of the 16th Ordinary Meeting of the Africa CDC Governing Board",
@@ -100,19 +100,19 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 15,
-  "novos": 1,
+  "novos": 4,
   "exemplos": [
-   "Ministério da Saúde lança Aqui Tem Dose Certa para ampliar acesso a medicamentos pediátricos no SUS",
-   "Ministério da Saúde lança guia para fortalecer o respeito às tradições das parteiras e dos parteiros indígenas",
-   "Ministério da Saúde lamenta falecimento do Cacique Raoni Metuktire"
+   "Em Salvador (BA), Ministério da Saúde capacita entregadores para prestar primeiros socorros no trânsito",
+   "Hospital Regional dos Sertões de Crateús será referência em saúde para mais de 292 mil pessoas no Ceará",
+   "Trabalhadores do Ministério da Saúde recebem Carteira Nacional de Sanitarista"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 0,
   "exemplos": [
    "Seminário debate juventude e a Política Nacional de Cuidados",
    "Seminário sobre impactos de agrotóxicos em territórios indígenas fortalece vigilância",
@@ -120,38 +120,38 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 3,
   "exemplos": [
-   "São Paulo tem primeira morte por Mpox em 2026",
-   "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-   "Santarém tem segunda morte por intoxicação causada por queimadas"
+   "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "Farmácia Popular vai ofertar medicamentos manipulados pediátricos",
+   "Fachin passa mal após sessão do CNJ e é levado a hospital em Brasília"
   ]
  },
  "ses-go": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 10,
+  "novos": 2,
   "exemplos": [
-   "Extrato da Portaria nº 3365/2026 – SES/GO",
-   "Heana mobiliza colaboradores e população para doação de sangue",
-   "HEMNSL encerra 120ª edição do curso de gestantes Gestar Vidas"
+   "Natal em Cada Leito: ação humanizada leva música, acolhimento e esperança aos pacientes do HEJ",
+   "HDS realiza Sarau Científico com apresentação de mais de 60 trabalhos desenvolvidos em 2026",
+   "Extrato da Portaria nº 3365/2026 – SES/GO"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 3,
   "exemplos": [
-   "Latam enfrenta instabilidade em site e aplicativo",
-   "Bombeiros seguem combatendo incêndio em prédio no centro de SP",
-   "Homem que matou prefeito de Rio Bonito tem prisão preventiva decretada"
+   "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+   "São Paulo fará intervenção em duas linhas de trem da Via Mobilidade",
+   "Site da Latam fica instável; empresa diz que voos seguem normais"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 516,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 501,
   "novos": 4,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
@@ -160,39 +160,39 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 56,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 73,
   "novos": 0,
   "exemplos": [
    "Opas alerta que El Niño pode causar surto de dengue nas Américas em 2027",
    "Esporotricose: doença que afeta gatos também pode contaminar humanos",
-   "Mpox segue em alta no DF e número de casos chega a 125"
+   "Chuvas acendem alerta e casos de leptospirose crescem 24% em Minas"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 26,
   "novos": 2,
   "exemplos": [
-   "Fiocruz investiga possível contaminação da água após queimadas no Tapajós",
-   "Anvisa aprova medicamento para hemofilia A com aplicação mensal",
-   "Norte concentra apenas 4% dos médicos especialistas do país, aponta CFM"
+   "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
+   "Mpox pode ser transmitida por aparelhos de academia, confirma especialista",
+   "Mpox: quais cuidados para evitar a doença no Natal e no Réveillon"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 27,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 28,
   "novos": 0,
   "exemplos": [
-   "Dementia fears fuel an $11B global market in unproven brain supplements",
-   "After months of conflict, CDC changes US measles death total",
-   "What families need to discuss about medical aid in dying"
+   "Breaking News FDA grants first approval to multicancer test for people 50 and older",
+   "Dr. Sanjay Gupta: A simple blood draw can check for cancer. But who should get one?",
+   "Dementia fears fuel an $11B global market in unproven brain supplements"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 38,
-  "novos": 2,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 43,
+  "novos": 1,
   "exemplos": [
    "After months of conflict, CDC changes US measles death total",
    "Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think",
@@ -200,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -210,8 +210,8 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 7,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 8,
   "novos": 0,
   "exemplos": [
    "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
@@ -220,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-15T16:47:38+00:00",
-  "lidos": 13,
+  "em": "2026-12-16T08:03:32+00:00",
+  "lidos": 23,
   "novos": 2,
   "exemplos": [
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "Reconhecida emergência em 18 cidades gaúchas afetadas por desastres",
-   "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)"
+   "Reconhecida emergência em cidade piauiense afetada pela seca",
+   "MIDR apresenta avanços em participação social, diversidade e proteção e defesa civil"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-15T16:47:38+00:00",
+  "em": "2026-12-16T08:03:32+00:00",
   "lidos": 20,
   "novos": 20,
   "exemplos": [
-   "Rombo no BRB ultrapassa R$ 30 bilhões e cresce com saída de clientes",
-   "Celina chega para nova reunião com ministro da Fazenda sobre futuro do BRB",
-   "Reunião sobre futuro do BRB termina sem anúncio de solução por Celina Leão"
+   "Nota Legal: veja como transformar notas fiscais em desconto em 2027",
+   "Moradores organizam mutirão para limpar praça em Águas Claras",
+   "Solidariedade transforma Natal de crianças na Cidade Estrutural"
   ]
  }
 }
