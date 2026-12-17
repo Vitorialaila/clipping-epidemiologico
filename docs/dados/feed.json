@@ -1,5 +1,25 @@
 [
  {
+  "t": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "Mpox"
+  ],
+  "p": 14.5,
+  "se": "2026-50",
+  "r": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde…",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
   "u": "https://www.metropoles.com/distrito-federal/numero-de-pessoas-infectadas-com-mpox-no-distrito-federal-salta-para-144",
   "d": "2026-12-17",
@@ -277,6 +297,114 @@
   "c": "alerta"
  },
  {
+  "t": "Casos de Mpox aumentam 1.100% no Ceará em pouco mais de um mês",
+  "u": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/casos-de-mpox-aumentam-1100-no-ceara-em-pouco-mais-de-um-mes-15343992.ghtml",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox",
+  "u": "https://www.cnnbrasil.com.br/saude/ministerio-da-saude-inicia-distribuicao-de-25-mil-novas-doses-contra-a-mpox/",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Brasil ultrapassa os 3 mil casos de Mpox; SP é o estado com maior número",
+  "u": "https://www.cnnbrasil.com.br/saude/brasil-ultrapassa-os-3-mil-casos-de-mpox-sp-e-o-estado-com-mais-casos/",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Chuva causa estragos em nove regiões do Distrito Federal",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556328-chuva-causa-estragos-em-nove-regioes-do-distrito-federal.html",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "alerta",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Redução dos casos de malária aproxima Brasil da meta de eliminação",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Malária"
+  ],
+  "p": 9.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Em um ano, SUS vacina mais de 2 milhões de gestantes contra o vírus sincicial respiratório (VSR)",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 8.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Regiões de Bauru e Marília confirmam 11 casos de esporotricose humana em 2026",
   "u": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/regioes-de-bauru-e-marilia-confirmam-11-casos-de-esporotricose-humana-em-2026-15342707.ghtml",
   "d": "2026-12-17",
@@ -319,6 +447,60 @@
   "df": "17 dez 2026",
   "f": "Defesa Civil",
   "fn": "Prefeitura de Cuiabá",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Em alta, Brasil registra mais de 2 mil casos graves de Covid em 8 semanas",
+  "u": "https://www.metropoles.com/saude/em-alta-brasil-registra-mais-de-2-mil-casos-graves-de-covid-em-8-semanas",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Anvisa detecta agrotóxicos irregulares em amostras de morango e maracujá",
+  "u": "https://www.cnnbrasil.com.br/saude/anvisa-detecta-agrotoxicos-irregulares-em-amostras-de-morango-e-maracuja/",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Intoxicações"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "quimico",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Com ápice do El Niño se aproximando, Defesa Civil reforça orientações após nove dias de alerta de calor intenso na Bahia",
+  "u": "http://www.ba.gov.br/comunicacao/noticias/2026-12/386617/com-apice-do-el-nino-se-aproximando-defesa-civil-reforca-orientacoes-apos",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "ba.gov.br",
   "e": "Brasil",
   "a": [
    "Saúde ambiental e clima"
@@ -381,6 +563,24 @@
   "se": "2026-50",
   "r": "",
   "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+  "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "monitoramento"
  },
