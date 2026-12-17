@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 40,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Strengthening health security and building resilience together: the Netherlands and WHO",
    "Bhutan certified malaria-free by WHO",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,17 +80,17 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 2366,
-  "novos": 0,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 2369,
+  "novos": 3,
   "exemplos": [
-   "Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns - United States, 2018-2024",
-   "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United St",
-   "Severe Pertussis - United States, 2016-2024"
+   "Erratum: Vol. 75, No. SS-2",
+   "Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site - California, Au",
+   "Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider - New York City, 2024"
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,19 +100,19 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 15,
-  "novos": 1,
+  "novos": 6,
   "exemplos": [
-   "Participar de uma pesquisa é escolha sua: Ministério da Saúde orienta quando o consentimento pode ser dispensado",
-   "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
-   "Ministério da Saúde lança plataforma que agiliza o acesso e a análise de dados do SUS"
+   "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organ",
+   "Prontuário eletrônico das UBS passa a encaminhar pedidos de consultas e exames diretamente ao atendimento especializado ",
+   "Presidente Lula confirma Alexandre Padilha no comando do Ministério da Saúde no próximo mandato"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "InfoGripe: SRAG por Covid-19 mantém crescimento no cenário nacional",
    "Nav. ed. pt Retrospectiva 2026 50",
@@ -120,23 +120,29 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
-   "Anvisa proíbe importação de insumos para canetas emagrecedoras",
-   "São Paulo confirma segunda morte por mpox em 2026"
+   "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+   "José Sarney está internado com pneumonia e insuficiência cardíaca",
+   "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde"
   ]
  },
  "ses-go": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Goiás promove seminário para fortalecer a assistência às pessoas vivendo com HIV",
+   "Ciatox Goiás celebra 40 anos de atuação na proteção da saúde da população",
+   "Extrato do Contrato n.º 126/2026 – SES/GO"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
    "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
@@ -144,38 +150,32 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 461,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 466,
   "novos": 5,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
    "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
-   "Itaipu alerta para nova elevação do Rio Paraná e risco de alagamentos em Foz do Iguaçu"
+   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 73,
-  "novos": 2,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 79,
+  "novos": 0,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
-   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
-   "Estado de São Paulo confirma segunda morte por mpox em 2026"
+   "Esporotricose: doença que afeta gatos também pode contaminar humanos",
+   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 26,
-  "novos": 0,
-  "exemplos": [
-   "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
-   "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
-   "Vacina contra Mpox não tem como estar em todos os postos, diz governo"
-  ]
+  "em": "2026-12-17T19:44:37+00:00",
+  "erro": "403 Client Error: Forbidden for url: https://www.cnnbrasil.com.br/saude/"
  },
  "cnn-saude": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 27,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 28,
   "novos": 0,
   "exemplos": [
    "Breaking News FDA grants first approval to multicancer test for people 50 and older",
@@ -184,17 +184,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 47,
-  "novos": 2,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 66,
+  "novos": 1,
   "exemplos": [
-   "After months of conflict, CDC changes US measles death total",
    "Anthrax-infected hippo meat kills 5 people in Kenya",
-   "How much snow? Another sad snow storm means more gross weather for much of the East"
+   "After months of conflict, CDC changes US measles death total",
+   "El Niño could make or break a snowy Northeast winter. What you should watch for"
   ]
  },
  "inmet": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -204,7 +204,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-17T14:25:43+00:00",
+  "em": "2026-12-17T19:44:37+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,17 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "lidos": 27,
-  "novos": 0,
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 30,
+  "novos": 1,
   "exemplos": [
    "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "Reconhecida emergência em 22 cidades afetadas por desastres"
+   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-17T14:25:43+00:00",
-  "erro": "504 Server Error: Gateway Time-out for url: https://www.correiobraziliense.com.br/cidades-df/"
+  "em": "2026-12-17T19:44:37+00:00",
+  "lidos": 22,
+  "novos": 22,
+  "exemplos": [
+   "STF detalha suspeitas sobre Ibaneis e Vorcaro; defesa nega",
+   "Entenda o acordo que mantém escala 6x1 no comércio do DF até janeiro",
+   "Aluguel social para mulheres vítimas de violência tem regras atualizadas"
+  ]
  }
 }
