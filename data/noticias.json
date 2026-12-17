@@ -1,5 +1,51 @@
 [
  {
+  "id": "2e5984ce500c3b",
+  "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
+  "url": "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-governo-do-brasil-nao-tem-prazo-para-novas-compras/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-17T07:16:48+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "d5e245080a14e1",
+  "titulo": "Vacina contra Mpox não tem como estar em todos os postos, diz governo",
+  "url": "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-nao-tem-como-estar-em-todos-os-postos-diz-governo/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-17T07:16:48+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · internacional"
+ },
+ {
   "id": "15a95f634a6d45",
   "titulo": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
@@ -16,6 +62,27 @@
   "pontuacao": 0.0,
   "agravos": [],
   "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "da5436fe657382",
+  "titulo": "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC",
+  "url": "https://africacdc.org/news-item/reponse-institutionnelle-aux-recentes-petitions-correspondances-anonymes-et-allegations-concernant-africa-cdc/",
+  "fonte_id": "africa-cdc",
+  "fonte": "Africa CDC | Notícias",
+  "sigla": "Africa CDC",
+  "idioma": "en",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "16 décembre 2026 I. INTRODUCTION Dans l’accomplissement de son mandat continental de santé publique, Africa CDC est guidé par les principes de transparence, de redevabilité, d’intégrité, de bonne gouvernance et de respect de l’État de droit. Ces principes fondent les responsabilités de l’institution envers l’Union africaine, ses États membres, son personnel, ses partenaires et les […] The post Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC appeared first on Africa CDC .",
+  "coletado_em": "2026-12-17T07:16:48+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Internacional",
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": ""
@@ -330,6 +397,29 @@
   "termos_evento": [],
   "categoria": "atencao",
   "motivo": "Saúde ambiental e clima · atinge · Brasil"
+ },
+ {
+  "id": "04a054ee5fc3fa",
+  "titulo": "Governo Federal combate incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública",
+  "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-combate-incendios-florestais-na-amazonia-com-recursos-do-fundo-nacional-de-seguranca-publica",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Governo Federal",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-16",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-17T07:16:48+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "997e484aebc691",

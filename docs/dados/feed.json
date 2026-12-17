@@ -1,5 +1,41 @@
 [
  {
+  "t": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
+  "u": "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-governo-do-brasil-nao-tem-prazo-para-novas-compras/",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Vacina contra Mpox não tem como estar em todos os postos, diz governo",
+  "u": "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-nao-tem-como-estar-em-todos-os-postos-diz-governo/",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Mpox"
+  ],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "DF tem semana de chuva e alerta para novos temporais até sábado",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554924-df-tem-semana-de-chuva-e-alerta-para-novos-temporais-ate-sabado.html",
   "d": "2026-12-16",
@@ -235,6 +271,24 @@
   "i": "clima",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Governo Federal combate incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública",
+  "u": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-combate-incendios-florestais-na-amazonia-com-recursos-do-fundo-nacional-de-seguranca-publica",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Governo Federal",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
