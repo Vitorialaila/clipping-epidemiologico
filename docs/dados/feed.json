@@ -57,6 +57,24 @@
   "c": "alerta"
  },
  {
+  "t": "São Paulo confirma segunda morte por mpox em 2026",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.0,
+  "se": "2026-50",
+  "r": "A Secretaria estadual da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox ocorrida neste ano. A vítima é um homem de 41 anos, morador da cidade de Mogi Guaçu e que tinha uma doença autoimune preexistente, sem histórico de viagem…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Exame descarta mpox em paciente que morreu em Guaíra, SP, diz Santa Casa",
   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/exame-descarta-mpox-em-paciente-que-morreu-em-guaira-sp-diz-santa-casa.ghtml",
   "d": "2026-12-16",
@@ -129,6 +147,96 @@
   "c": "monitoramento"
  },
  {
+  "t": "MS confirma 35 casos de mpox, e especialistas reforçam medidas de prevenção",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/ms2/video/ms-confirma-35-casos-de-mpox-e-especialistas-reforcam-medidas-de-prevencao-15341078.ghtml",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Piauí registra aumento de mais de 100% nos casos de Mpox em apenas 15 dias",
+  "u": "https://g1.globo.com/pi/piaui/videos-pitv-2-edicao/video/piaui-registra-aumento-de-mais-de-100-nos-casos-de-mpox-em-apenas-15-dias-15340857.ghtml",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Sergipe confirma seis casos de Mpox neste ano de 2026",
+  "u": "https://g1.globo.com/se/sergipe/videos-bom-dia-sergipe/video/sergipe-confirma-seis-casos-de-mpox-neste-ano-de-2026-15339145.ghtml",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Foco da dengue na Novacap: fiscalização flagra larvas do mosquito e notifica companhia",
+  "u": "https://g1.globo.com/df/distrito-federal/df1/video/foco-da-dengue-na-novacap-fiscalizacao-flagra-larvas-do-mosquito-e-notifica-companhia-15339422.ghtml",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)",
+  "u": "https://portal.inmet.gov.br/noticias/novo-ciclo-de-tempestades-atinge-áreas-da-região-sul-de-mato-grosso-do-sul-e-de-são-paulo-a-partir-de-sexta-feira-18",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
   "u": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood",
   "d": "2026-12-16",
@@ -177,6 +285,24 @@
   "se": "2026-50",
   "r": "",
   "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "O desastre de grandes proporções, em Juiz de Fora (MG), foi o resultado da união de diversos fatores, aponta estudo do Cemaden",
+  "u": "https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/o-desastre-de-grandes-proporcoes-em-juiz-de-fora-mg-foi-o-resultado-da-uniao-de-diversos-fatores-aponta-estudo-do-cemaden",
+  "d": "2026-12-16",
+  "df": "16 dez 2026",
+  "f": "Cemaden",
+  "fn": "Cemaden | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 5.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "desastre",
   "m": [],
   "c": "monitoramento"
  },
@@ -512,6 +638,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Juiz de Fora registra mais de 400 casos de Covid-19 em novembro",
+  "u": "https://g1.globo.com/mg/zona-da-mata/mg1-zona-da-mata/video/juiz-de-fora-registra-mais-de-400-casos-de-covid-19-em-novembro-15338043.ghtml",
+  "d": "2026-12-15",
+  "df": "15 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola",

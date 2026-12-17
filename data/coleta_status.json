@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 40,
-  "novos": 3,
+  "novos": 0,
   "exemplos": [
    "Strengthening health security and building resilience together: the Netherlands and WHO",
    "Bhutan certified malaria-free by WHO",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,9 +70,9 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
    "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 2366,
   "novos": 0,
   "exemplos": [
@@ -90,9 +90,9 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Institutional Response to Recent Petitions, Anonymous Correspondence and Allegations Concerning Africa CDC",
    "Ghana Joins the African Pooled Procurement Mechanism (APPM), Strengthening Continental Drive for Health Sovereignty",
@@ -100,31 +100,49 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 15,
+  "novos": 7,
+  "exemplos": [
+   "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
+   "Ministério da Saúde lança plataforma que agiliza o acesso e a análise de dados do SUS",
+   "Mais Médicos dobra número de profissionais em atuação no país entre 2022 e 2026"
+  ]
  },
  "fiocruz": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x76b6fb3a2180>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 10,
+  "novos": 10,
+  "exemplos": [
+   "Nav. ed. pt Retrospectiva 2026 50",
+   "Nav. ed. pt Retrospectiva 2026 Home",
+   "Retrospectiva 2026: confira mais 50 destaques pelos meses do ano"
+  ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 3,
   "exemplos": [
-   "Fachin recebe alta após noite em hospital e preside sessão do STF",
-   "Brasil chega a quase 3 mil casos de mpox em 2026",
-   "Farmácia Popular vai ofertar medicamentos manipulados pediátricos"
+   "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
+   "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+   "São Paulo confirma segunda morte por mpox em 2026"
   ]
  },
  "ses-go": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x76b6fb463140>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 10,
+  "novos": 10,
+  "exemplos": [
+   "Goiás promove seminário para fortalecer a assistência às pessoas vivendo com HIV",
+   "Ciatox Goiás celebra 40 anos de atuação na proteção da saúde da população",
+   "Extrato do Contrato n.º 126/2026 – SES/GO"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 0,
   "exemplos": [
    "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
    "Mulher preta é a que mais faz trabalho doméstico não remunerado",
@@ -132,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "lidos": 500,
-  "novos": 4,
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 497,
+  "novos": 5,
   "exemplos": [
    "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
    "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadua",
@@ -142,19 +160,19 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "lidos": 68,
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 74,
   "novos": 0,
   "exemplos": [
+   "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
    "Esporotricose: doença que afeta gatos também pode contaminar humanos",
-   "Estado de São Paulo confirma segunda morte por mpox em 2026",
-   "São Paulo confirma primeira morte por mpox em 2026. Vítima tinha 30 anos"
+   "Estado de São Paulo confirma segunda morte por mpox em 2026"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 26,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "SP confirma 2ª morte por Mpox do ano; estado já contabiliza 932 casos",
    "IA da Fiocruz antecipa surtos e pode virar exemplo para outros países",
@@ -162,8 +180,8 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "lidos": 28,
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 27,
   "novos": 0,
   "exemplos": [
    "Breaking News FDA grants first approval to multicancer test for people 50 and older",
@@ -172,8 +190,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "lidos": 42,
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 45,
   "novos": 0,
   "exemplos": [
    "After months of conflict, CDC changes US measles death total",
@@ -182,31 +200,43 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x76b6fd535af0>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
- },
- "cemaden": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
- },
- "defesa-civil-busca": {
-  "em": "2026-12-16T18:56:46+00:00",
-  "lidos": 23,
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 10,
   "novos": 1,
   "exemplos": [
+   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)",
+   "INMET inaugura Centro de Análise e Previsão do Tempo e amplia estrutura para atendimento à imprensa",
+   "INMET integra Comitê Gestor do Plano Nacional de Mulheres do Agro"
+  ]
+ },
+ "cemaden": {
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 8,
+  "novos": 1,
+  "exemplos": [
+   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
+   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
+   "5. Agrometeorologia e Incêndios Florestais"
+  ]
+ },
+ "defesa-civil-busca": {
+  "em": "2026-12-17T00:56:38+00:00",
+  "lidos": 27,
+  "novos": 0,
+  "exemplos": [
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "MIDR apresenta avanços em participação social, diversidade e proteção e defesa civil",
+   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Reconhecida emergência em 31 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-16T18:56:46+00:00",
+  "em": "2026-12-17T00:56:38+00:00",
   "lidos": 20,
-  "novos": 12,
+  "novos": 20,
   "exemplos": [
-   "Investigação liga negócios do BRB a suspeitas envolvendo Ibaneis Rocha",
-   "DF tem semana de chuva e alerta para novos temporais até sábado",
-   "Fiscalização contra transporte irregular é prorrogada até 8 de janeiro"
+   "Defesa de Ibaneis nega interferência no BRB e repudia suspeita de repasses ilícitos",
+   "Após briga com mulher, homem incendeia casa e fica com 90% do corpo queimado",
+   "Homem é preso por tentar matar outro a facadas no Itapoã"
   ]
  }
 }
