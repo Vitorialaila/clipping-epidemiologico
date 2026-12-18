@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 40,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Tokyo Forum advances country-led reforms towards universal health coverage",
    "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight again",
-   "WHO global assessment reveals stronger health information systems",
-   "Strengthening health security and building resilience together: the Netherlands and WHO"
+   "WHO global assessment reveals stronger health information systems"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,9 +30,9 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "2026: Diez acontecimientos que marcaron la salud en las Américas",
    "PAHO launches regional roadmap to strengthen action on air quality and health",
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,29 +100,17 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 15,
-  "novos": 3,
-  "exemplos": [
-   "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
-   "Ministério da Saúde disponibiliza painel de infraestrutura e saneamento em saúde indígena",
-   "Ministério da Saúde lança censo para mapear a mamografia e a linha de cuidado do câncer de mama no SUS"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "fiocruz": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 10,
-  "novos": 4,
-  "exemplos": [
-   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
-   "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
-   "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7f6688153f80>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
    "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
@@ -130,51 +118,45 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 10,
-  "novos": 10,
-  "exemplos": [
-   "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV",
-   "Escola de Saúde de Goiás supera metas e registra resultados expressivos em capacitação, pesquisa e desenvolvimento de pe",
-   "Comunicadores da Alegria chega à 14ª edição e leva jornalistas goianos aos corredores do HGG"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f66881636b0>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
    "Procon-RJ encontra irregularidades na venda de bacalhau",
-   "Pai e dois filhos morrem em desabamento de casa em São Paulo",
-   "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana"
+   "Pai e dois filhos morrem em desabamento de casa em São Paulo"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 480,
-  "novos": 3,
-  "exemplos": [
-   "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
-   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
-   "Fábrica clandestina de emagrecedores é fechada no Paraguai"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt-B"
  },
  "metropoles-busca": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20sarampo%20OR%20%22febre%20amarela%22%20OR%20%22raiva%20humana%22%20OR%20botulismo%20OR%20c%C3%B3lera%20OR%20mpox%20OR%20coqueluche%20OR%20difteria%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-18T21:57:55+00:00",
+  "lidos": 123,
+  "novos": 0,
+  "exemplos": [
+   "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
+   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
+   "Estado de São Paulo confirma segunda morte por mpox em 2026"
+  ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 25,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
+   "Vacina personalizada de mRNA contra câncer de bexiga avança em estudo",
    "De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox",
-   "Dr. Kalil: vida após o câncer requer cuidados físicos e emocionais",
-   "Canetas emagrecedoras: facetas do duelo de custo e benefício a longo prazo"
+   "Dr. Kalil: vida após o câncer requer cuidados físicos e emocionais"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -184,53 +166,41 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 67,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
-   "After months of conflict, CDC changes US measles death total",
-   "El Niño could make or break a snowy Northeast winter. What you should watch for"
+   "Confounded by privacy protections, RFK Jr. is setting up new vaccine monitoring system",
+   "Ethel Caterham, the world’s oldest person, dies at 117 as title passes to an American"
   ]
  },
  "inmet": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 9,
-  "novos": 1,
-  "exemplos": [
-   "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
-   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7f668827d5b0>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
  },
  "cemaden": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 8,
-  "novos": 0,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-12-18T21:57:55+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "defesa-civil-busca": {
-  "em": "2026-12-18T18:06:37+00:00",
-  "lidos": 40,
-  "novos": 6,
+  "em": "2026-12-18T21:57:55+00:00",
+  "lidos": 38,
+  "novos": 1,
   "exemplos": [
-   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
+   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Reconhecida emergência em 31 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-18T18:06:37+00:00",
+  "em": "2026-12-18T21:57:55+00:00",
   "lidos": 20,
-  "novos": 9,
+  "novos": 8,
   "exemplos": [
-   "Acordo prevê reestruturação do BRB e mantém banco 100% público",
-   "PF diz que Ibaneis tratou diretamente com Vorcaro sobre compra do Master",
-   "Vorcaro se apresenta como credor do BRB e pede para participar de conciliação"
+   "Vorcaro se apresenta como credor do BRB e pede para participar de conciliação",
+   "Quem é Léo Valverde, empresário suspeito de intermediar repasses a Ibaneis",
+   "Incêndio atinge apartamento no Guará II nesta sexta-feira (18/12)"
   ]
  }
 }
