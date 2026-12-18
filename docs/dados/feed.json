@@ -1,5 +1,26 @@
 [
  {
+  "t": "Vídeo: temporal atinge vários pontos da capital nesta sexta (18/12)",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556723-video-temporal-atinge-varios-pontos-da-capital-nesta-sexta-18-12.html",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "desastre",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
   "t": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
   "d": "2026-12-18",
@@ -16,6 +37,44 @@
   "i": "desastre",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Casos de Covid ganham força no Distrito Federal",
+  "u": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/casos-de-covid-ganham-forca-no-distrito-federal-15344734.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "DF",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
+  "t": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
+  "u": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-é-confirmada-em-áreas-da-bahia-e-de-minas-gerais",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
@@ -36,6 +95,79 @@
   "c": "atencao"
  },
  {
+  "t": "Defesa Civil alerta para possibilidade de chuvas fortes e tempestades em Poços de Caldas durante o fim de semana",
+  "u": "https://pocosdecaldas.mg.gov.br/noticias/defesa-civil-alerta-para-possibilidade-de-chuvas-fortes-e-tempestades-em-pocos-de-caldas-durante-o-fim-de-semana/",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Poços de Caldas",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de Ibatiba alerta para possibilidade de chuvas intensas, raios e vendavais nesta sexta-feira (18)",
+  "u": "https://www.ibatiba.es.gov.br/noticia/ler/3305/defesa-civil-de-ibatiba-alerta-para-possibilidade-de-chuvas-intensas-raios-e-vendavais-nesta-sexta-feira-18",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Verão com calor e temporais de fim de tarde em Santa Catarina",
+  "u": "https://defesacivil.sc.gov.br/verao-com-calor-e-temporais-de-fim-de-tarde-em-santa-catarina/",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil – SC",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-reforca-importancia-da-vacinacao-de-criancas-e-idosos",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño",
   "u": "https://defesacivil.sc.gov.br/verao-em-sc-deve-ter-chuva-proxima-da-media-mesmo-com-influencia-do-el-nino/",
   "d": "2026-12-18",
@@ -49,6 +181,148 @@
   "p": 7.5,
   "se": "2026-50",
   "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Goiás em alerta com mais de 126 mil casos de dengue",
+  "u": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/goias-em-alerta-com-mais-de-126-mil-casos-de-dengue-15345887.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE AVISO DE CHUVA INTENSA PARA ESTA SEXTA-FEIRA (18)",
+  "u": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-aviso-de-chuva-intensa-para-esta-sexta-feira-18-7483",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Duque de Caxias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Áudio: Com ápice do El Niño se aproximando, Defesa Civil reforça orientações após nove dias de alerta de calor intenso na Bahia",
+  "u": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386627/audio-com-apice-do-el-nino-se-aproximando-defesa-civil-reforca-orientacoes",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "ba.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Segurança » Defesa Civil » Ações de Prevenção ao El Niño",
+  "u": "https://www.indaiatuba.sp.gov.br/seguranca/defesa-civil/el-nino/",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Indaiatuba",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV",
+  "u": "https://goias.gov.br/saude/hdt-reforca-importancia-da-prevencao-diagnostico-precoce-e-tratamento-do-hiv/",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "SES-GO",
+  "fn": "SES-GO | Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 7.0,
+  "se": "2026-50",
+  "r": "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Fiocruz e Instituto Aegea desenvolvem sistema de alerta precoce para surtos de doenças diarreicas",
+  "u": "https://agencia.fiocruz.br/fiocruz-e-instituto-aegea-desenvolvem-sistema-de-alerta-precoce-para-surtos-de-doencas-diarreicas",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "Fiocruz e Instituto Aegea desenvolvem sistema de alerta precoce para surtos de doenças diarreicas",
+  "i": "alerta",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox",
+  "u": "https://www.cnnbrasil.com.br/saude/de-uma-espinha-a-um-mes-de-isolamento-o-relato-de-quem-ja-teve-mpox/",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Mpox"
+  ],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
+  "u": "https://agencia.fiocruz.br/pesquisa-de-campo-avalia-qualidade-de-agua-no-baixo-tapajos-apos-temporada-de-queimadas",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 4.5,
+  "se": "2026-50",
+  "r": "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
   "i": "clima",
   "m": [],
   "c": "monitoramento"
@@ -130,6 +404,24 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+  "u": "https://g1.globo.com/google/amp/saude/noticia/2026/12/17/a-corrida-por-vacina-de-mpox-em-meio-a-surto-de-casos-e-novas-mortes-nao-e-desespero-mas-preocupacao.ghtml",
+  "d": "2026-12-17",
+  "df": "17 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Número de casos confirmados de Mpox sobe para 25 no Piauí, afirma Sesapi",

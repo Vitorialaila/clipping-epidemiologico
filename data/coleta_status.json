@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,17 +30,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "2026: Diez acontecimientos que marcaron la salud en las Américas",
    "PAHO launches regional roadmap to strengthen action on air quality and health",
-   "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas",
-   "Latin American and Caribbean countries make progress on primary health care policies, but implementation gaps remain"
+   "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,43 +100,49 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Redução dos casos de malária aproxima Brasil da meta de eliminação",
-   "Em um ano, SUS vacina mais de 2 milhões de gestantes contra o vírus sincicial respiratório (VSR)",
-   "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia"
+   "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
+   "Ministério da Saúde disponibiliza painel de infraestrutura e saneamento em saúde indígena",
+   "Ministério da Saúde lança censo para mapear a mamografia e a linha de cuidado do câncer de mama no SUS"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Nav. ed. pt Retrospectiva 2026 50",
-   "Nav. ed. pt Retrospectiva 2026 Home",
-   "Retrospectiva 2026: confira mais 50 destaques pelos meses do ano"
+   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
+   "Pesquisa de campo avalia qualidade de água no Baixo Tapajós após temporada de queimadas",
+   "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
    "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
-   "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
-   "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta"
+   "Mpox: entenda sintomas, transmissão, vacinação e tratamento"
   ]
  },
  "ses-go": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 10,
+  "novos": 10,
+  "exemplos": [
+   "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV",
+   "Escola de Saúde de Goiás supera metas e registra resultados expressivos em capacitação, pesquisa e desenvolvimento de pe",
+   "Comunicadores da Alegria chega à 14ª edição e leva jornalistas goianos aos corredores do HGG"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 10,
-  "novos": 3,
+  "novos": 0,
   "exemplos": [
    "Procon-RJ encontra irregularidades na venda de bacalhau",
    "Pai e dois filhos morrem em desabamento de casa em São Paulo",
@@ -144,26 +150,32 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt-B"
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 480,
+  "novos": 3,
+  "exemplos": [
+   "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
+   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
+   "Fábrica clandestina de emagrecedores é fechada no Paraguai"
+  ]
  },
  "metropoles-busca": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt"
+  "em": "2026-12-18T18:06:37+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20sarampo%20OR%20%22febre%20amarela%22%20OR%20%22raiva%20humana%22%20OR%20botulismo%20OR%20c%C3%B3lera%20OR%20mpox%20OR%20coqueluche%20OR%20difteria%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 25,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
-   "Vai viajar? Saiba vacinas para conferir antes das férias de verão",
-   "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox",
-   "Brasil ultrapassa os 3 mil casos de Mpox; SP é o estado com maior número"
+   "De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox",
+   "Dr. Kalil: vida após o câncer requer cuidados físicos e emocionais",
+   "Canetas emagrecedoras: facetas do duelo de custo e benefício a longo prazo"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "lidos": 29,
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 28,
   "novos": 0,
   "exemplos": [
    "For the first time ever, a Florida chimp got a lifesaving pacemaker",
@@ -172,8 +184,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "lidos": 81,
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 67,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
@@ -182,17 +194,17 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "lidos": 10,
-  "novos": 0,
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 9,
+  "novos": 1,
   "exemplos": [
-   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)",
-   "INMET inaugura Centro de Análise e Previsão do Tempo e amplia estrutura para atendimento à imprensa",
-   "INMET integra Comitê Gestor do Plano Nacional de Mulheres do Agro"
+   "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
+   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
+   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)"
   ]
  },
  "cemaden": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -202,9 +214,9 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-18T12:40:59+00:00",
-  "lidos": 35,
-  "novos": 1,
+  "em": "2026-12-18T18:06:37+00:00",
+  "lidos": 40,
+  "novos": 6,
   "exemplos": [
    "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
@@ -212,13 +224,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-18T12:40:59+00:00",
+  "em": "2026-12-18T18:06:37+00:00",
   "lidos": 20,
-  "novos": 8,
+  "novos": 9,
   "exemplos": [
    "Acordo prevê reestruturação do BRB e mantém banco 100% público",
    "PF diz que Ibaneis tratou diretamente com Vorcaro sobre compra do Master",
-   "Procurando emprego? Agências oferecem vagas com salário de R$ 10 mil"
+   "Vorcaro se apresenta como credor do BRB e pede para participar de conciliação"
   ]
  }
 }
