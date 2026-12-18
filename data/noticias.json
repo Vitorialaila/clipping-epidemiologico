@@ -1,5 +1,30 @@
 [
  {
+  "id": "4d9d79b09fd9fa",
+  "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema Único de Saúde (SUS). Em 2025, no mesmo período, o número de óbitos chegou a 184. Os casos graves da doença também caíram de 21.068 em 2025 para 11.766 em 2026. Uma redução de 44,2%.",
+  "coletado_em": "2026-12-18T05:18:38+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Influenza e vírus respiratórios"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "obitos"
+  ],
+  "categoria": "atencao",
+  "motivo": "Influenza e vírus respiratórios (notificação semanal) · Mortes · Brasil"
+ },
+ {
   "id": "5024def99ecf6a",
   "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
@@ -1970,6 +1995,75 @@
   "se": "2026-50",
   "descricao": "",
   "coletado_em": "2026-12-17T23:37:41+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4ea2efd13c98cb",
+  "titulo": "PF prende Léo Valverde, suspeito de intermediar repasses a Ibaneis",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556498-pf-prende-leo-valverde-suspeito-de-intermediar-repasses-a-ibaneis.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-18T05:18:38+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d2069b13360f27",
+  "titulo": "Justiça condena empresa de ônibus por ofensa contra passageiro com deficiência",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556463-justica-condena-empresa-de-onibus-por-ofensa-contra-passageiro-com-deficiencia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-18T05:18:38+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ca24e7ca7d5603",
+  "titulo": "Foragido desde 2018, homem que matou ex e amigo dela em 2002 é preso em Goiás",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556451-foragido-desde-2018-homem-que-matou-ex-e-amigo-dela-em-2002-e-preso-em-goias.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-17",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-18T05:18:38+00:00",
   "municipios": [
    "Distrito Federal"
   ],

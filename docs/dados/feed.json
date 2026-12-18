@@ -1,5 +1,23 @@
 [
  {
+  "t": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "As mortes de bebês menores de seis meses associadas ao vírus sincicial respiratório (VSR) caiu 38,6% entre 2025 e 2026. De acordo com o Ministério da Saúde, até a semana epidemiológica 47 de 2026, o país registrou 113 mortes de bebês pelo vírus no Sistema…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
   "d": "2026-12-17",
@@ -20236,45 +20254,5 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
- },
- {
-  "t": "Communicable disease threats report, 12-18 September, week 38",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-12-18-september-week-38",
-  "d": "2026-09-18",
-  "df": "18 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Sarampo",
-   "Influenza por novo subtipo",
-   "Febres hemorrágicas virais"
-  ],
-  "p": 6.0,
-  "se": "2026-37",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 12-18 September, and includes updates on Ebola, malaria, botulism, avian influenza A(H9N2), influenza A(H5), respiratory virus epidemiology in the EU/.EEA, West Nile virus…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Communicable disease threats report, 12-18 September 2026, week 38",
-  "u": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-12-18-september-2026-week-38",
-  "d": "2026-09-18",
-  "df": "18 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Communicable Disease Threats Report",
-  "e": "Internacional",
-  "a": [
-   "Sarampo",
-   "Influenza por novo subtipo",
-   "Febres hemorrágicas virais"
-  ],
-  "p": 6.0,
-  "se": "2026-37",
-  "r": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 12-18 September, and includes updates on Ebola, malaria, botulism, avian influenza A(H9N2), influenza A(H5), respiratory virus epidemiology in the EU/.EEA, West Nile virus…",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
  }
 ]
