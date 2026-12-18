@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,9 +120,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
    "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
@@ -130,57 +130,39 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-18T05:18:38+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Goiás promove seminário para fortalecer a assistência às pessoas vivendo com HIV",
-   "Ciatox Goiás celebra 40 anos de atuação na proteção da saúde da população",
-   "Extrato do Contrato n.º 126/2026 – SES/GO"
-  ]
+  "em": "2026-12-18T12:40:59+00:00",
+  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Finep premia pesquisadores das empresas e da academia",
-   "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
-   "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje"
+   "Procon-RJ encontra irregularidades na venda de bacalhau",
+   "Pai e dois filhos morrem em desabamento de casa em São Paulo",
+   "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-18T05:18:38+00:00",
-  "lidos": 465,
-  "novos": 0,
-  "exemplos": [
-   "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
-   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
-   "Fábrica clandestina de emagrecedores é fechada no Paraguai"
-  ]
+  "em": "2026-12-18T12:40:59+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt-B"
  },
  "metropoles-busca": {
-  "em": "2026-12-18T05:18:38+00:00",
-  "lidos": 78,
-  "novos": 0,
-  "exemplos": [
-   "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
-   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
-   "Estado de São Paulo confirma segunda morte por mpox em 2026"
-  ]
+  "em": "2026-12-18T12:40:59+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20%22infec%C3%A7%C3%A3o%20hospitalar%22%20OR%20superbact%C3%A9ria%20OR%20KPC%20OR%20%22mortes%20de%20beb%C3%AAs%22%20OR%20%22morrem%20em%20hospital%22%20OR%20%22passaram%20mal%22%20when%3A7d&hl=pt"
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
+   "Vai viajar? Saiba vacinas para conferir antes das férias de verão",
    "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox",
-   "Brasil ultrapassa os 3 mil casos de Mpox; SP é o estado com maior número",
-   "Ceia de Natal de usuários de canetas emagrecedoras terá adaptação no prato"
+   "Brasil ultrapassa os 3 mil casos de Mpox; SP é o estado com maior número"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 29,
   "novos": 0,
   "exemplos": [
@@ -190,8 +172,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-18T05:18:38+00:00",
-  "lidos": 78,
+  "em": "2026-12-18T12:40:59+00:00",
+  "lidos": 81,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
@@ -200,7 +182,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -210,7 +192,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +202,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-18T05:18:38+00:00",
+  "em": "2026-12-18T12:40:59+00:00",
   "lidos": 35,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
    "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
-   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres"
+   "Reconhecida emergência em 31 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-18T05:18:38+00:00",
-  "lidos": 22,
-  "novos": 3,
+  "em": "2026-12-18T12:40:59+00:00",
+  "lidos": 20,
+  "novos": 8,
   "exemplos": [
-   "Fechado acordo para salvar o BRB",
-   "Vacina contra a mpox no DF: veja quem pode se imunizar no HUB",
-   "PF prende Léo Valverde, suspeito de intermediar repasses a Ibaneis"
+   "Acordo prevê reestruturação do BRB e mantém banco 100% público",
+   "PF diz que Ibaneis tratou diretamente com Vorcaro sobre compra do Master",
+   "Procurando emprego? Agências oferecem vagas com salário de R$ 10 mil"
   ]
  }
 }
