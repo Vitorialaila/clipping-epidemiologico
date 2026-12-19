@@ -1,8 +1,8 @@
 {
  "oms-don": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 30,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Nipah virus infection-India",
    "Mpox clade Ia, Germany",
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,29 +100,17 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 15,
-  "novos": 0,
-  "exemplos": [
-   "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
-   "Ministério da Saúde entrega 3 mil doses da vacina contra a mpox a São Paulo",
-   "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "fiocruz": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Fiocruz e Censipam Regional Manaus discutem parceria no fornecimento de dados sobre clima e ambiente",
-   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
-   "Pesquisadores da Fiocruz recebem Medalha do Mérito Oswaldo Cruz"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7fbfe46cd9d0>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Rio alerta para mudança na circulação do vírus da Influenza A",
    "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
@@ -130,57 +118,45 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "HEJ completa 31 anos com ampliação da assistência, novos serviços e investimentos na modernização da unidade",
-   "Residente do Heapa conquista 1º lugar em seleção da USP",
-   "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7fbfe46f4170>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
-   "Procon-RJ encontra irregularidades na venda de bacalhau",
-   "Pai e dois filhos morrem em desabamento de casa em São Paulo"
+   "Brasil adere à Carta Internacional de Dados Abertos",
+   "Inmet emite alerta laranja para tempestades em quatro estados",
+   "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 483,
-  "novos": 0,
-  "exemplos": [
-   "Amapá registra caso suspeito de Mpox em 2026",
-   "Alerta para casos suspeitos de Mpox: Sesapi reforça importância de isolamento de pessoas",
-   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20sarampo%20OR%20%22febre%20amarela%22%20OR%20%22raiva%20humana%22%20OR%20botulismo%20OR%20c%C3%B3lera%20OR%20mpox%20OR%20coqueluche%20OR%20difteria%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "metropoles-busca": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 92,
-  "novos": 0,
+  "em": "2026-12-19T17:38:16+00:00",
+  "lidos": 102,
+  "novos": 1,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
    "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
-   "Estado de São Paulo confirma segunda morte por mpox em 2026"
+   "Mpox: com 64% dos casos em SP, capital terá prioridade em lote de vacinas"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 25,
+  "em": "2026-12-19T17:38:16+00:00",
+  "lidos": 26,
   "novos": 0,
   "exemplos": [
+   "O que faz uma carícia despertar prazer ou desconforto? A resposta está no cérebro",
    "Escorpiões no calor: como evitar e o que fazer em caso de picada",
-   "Sexualidade após câncer: Dr. Kalil explica a importância de se redescobrir",
-   "Festas de fim de ano podem intensificar sentimentos de tristeza"
+   "Sexualidade após câncer: Dr. Kalil explica a importância de se redescobrir"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -190,38 +166,26 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 61,
+  "em": "2026-12-19T17:38:16+00:00",
+  "lidos": 57,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
    "El Niño could make or break a snowy Northeast winter. What you should watch for",
-   "Confounded by privacy protections, RFK Jr. is setting up new vaccine monitoring system"
+   "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders"
   ]
  },
  "inmet": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 9,
-  "novos": 0,
-  "exemplos": [
-   "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
-   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7fbfe46b5160>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
  },
  "cemaden": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 8,
-  "novos": 0,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-12-19T17:38:16+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "defesa-civil-busca": {
-  "em": "2026-12-19T13:14:20+00:00",
-  "lidos": 40,
+  "em": "2026-12-19T17:38:16+00:00",
+  "lidos": 38,
   "novos": 0,
   "exemplos": [
    "Previsão de tempestade deixa Rio Grande do Sul em alerta neste domingo (13)",
@@ -230,13 +194,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-19T13:14:20+00:00",
+  "em": "2026-12-19T17:38:16+00:00",
   "lidos": 20,
-  "novos": 4,
+  "novos": 6,
   "exemplos": [
-   "Ministro Luiz Fux homologa acordo com GDF e União para salvar o BRB",
-   "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB em acordo",
-   "Uma relíquia da visita do papa ao alcance do público em Brazlândia"
+   "Reestruturação do BRB exigirá transferência de passivo de R$ 24 bilhões",
+   "Uma relíquia da visita do papa ao alcance do público em Brazlândia",
+   "Manifestação do MLB denuncia alta dos preços dos alimentos"
   ]
  }
 }

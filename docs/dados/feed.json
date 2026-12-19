@@ -19,6 +19,63 @@
   "c": "alerta"
  },
  {
+  "t": "Inmet emite alerta laranja para tempestades em quatro estados",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima",
+   "Emergências e desastres"
+  ],
+  "p": 12.5,
+  "se": "2026-50",
+  "r": "O Instituto Nacional de Meteorologia (Inmet) colocou, neste sábado (19), quatro estados em alerta laranja para tempestades: Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul. O aviso, válido até as 23h59, representa o grau intermediário entre…",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Distrito Federal recebe 500 doses de vacina contra mpox",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557256-distrito-federal-recebe-500-doses-de-vacina-contra-mpox.html",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "OMS recomenda não fazer sexo com novos parceiros durante surtos de mpox",
+  "u": "https://www.metropoles.com/saude/oms-recomenda-nao-fazer-sexo-com-novos-parceiros-durante-surtos-de-mpox",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Rio alerta para mudança na circulação do vírus da Influenza A",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
   "d": "2026-12-19",
