@@ -1,5 +1,43 @@
 [
  {
+  "t": "Nipah virus infection-India",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Nipah",
+   "Encefalites virais"
+  ],
+  "p": 15.0,
+  "se": "2026-50",
+  "r": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Rio alerta para mudança na circulação do vírus da Influenza A",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "Imunização"
+  ],
+  "p": 11.5,
+  "se": "2026-50",
+  "r": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Yellow fever - WHO African Region",
   "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
   "d": "2026-12-18",

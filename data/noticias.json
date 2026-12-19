@@ -1,5 +1,153 @@
 [
  {
+  "id": "98af45b8bb4910",
+  "titulo": "Nipah virus infection-India",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+  "fonte_id": "oms-don",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in Jagtial and Karimnagar districts, Telangana State. All seven cases were adults and predominantly presented with neurological symptoms. Preliminary investigations suggest a potential common exposure through consumption of locally produced palm wine; the source of infection remains under investigation. National and state health authorities have initiated outbreak investigation, contact tracing, enhanced surveillance, laboratory testing, infection prevention and control measures, and community risk communication. Since 2018, India has reported NiV outbreaks in Kerala and West Bengal States. The most recent outbreak preceding the current event was reported in Kerala State in June 2026. For some people, Nipah virus infection may be asymptomatic. However, most people develop a fever, and symptoms involving the brain and/or the lungs. Severe disease is particularly associated with people presenting with neurological symptoms, with progression to brain swelling (encephalitis) and, frequently, death. Prevention of NiV infection relies on reducing exposure to infected animals and potentially contaminated foods, preventing transmission between people, early detection, and…",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [],
+  "pontuacao": 15.0,
+  "agravos": [
+   "Nipah",
+   "Encefalites virais"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "international health regulations",
+   "outbreak",
+   "deaths",
+   "investigation"
+  ],
+  "categoria": "alerta",
+  "motivo": "comunicado oficial de alerta · Nipah (notificação imediata) · internacional"
+ },
+ {
+  "id": "4ef4b32744a7dc",
+  "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas pelo Laboratório Central de Saúde Pública Noel Nutels (Lacen-RJ).",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Influenza e vírus respiratórios",
+   "Imunização"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para",
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Influenza e vírus respiratórios (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "10458bc3984393",
+  "titulo": "Uma relíquia da visita do papa ao alcance do público em Brazlândia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556876-uma-reliquia-da-visita-do-papa-ao-alcance-do-publico-em-brazlandia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "48e5f06571249e",
+  "titulo": "\"Quem vai pagar isso somos nós\", afirma Múcio Botelho sobre BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556896-quem-vai-pagar-isso-somos-nos-afirma-mucio-botelho-sobre-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b2c0904a68ba2a",
+  "titulo": "Reestruturação do BRB exigirá transferência de passivo de R$ 24 bilhões",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556989-reestruturacao-do-brb-exigira-transferencia-de-passivo-de-rs-24-bilhoes.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "45e0eabb17dca8",
+  "titulo": "Eleitos pelo DF são diplomados em solenidade",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557119-eleitos-pelo-df-sao-diplomados-em-solenidade.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T13:14:20+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "dd8322ecce24af",
   "titulo": "Yellow fever - WHO African Region",
   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
