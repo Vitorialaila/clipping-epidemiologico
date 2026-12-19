@@ -21,6 +21,24 @@
   "c": "alerta"
  },
  {
+  "t": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.0,
+  "se": "2026-50",
+  "r": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
   "d": "2026-12-18",
@@ -37,6 +55,24 @@
   "i": "desastre",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Mortes por sarampo nos EUA sobem para 22 em 2026; país enfrenta pior surto em 35 anos",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/18/mortes-por-sarampo-nos-eua-sobem-para-22-em-2026-pais-enfrenta-pior-surto-em-35-anos.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Américas",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 11.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Casos de Covid ganham força no Distrito Federal",
@@ -59,6 +95,25 @@
   "c": "alerta"
  },
  {
+  "t": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-50",
+  "r": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 estão em alta em todo o país. Também foi registrado um leve crescimento dos casos de SRAG por influenza A, impulsionado pelo crescimento das hospitalizações pela doença no Rio de Janeiro. Os…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
   "u": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-é-confirmada-em-áreas-da-bahia-e-de-minas-gerais",
   "d": "2026-12-18",
@@ -73,6 +128,24 @@
   "se": "2026-50",
   "r": "",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ministério da Saúde entrega 3 mil doses da vacina contra a mpox a São Paulo",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-entrega-3-mil-doses-da-vacina-contra-a-mpox-a-sao-paulo",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.0,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "monitoramento"
  },
@@ -129,6 +202,78 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Amapá registra caso suspeito de Mpox em 2026",
+  "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/18/amapa-registra-1o-caso-suspeito-de-mpox-em-2026.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "MS vai receber 350 doses de vacina contra mpox após registrar 45 casos e 17 internações",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/18/ms-vai-receber-350-doses-de-vacina-contra-mpox-apos-registrar-45-casos-e-17-internacoes.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Três casos de Mpox são confirmados em cidade no interior de SP; um paciente está internado",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/18/tres-casos-de-mpox-sao-confirmados-em-cidade-no-interior-de-sp-um-paciente-esta-internado.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Maranhão registra 56 casos de mpox em 2026",
+  "u": "https://g1.globo.com/ma/maranhao/videos-jmtv-2-edicao/video/maranhao-registra-56-casos-de-mpox-em-2026-15347366.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Verão com calor e temporais de fim de tarde em Santa Catarina",
@@ -264,6 +409,42 @@
   "df": "18 dez 2026",
   "f": "Defesa Civil",
   "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Dengue em Goiás: mais de 120 mil casos e 100 mortes da doença são registrados no estado",
+  "u": "https://g1.globo.com/go/goias/noticia/2026/12/18/dengue-em-goias-mais-de-120-mil-casos-e-100-mortes-da-doenca-sao-registrados-no-estado.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil realiza panfletagem sobre o El Niño em feira livre",
+  "u": "https://www.aracaju.se.gov.br/noticias/121102/defesa-civil-realiza-panfletagem-sobre-o-el-nino-em-feira-livre",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Aracaju",
   "e": "Brasil",
   "a": [
    "Saúde ambiental e clima"
