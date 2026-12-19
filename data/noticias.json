@@ -29,6 +29,33 @@
   "motivo": "comunicado oficial de alerta · Nipah (notificação imediata) · internacional"
  },
  {
+  "id": "3fceb1e0cb93ae",
+  "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035.",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 14.0,
+  "agravos": [
+   "Malária"
+  ],
+  "escopo": "DF",
+  "termos_evento": [
+   "tendencia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Malária (notificação semanal) · sem ocorrência relatada no título · DF e RIDE"
+ },
+ {
   "id": "2d804ab295d810",
   "titulo": "Inmet emite alerta laranja para tempestades em quatro estados",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
@@ -131,6 +158,52 @@
   ],
   "categoria": "monitoramento",
   "motivo": "Influenza e vírus respiratórios (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "479cc2ffb8ad5f",
+  "titulo": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
+  "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/mpox-doenca-confirmada-na-regiao-e-transmitida-pelo-contato-proximo.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirmada · Brasil"
+ },
+ {
+  "id": "c0191d3e7e5e12",
+  "titulo": "Casos de Síndrome Respiratória Aguda Grave avançam no Maranhão, aponta Fiocruz",
+  "url": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/casos-de-sindrome-respiratoria-aguda-grave-avancam-no-maranhao-aponta-fiocruz-15348496.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Influenza e vírus respiratórios"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Influenza e vírus respiratórios (notificação semanal) · avançam · Brasil"
  },
  {
   "id": "10458bc3984393",
@@ -392,6 +465,188 @@
   "se": "2026-50",
   "descricao": "",
   "coletado_em": "2026-12-19T17:38:16+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "009f09746297b7",
+  "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias. O Corpo de Bombeiros informou que foi acionado pouco depois das 12h para atender à ocorrência, que foi nas proximidades da Praia do Diabo, no Arpoador.",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3c5c234f77e2f6",
+  "titulo": "Vídeo: Mulher é presa após ameaçar segurança em agência bancária",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557331-video-mulher-e-presa-apos-ameacar-seguranca-com-agencia-bancaria-no-recanto-das-emas-com-faca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "8efabe27fcc670",
+  "titulo": "Técnicos de enfermagem acusados de mortes de pacientes na UTI vão a júri",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557326-tecnicos-de-enfermagem-acusados-de-mortes-de-pacientes-na-uti-vao-a-juri.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "593eb57430f9c2",
+  "titulo": "Prédio em construção no SIA pega fogo próximo à Feira dos Importados",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557316-predio-em-construcao-no-sia-pega-fogo-proximo-a-feira-dos-importados.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "a4b141b108c6a0",
+  "titulo": "Homem é preso em flagrante por tentativo de feminicídio",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557312-homem-e-preso-em-flagrante-por-tentativo-de-feminicidio.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "94cdd93cb31093",
+  "titulo": "Ex-ministro do TCU preso por ameaça \"se mostrou autoritário\" na delegacia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557308-ex-ministro-do-tcu-preso-por-ameaca-se-mostrou-autoritario-na-delegacia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f73785f3d5bdb8",
+  "titulo": "Morre dona Dolores Cardoso Pozzebom, aos 91 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557310-morre-dona-dolores-cardoso-pozzebom-aos-91-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e589628f3792ab",
+  "titulo": "PMDF desarticula cultivo de maconha em estufas indoor no Sol Nascente",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557307-pmdf-desarticula-cultivo-de-maconha-em-estufas-indoor-no-sol-nascente.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
   "municipios": [
    "Distrito Federal"
   ],
@@ -855,6 +1110,29 @@
   "motivo": "Mpox (notificação imediata) · 56 casos · Brasil"
  },
  {
+  "id": "fc9679eb84984c",
+  "titulo": "SP confirma duas mortes por Mpox; Baixada Santista registra casos da doença",
+  "url": "https://g1.globo.com/sp/santos-regiao/videos-bom-dia-regiao/video/sp-confirma-duas-mortes-por-mpox-baixada-santista-registra-casos-da-doenca-15345308.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
   "id": "03fbfed6f14938",
   "titulo": "Verão com calor e temporais de fim de tarde em Santa Catarina",
   "url": "https://defesacivil.sc.gov.br/verao-com-calor-e-temporais-de-fim-de-tarde-em-santa-catarina/",
@@ -1084,6 +1362,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "722c34931ca355",
+  "titulo": "MIDR reforça apoio federal a municípios atingidos por chuvas intensas",
+  "url": "https://www.gov.br/mdr/pt-br/noticias/midr-reforca-apoio-federal-a-municipios-atingidos-por-chuvas-intensas",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Governo Federal",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Saúde ambiental e clima · atingidos · Brasil"
  },
  {
   "id": "2cf8d61ace7090",

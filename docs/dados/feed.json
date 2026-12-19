@@ -19,6 +19,26 @@
   "c": "alerta"
  },
  {
+  "t": "Brasil deve registrar menor número de casos de malária em 48 anos",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "Malária"
+  ],
+  "p": 14.0,
+  "se": "2026-50",
+  "r": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de…",
+  "i": "mosquito",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Inmet emite alerta laranja para tempestades em quatro estados",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
   "d": "2026-12-19",
@@ -93,6 +113,42 @@
   "i": "respiratorio",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/mpox-doenca-confirmada-na-regiao-e-transmitida-pelo-contato-proximo.ghtml",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de Síndrome Respiratória Aguda Grave avançam no Maranhão, aponta Fiocruz",
+  "u": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/casos-de-sindrome-respiratoria-aguda-grave-avancam-no-maranhao-aponta-fiocruz-15348496.ghtml",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Yellow fever - WHO African Region",
@@ -428,6 +484,24 @@
   "c": "alerta"
  },
  {
+  "t": "SP confirma duas mortes por Mpox; Baixada Santista registra casos da doença",
+  "u": "https://g1.globo.com/sp/santos-regiao/videos-bom-dia-regiao/video/sp-confirma-duas-mortes-por-mpox-baixada-santista-registra-casos-da-doenca-15345308.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Verão com calor e temporais de fim de tarde em Santa Catarina",
   "u": "https://defesacivil.sc.gov.br/verao-com-calor-e-temporais-de-fim-de-tarde-em-santa-catarina/",
   "d": "2026-12-18",
@@ -607,6 +681,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "MIDR reforça apoio federal a municípios atingidos por chuvas intensas",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/midr-reforca-apoio-federal-a-municipios-atingidos-por-chuvas-intensas",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Governo Federal",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV",
