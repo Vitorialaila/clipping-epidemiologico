@@ -1,5 +1,90 @@
 [
  {
+  "id": "dd8322ecce24af",
+  "titulo": "Yellow fever - WHO African Region",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+  "fonte_id": "oms-don",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across 10 countries: Burkina Faso, Cameroon, the Central African Republic, Côte d’Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan and Togo. Several affected areas are located near international borders. Population movements, exposure to infected mosquitoes during occupational and outdoor activities, and gaps in population immunity may increase the risk of further transmission and geographical spread. Affected countries, with support from WHO and partners, are implementing response measures, including enhanced surveillance and case investigation, laboratory testing, active case finding, risk communication and community engagement, cross-border collaboration and information sharing, and vaccination activities in affected and at-risk areas. Yellow fever transmission continues across the WHO African Region in 2026, with notable activity in West Africa, particularly Burkina Faso, Côte d’Ivoire and Ghana, as well as an outbreak in Central Equatoria State, South Sudan. Several affected areas are located near international borders, where population movements and gaps in vaccination coverage may increase the risk of further spread. Epidemiological links between outbreaks in different…",
+  "coletado_em": "2026-12-19T06:17:57+00:00",
+  "municipios": [],
+  "pontuacao": 15.0,
+  "agravos": [
+   "Febre amarela",
+   "Imunização"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "outbreaks",
+   "confirmed cases",
+   "deaths",
+   "surveillance"
+  ],
+  "categoria": "alerta",
+  "motivo": "comunicado oficial de alerta · Febre amarela (notificação imediata) · internacional"
+ },
+ {
+  "id": "600341420a7df4",
+  "titulo": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+  "fonte_id": "oms-don",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected provinces, while insecurity continues to hamper response activities in parts of the outbreak-affected areas. As of 15 December 2026, a total of 13 392 confirmed cases, including 6710 deaths (crude case fatality ratio: 50.1%) and 3782 recoveries, had been reported across 69 health zones and 249 health areas in eight provinces. Ituri remains the most affected province, accounting for approximately 64.5% of cumulative confirmed cases nationally. Nord-Kivu has reported a case fatality ratio of 57.1%, above the national average. On 7 December 2026, Nigeria declared the end of its imported BVD outbreak after 42 consecutive days without a new confirmed case. Kenya started its 42 days countdown on 12 November and will be declared free of Ebola on 23 December 2026 if no new case is recorded during that period. Since the publication of the previous Disease Outbreak News on 4 December 2026, the Democratic Republic of the Congo has reported an additional 842 confirmed cases and 501 deaths due to BVD. As of 15 December, the cumulative number of confirmed cases had reached 13 392, including 6710 deaths and 3782 recoveries, corresponding to a crude case fatality ratio of 50.1%. A total of 1135…",
+  "coletado_em": "2026-12-19T06:17:57+00:00",
+  "municipios": [],
+  "pontuacao": 14.5,
+  "agravos": [
+   "Doença pelo vírus Ebola"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "disease outbreak news",
+   "confirmed cases",
+   "deaths",
+   "surveillance"
+  ],
+  "categoria": "alerta",
+  "motivo": "comunicado oficial de alerta · Doença pelo vírus Ebola (notificação imediata) · internacional"
+ },
+ {
+  "id": "87547e810d2337",
+  "titulo": "Mpox clade Ia, Germany",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+  "fonte_id": "oms-don",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five cases were very closely related and contained genetic markers consistent with prior human-to-human transmission. Epidemiological and genomic findings suggest a common exposure context. Mpox is a viral illness that can cause a painful rash, enlarged lymph nodes, fever, aches and fatigue. Historically, mpox was predominantly associated with zoonotic transmission in tropical rainforest regions of Central, East and West Africa, with occasional cases exported to other regions. Since May 2022, sustained human-to-human spread has been documented in multiple regions, primarily through sexual contact. This represents the first detection of mpox clade Ia in Germany and the third in Europe. It is the first documented outbreak of clade Ia mpox outside Africa involving community transmission, and the first mpox outbreak in Europe likely transmitted through heterosexual contact. As of 16 December 2026, no further suspected cases had been identified, and no secondary cases had been reported among identified close contacts. However, additional infections cannot be ruled out, and the source of transmission remain uncertain. WHO assesses the…",
+  "coletado_em": "2026-12-19T06:17:57+00:00",
+  "municipios": [],
+  "pontuacao": 14.0,
+  "agravos": [
+   "Mpox",
+   "Emergências e desastres",
+   "Saúde Única: zoonoses e eventos em animais"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "outbreak",
+   "local transmission"
+  ],
+  "categoria": "alerta",
+  "motivo": "comunicado oficial de alerta · Mpox (notificação imediata) · internacional"
+ },
+ {
   "id": "e9da395bf1c175",
   "titulo": "Vídeo: temporal atinge vários pontos da capital nesta sexta (18/12)",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556723-video-temporal-atinge-varios-pontos-da-capital-nesta-sexta-18-12.html",

@@ -1,5 +1,62 @@
 [
  {
+  "t": "Yellow fever - WHO African Region",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Febre amarela",
+   "Imunização"
+  ],
+  "p": 15.0,
+  "se": "2026-50",
+  "r": "Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had…",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 14.5,
+  "se": "2026-50",
+  "r": "Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox clade Ia, Germany",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Mpox",
+   "Emergências e desastres",
+   "Saúde Única: zoonoses e eventos em animais"
+  ],
+  "p": 14.0,
+  "se": "2026-50",
+  "r": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany…",
+  "i": "animal",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Vídeo: temporal atinge vários pontos da capital nesta sexta (18/12)",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556723-video-temporal-atinge-varios-pontos-da-capital-nesta-sexta-18-12.html",
   "d": "2026-12-18",
@@ -4384,24 +4441,6 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
- },
- {
-  "t": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
-  "d": "2026-12-04",
-  "df": "04 dez 2026",
-  "f": "OMS",
-  "fn": "OMS | Disease Outbreak News",
-  "e": "Internacional",
-  "a": [
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 14.5,
-  "se": "2026-48",
-  "r": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and…",
-  "i": "virus",
-  "m": [],
-  "c": "alerta"
  },
  {
   "t": "Vacinas contra covid, sarampo e outras estarão disponíveis sábado (5/11)",
@@ -15129,25 +15168,6 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
- },
- {
-  "t": "Yellow fever - WHO African Region",
-  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
-  "d": "2026-11-06",
-  "df": "06 nov 2026",
-  "f": "OMS",
-  "fn": "OMS | Disease Outbreak News",
-  "e": "Internacional",
-  "a": [
-   "Febre amarela",
-   "Imunização"
-  ],
-  "p": 15.0,
-  "se": "2026-44",
-  "r": "Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region…",
-  "i": "mosquito",
-  "m": [],
-  "c": "alerta"
  },
  {
   "t": "São Paulo confirma 67 casos de mpox em um mês",
