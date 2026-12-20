@@ -104,6 +104,56 @@
   "motivo": "Mpox (notificação imediata) · 15 casos · Brasil"
  },
  {
+  "id": "210d9e23c53171",
+  "titulo": "China confirms first MERS cases since 2015, with one death",
+  "url": "https://edition.cnn.com/2026/12/20/health/mers-china-initial-death",
+  "fonte_id": "cnn-saude",
+  "fonte": "CNN | Health",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [],
+  "pontuacao": 2.0,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "death"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · estudo, orientação ou relato retrospectivo · internacional"
+ },
+ {
+  "id": "d00d252e11464f",
+  "titulo": "China confirms first MERS cases since 2015, with one death",
+  "url": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [],
+  "pontuacao": 2.0,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "death"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · estudo, orientação ou relato retrospectivo · internacional"
+ },
+ {
   "id": "c258e46098afa4",
   "titulo": "Quando o Natal vira atração no DF",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556823-quando-o-natal-vira-atracao-no-df.html",
@@ -277,6 +327,75 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-20T20:03:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "60f45f1d750820",
+  "titulo": "Quem é o criminoso que roubou arma e atirou em agente dentro de hospital",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557549-quem-e-o-criminoso-que-roubou-arma-e-atirou-em-agente-dentro-de-hospital.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3c8a8e2c7d454c",
+  "titulo": "Suspeito de tráfico é morto em hospital após tomar arma de agente",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557530-preso-toma-arma-e-atira-contra-agente-no-hospital-do-paranoa-policial-reage-e-o-mata.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "5837f2b98ab4ae",
+  "titulo": "MC Poze cancela show em Ceilândia, e produtora calcula R$ 400 mil em prejuízo",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557512-mc-poze-cancela-show-em-ceilandia-e-produtora-calcula-rs-400-mil-em-prejuizo.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T23:32:12+00:00",
   "municipios": [
    "Distrito Federal"
   ],
