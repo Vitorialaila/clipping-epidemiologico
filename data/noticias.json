@@ -1,5 +1,51 @@
 [
  {
+  "id": "c258e46098afa4",
+  "titulo": "Quando o Natal vira atração no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556823-quando-o-natal-vira-atracao-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T04:56:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "37e402b9fac85e",
+  "titulo": "E lá se vai o último livreiro: o adeus a Ivan Presença",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557300-e-la-se-vai-o-ultimo-livreiro-o-adeus-a-ivan-presenca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T04:56:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "98af45b8bb4910",
   "titulo": "Nipah virus infection-India",
   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
@@ -183,6 +229,31 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil"
+ },
+ {
+  "id": "22e93f5446994e",
+  "titulo": "Maranhão recebe 500 doses da vacina contra a mpox em meio à alta de casos",
+  "url": "https://g1.globo.com/ma/maranhao/videos-jmtv-2-edicao/video/maranhao-recebe-500-doses-da-vacina-contra-a-mpox-em-meio-a-alta-de-casos-15349526.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-20T04:56:52+00:00",
+  "municipios": [],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alta de casos"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · alta de casos · Brasil"
  },
  {
   "id": "479cc2ffb8ad5f",
@@ -741,6 +812,52 @@
   "se": "2026-50",
   "descricao": "",
   "coletado_em": "2026-12-19T23:53:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "da05f5d34cb474",
+  "titulo": "Revitalização leva arte e novas cores a parada de ônibus na Asa Norte",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557382-revitalizacao-leva-arte-e-novas-cores-a-parada-de-onibus-na-asa-norte.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-20T04:56:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "16ab74024b4435",
+  "titulo": "Celina Leão comemora assinatura de socorro ao BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557361-celina-leao-comemora-assinatura-de-socorro-ao-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-20T04:56:52+00:00",
   "municipios": [
    "Distrito Federal"
   ],
