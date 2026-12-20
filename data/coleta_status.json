@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,37 +90,19 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC",
-   "Institutional Response to Recent Petitions, Anonymous Correspondence and Allegations Concerning Africa CDC",
-   "Ghana Joins the African Pooled Procurement Mechanism (APPM), Strengthening Continental Drive for Health Sovereignty"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
  },
  "ms-noticias": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 15,
-  "novos": 0,
-  "exemplos": [
-   "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
-   "Ministério da Saúde entrega 3 mil doses da vacina contra a mpox a São Paulo",
-   "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "fiocruz": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Fiocruz e Censipam Regional Manaus discutem parceria no fornecimento de dados sobre clima e ambiente",
-   "Fiocruz lança Rede de Pesquisa em Saúde do Rio Doce com participação da sociedade",
-   "Pesquisadores da Fiocruz recebem Medalha do Mérito Oswaldo Cruz"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7fe7c4fe8d70>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,17 +112,11 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "HEJ completa 31 anos com ampliação da assistência, novos serviços e investimentos na modernização da unidade",
-   "Residente do Heapa conquista 1º lugar em seleção da USP",
-   "HDT reforça importância da prevenção, diagnóstico precoce e tratamento do HIV"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7fe7c5b43bc0>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -150,9 +126,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 479,
-  "novos": 2,
+  "em": "2026-12-20T16:08:23+00:00",
+  "lidos": 486,
+  "novos": 0,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
    "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
@@ -160,8 +136,8 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 99,
+  "em": "2026-12-20T16:08:23+00:00",
+  "lidos": 95,
   "novos": 0,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
@@ -170,17 +146,17 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
+   "Robô ortopédico que permite cirurgias com próteses de diferentes fabricantes chega ao Brasil",
    "Otite, conjuntivite e micose: conheça as infecções típicas do verão",
-   "Vida após o câncer: Dr. Kalil aborda luto, saúde mental e retorno à rotina",
-   "Fogos de artifício: as lesões mais comuns e os primeiros socorros"
+   "Vida após o câncer: Dr. Kalil aborda luto, saúde mental e retorno à rotina"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -190,47 +166,41 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 53,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
-   "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
-   "‘This is a house of cards’: Experts say the US health care system is not prepared for a major calamity"
+   "El Niño could make or break a snowy Northeast winter. What you should watch for",
+   "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
   ]
  },
  "inmet": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 9,
-  "novos": 0,
-  "exemplos": [
-   "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
-   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7fe7c3af8a70>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
  },
  "cemaden": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "lidos": 8,
-  "novos": 0,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-12-20T16:08:23+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "defesa-civil-busca": {
-  "em": "2026-12-20T10:48:42+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Defesa%20Civil%22%20alerta%20chuvas%20OR%20calor%20OR%20seca%20OR%20inc%C3%AAndio%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-20T16:08:23+00:00",
+  "lidos": 32,
+  "novos": 0,
+  "exemplos": [
+   "Legislação/Competências",
+   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
+   "Reconhecida emergência em 31 cidades afetadas por desastres"
+  ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-20T10:48:42+00:00",
+  "em": "2026-12-20T16:08:23+00:00",
   "lidos": 20,
-  "novos": 1,
+  "novos": 2,
   "exemplos": [
    "Revitalização leva arte e novas cores a parada de ônibus na Asa Norte",
-   "Governo Lula publica Medida Provisória que regulamenta acordo para socorrer BRB",
-   "Brasília e suas muitas faces: a capital narrada pelos moradores"
+   "E lá se vai o último livreiro: o adeus a Ivan Presença",
+   "Dupla é presa após homicídio em Santo Antônio do Descoberto"
   ]
  }
 }

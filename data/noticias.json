@@ -120,6 +120,52 @@
   "motivo": ""
  },
  {
+  "id": "e46dab9b50fa9e",
+  "titulo": "Dupla é presa após homicídio em Santo Antônio do Descoberto",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557410-dupla-e-presa-apos-homicidio-em-santo-antonio-do-descoberto.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T16:08:23+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6dd94efa4d11de",
+  "titulo": "DF tem domingo de calor e possibilidade de chuva isolada",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557286-df-tem-domingo-de-calor-e-possibilidade-de-chuva-isolada.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T16:08:23+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "98af45b8bb4910",
   "titulo": "Nipah virus infection-India",
   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
