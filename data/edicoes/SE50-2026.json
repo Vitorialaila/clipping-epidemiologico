@@ -1,0 +1,714 @@
+{
+ "titulo": "Clipping Epidemiológico",
+ "subtitulo": "Sala de Situação de Saúde - UnB | Residência de Vigilância em Saúde",
+ "instituicoes": [
+  "Sala de Situação de Saúde - UnB",
+  "Residência de Vigilância em Saúde"
+ ],
+ "rodape": "",
+ "se_codigo": "2026-50",
+ "se_numero": "50",
+ "se_ano": 2026,
+ "rotulo": "SE 50/2026",
+ "periodo": "13 a 19 de dezembro de 2026",
+ "data_geracao": "20 de dezembro de 2026",
+ "gerado_em": "2026-12-20T11:01:26+00:00",
+ "panorama": "",
+ "principal": {
+  "ancora": "n1",
+  "titulo": "Nipah virus infection-India",
+  "titulo_original": "Nipah virus infection-India",
+  "resumo": "On 7 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of a cluster of four laboratory-confirmed cases of Nipah virus (NiV) infection, and two deaths, reported from Jagtial and Karimnagar districts in Telangana State, India, between 2 and 6 December. The cases exhibited predominantly neurological symptoms. Figure 1. Affected area in India reporting cases of Nipah virus, as of 16 December 2026 As of 16 December 2026, a cumulative of seven cases, including five deaths, had been reported, all confirmed by real-time polymerase chain reaction (RT-PCR) testing.",
+  "local": "Índia",
+  "agravo": "Nipah",
+  "escopo": "Internacional",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "data": "2026-12-19",
+  "data_fmt": "19 dez 2026",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+  "dominio": "who.int",
+  "nota_ia": null,
+  "pontuacao": 15.0,
+  "n": 1,
+  "paises": [
+   "IND"
+  ],
+  "uf": "",
+  "icone": "virus",
+  "visual": {
+   "tipo": "mapa",
+   "src": "edicoes/img/SE50-2026/n1.svg"
+  }
+ },
+ "secoes": [
+  {
+   "escopo": "DF",
+   "nome": "Distrito Federal",
+   "itens": [
+    {
+     "ancora": "n4",
+     "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+     "titulo_original": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+     "resumo": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos confirmados neste ano, além das cinco mortes. O número ainda é bem menor do que o registrado em 2022, quando o país teve um pico de contaminação, com 10,6 mil casos e 14 óbitos.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-12-17",
+     "data_fmt": "17 dez 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 4,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "RJ",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n4.svg"
+     }
+    },
+    {
+     "ancora": "n5",
+     "titulo": "Bombeiros atendem ocorrências de quedas de árvores e alagamentos",
+     "titulo_original": "Bombeiros atendem ocorrências de quedas de árvores e alagamentos",
+     "resumo": "Equipes do Corpo de Bombeiros Militar do Distrito Federal (CBMDF) foram mobilizadas para atender ocorrências decorrentes das chuvas registradas na capital. Os chamados envolveram desobstrução de vias públicas devido a quedas de árvores, monitoramento de retenção de água e vistorias preventivas. Segundo informou a corporação, apesar da intensidade das precipitações e das rajadas de vento no Plano Piloto e em diferentes regiões administrativas, não houve registro de feridos durante as ações de socorro. Fique por dentro das notÃcias que importam para vocÃª!",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-14",
+     "data_fmt": "14 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554462-bombeiros-atendem-ocorrencias-de-quedas-de-arvores-e-alagamentos.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 5,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n5.svg"
+     }
+    },
+    {
+     "ancora": "n6",
+     "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+     "titulo_original": "Brasil deve registrar menor número de casos de malária em 48 anos",
+     "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035.",
+     "local": "Brasil",
+     "agravo": "Malária",
+     "escopo": "DF",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-12-19",
+     "data_fmt": "19 dez 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 14.0,
+     "n": 6,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n6.svg"
+     }
+    },
+    {
+     "ancora": "n8",
+     "titulo": "DF tem semana de chuva e alerta para novos temporais até sábado",
+     "titulo_original": "DF tem semana de chuva e alerta para novos temporais até sábado",
+     "resumo": "Árvores e estruturas comerciais caídas, alagamentos e deslizamento de terra foram o saldo após a forte chuva e ventos na noite dessa segunda-feira (15/12), em vários pontos do DF. O Corpo de Bombeiros Militar (CBMDF) atendeu, ao menos, 11 ocorrências. Com o período chuvoso na capital, a população deve redobrar os cuidados, para evitar acidentes graves. Os bombeiros reforçam as dicas.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-16",
+     "data_fmt": "16 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554924-df-tem-semana-de-chuva-e-alerta-para-novos-temporais-ate-sabado.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 14.0,
+     "n": 8,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n8.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Brasil",
+   "nome": "Brasil",
+   "itens": [
+    {
+     "ancora": "n9",
+     "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+     "titulo_original": "Rio alerta para mudança na circulação do vírus da Influenza A",
+     "resumo": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas pelo Laboratório Central de Saúde Pública Noel Nutels (Lacen-RJ).",
+     "local": "Brasil",
+     "agravo": "Influenza e vírus respiratórios",
+     "escopo": "Brasil",
+     "fonte": "Agência Brasil | Saúde",
+     "sigla": "Agência Brasil",
+     "data": "2026-12-19",
+     "data_fmt": "19 dez 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+     "dominio": "agenciabrasil.ebc.com.br",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 9,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "RJ",
+     "icone": "respiratorio",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n9.svg"
+     }
+    },
+    {
+     "ancora": "n10",
+     "titulo": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados",
+     "titulo_original": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados",
+     "resumo": "O Amazonas subiu para 45 casos confirmados de sarampo na região da tríplice fronteira entre Brasil, Peru e Colômbia, no Alto Solimões. Os dados constam no novo informe epidemiológico da Fundação de Vigilância em Saúde do Amazonas Dra. Rosemary Costa Pinto (FVS-RCP), referente ao período de 1º de setembro a 14 de dezembro de 2026. 🔎O sarampo é uma doença infecciosa aguda, altamente contagiosa e viral, transmitida por meio de gotículas expelidas ao falar, tossir ou espirrar. Os principais sintomas incluem febre alta, tosse persistente, coriza, conjuntivite e o surgimento de manchas vermelhas pelo corpo.",
+     "local": "",
+     "agravo": "Sarampo",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-17",
+     "data_fmt": "17 dez 2026",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/17/amazonas-chega-a-45-casos-confirmados-de-sarampo-na-triplice-fronteira-quase-89percent-nao-eram-vacinados.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 10,
+     "paises": [
+      "BRA",
+      "PER",
+      "COL"
+     ],
+     "uf": "AM",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n10.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Internacional",
+   "nome": "Internacional",
+   "itens": [
+    {
+     "ancora": "n2",
+     "titulo": "Yellow fever - WHO African Region",
+     "titulo_original": "Yellow fever - WHO African Region",
+     "resumo": "Yellow fever transmission continues across the WHO African Region in 2026, with notable activity in West Africa, particularly Burkina Faso, Côte d’Ivoire and Ghana, as well as an outbreak in Central Equatoria State, South Sudan. Several affected areas are located near international borders, where population movements and gaps in vaccination coverage may increase the risk of further spread. Epidemiological links between outbreaks in different countries have not been established.",
+     "local": "",
+     "agravo": "Febre amarela",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-12-18",
+     "data_fmt": "18 dez 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 15.0,
+     "n": 2,
+     "paises": [
+      "BFA",
+      "GHA",
+      "SDN",
+      "CMR",
+      "GIN",
+      "LBR"
+     ],
+     "uf": "",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n2.svg"
+     }
+    },
+    {
+     "ancora": "n3",
+     "titulo": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "titulo_original": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+     "resumo": "Since the publication of the previous Disease Outbreak News on 4 December 2026, the Democratic Republic of the Congo has reported an additional 842 confirmed cases and 501 deaths due to BVD. As of 15 December, the cumulative number of confirmed cases had reached 13 392, including 6710 deaths and 3782 recoveries, corresponding to a crude case fatality ratio of 50.1%. A total of 1135 patients were in isolation or receiving care in treatment centres.",
+     "local": "",
+     "agravo": "Doença pelo vírus Ebola",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-12-18",
+     "data_fmt": "18 dez 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 14.5,
+     "n": 3,
+     "paises": [
+      "COG",
+      "NGA",
+      "KEN"
+     ],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n3.svg"
+     }
+    },
+    {
+     "ancora": "n7",
+     "titulo": "Mpox clade Ia, Germany",
+     "titulo_original": "Mpox clade Ia, Germany",
+     "resumo": "On 11 November 2026, the National IHR Focal Point of Germany notified WHO of five cases of mpox caused by clade Ia monkeypox virus (MPXV). The cases comprised one woman and four men, aged between 23 and 40 years from the States of Hamburg and Schleswig-Holstein. Symptom onset dates ranged from 18 to 27 October. The index case, a female, developed symptoms three days after arriving in Germany from a country in Central Africa. MPXV clade Ia infection was detected by polymerase chain reaction (PCR) at the Robert Koch Institute (RKI). Subsequently, four additional male cases were identified.",
+     "local": "Alemanha",
+     "agravo": "Mpox",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-12-18",
+     "data_fmt": "18 dez 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 14.0,
+     "n": 7,
+     "paises": [
+      "DEU"
+     ],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE50-2026/n7.svg"
+     }
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "ancora": "n1",
+   "titulo": "Nipah virus infection-India",
+   "titulo_original": "Nipah virus infection-India",
+   "resumo": "On 7 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of a cluster of four laboratory-confirmed cases of Nipah virus (NiV) infection, and two deaths, reported from Jagtial and Karimnagar districts in Telangana State, India, between 2 and 6 December. The cases exhibited predominantly neurological symptoms. Figure 1. Affected area in India reporting cases of Nipah virus, as of 16 December 2026 As of 16 December 2026, a cumulative of seven cases, including five deaths, had been reported, all confirmed by real-time polymerase chain reaction (RT-PCR) testing.",
+   "local": "Índia",
+   "agravo": "Nipah",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-19",
+   "data_fmt": "19 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 15.0,
+   "n": 1,
+   "paises": [
+    "IND"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n1.svg"
+   }
+  },
+  {
+   "ancora": "n2",
+   "titulo": "Yellow fever - WHO African Region",
+   "titulo_original": "Yellow fever - WHO African Region",
+   "resumo": "Yellow fever transmission continues across the WHO African Region in 2026, with notable activity in West Africa, particularly Burkina Faso, Côte d’Ivoire and Ghana, as well as an outbreak in Central Equatoria State, South Sudan. Several affected areas are located near international borders, where population movements and gaps in vaccination coverage may increase the risk of further spread. Epidemiological links between outbreaks in different countries have not been established.",
+   "local": "",
+   "agravo": "Febre amarela",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-18",
+   "data_fmt": "18 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 15.0,
+   "n": 2,
+   "paises": [
+    "BFA",
+    "GHA",
+    "SDN",
+    "CMR",
+    "GIN",
+    "LBR"
+   ],
+   "uf": "",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n2.svg"
+   }
+  },
+  {
+   "ancora": "n3",
+   "titulo": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "titulo_original": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "resumo": "Since the publication of the previous Disease Outbreak News on 4 December 2026, the Democratic Republic of the Congo has reported an additional 842 confirmed cases and 501 deaths due to BVD. As of 15 December, the cumulative number of confirmed cases had reached 13 392, including 6710 deaths and 3782 recoveries, corresponding to a crude case fatality ratio of 50.1%. A total of 1135 patients were in isolation or receiving care in treatment centres.",
+   "local": "",
+   "agravo": "Doença pelo vírus Ebola",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-18",
+   "data_fmt": "18 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 3,
+   "paises": [
+    "COG",
+    "NGA",
+    "KEN"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n3.svg"
+   }
+  },
+  {
+   "ancora": "n4",
+   "titulo": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+   "titulo_original": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+   "resumo": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos confirmados neste ano, além das cinco mortes. O número ainda é bem menor do que o registrado em 2022, quando o país teve um pico de contaminação, com 10,6 mil casos e 14 óbitos.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-17",
+   "data_fmt": "17 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 4,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "RJ",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n4.svg"
+   }
+  },
+  {
+   "ancora": "n5",
+   "titulo": "Bombeiros atendem ocorrências de quedas de árvores e alagamentos",
+   "titulo_original": "Bombeiros atendem ocorrências de quedas de árvores e alagamentos",
+   "resumo": "Equipes do Corpo de Bombeiros Militar do Distrito Federal (CBMDF) foram mobilizadas para atender ocorrências decorrentes das chuvas registradas na capital. Os chamados envolveram desobstrução de vias públicas devido a quedas de árvores, monitoramento de retenção de água e vistorias preventivas. Segundo informou a corporação, apesar da intensidade das precipitações e das rajadas de vento no Plano Piloto e em diferentes regiões administrativas, não houve registro de feridos durante as ações de socorro. Fique por dentro das notÃcias que importam para vocÃª!",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-14",
+   "data_fmt": "14 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554462-bombeiros-atendem-ocorrencias-de-quedas-de-arvores-e-alagamentos.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 14.5,
+   "n": 5,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n5.svg"
+   }
+  },
+  {
+   "ancora": "n6",
+   "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "titulo_original": "Brasil deve registrar menor número de casos de malária em 48 anos",
+   "resumo": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035.",
+   "local": "Brasil",
+   "agravo": "Malária",
+   "escopo": "DF",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-19",
+   "data_fmt": "19 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 14.0,
+   "n": 6,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n6.svg"
+   }
+  },
+  {
+   "ancora": "n7",
+   "titulo": "Mpox clade Ia, Germany",
+   "titulo_original": "Mpox clade Ia, Germany",
+   "resumo": "On 11 November 2026, the National IHR Focal Point of Germany notified WHO of five cases of mpox caused by clade Ia monkeypox virus (MPXV). The cases comprised one woman and four men, aged between 23 and 40 years from the States of Hamburg and Schleswig-Holstein. Symptom onset dates ranged from 18 to 27 October. The index case, a female, developed symptoms three days after arriving in Germany from a country in Central Africa. MPXV clade Ia infection was detected by polymerase chain reaction (PCR) at the Robert Koch Institute (RKI). Subsequently, four additional male cases were identified.",
+   "local": "Alemanha",
+   "agravo": "Mpox",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-18",
+   "data_fmt": "18 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 14.0,
+   "n": 7,
+   "paises": [
+    "DEU"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n7.svg"
+   }
+  },
+  {
+   "ancora": "n8",
+   "titulo": "DF tem semana de chuva e alerta para novos temporais até sábado",
+   "titulo_original": "DF tem semana de chuva e alerta para novos temporais até sábado",
+   "resumo": "Árvores e estruturas comerciais caídas, alagamentos e deslizamento de terra foram o saldo após a forte chuva e ventos na noite dessa segunda-feira (15/12), em vários pontos do DF. O Corpo de Bombeiros Militar (CBMDF) atendeu, ao menos, 11 ocorrências. Com o período chuvoso na capital, a população deve redobrar os cuidados, para evitar acidentes graves. Os bombeiros reforçam as dicas.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-16",
+   "data_fmt": "16 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7554924-df-tem-semana-de-chuva-e-alerta-para-novos-temporais-ate-sabado.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 14.0,
+   "n": 8,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n8.svg"
+   }
+  },
+  {
+   "ancora": "n9",
+   "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+   "titulo_original": "Rio alerta para mudança na circulação do vírus da Influenza A",
+   "resumo": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo H1N1 passou a ser o mais identificado entre os vírus influenza A nas amostras analisadas pelo Laboratório Central de Saúde Pública Noel Nutels (Lacen-RJ).",
+   "local": "Brasil",
+   "agravo": "Influenza e vírus respiratórios",
+   "escopo": "Brasil",
+   "fonte": "Agência Brasil | Saúde",
+   "sigla": "Agência Brasil",
+   "data": "2026-12-19",
+   "data_fmt": "19 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 9,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "RJ",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n9.svg"
+   }
+  },
+  {
+   "ancora": "n10",
+   "titulo": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados",
+   "titulo_original": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados",
+   "resumo": "O Amazonas subiu para 45 casos confirmados de sarampo na região da tríplice fronteira entre Brasil, Peru e Colômbia, no Alto Solimões. Os dados constam no novo informe epidemiológico da Fundação de Vigilância em Saúde do Amazonas Dra. Rosemary Costa Pinto (FVS-RCP), referente ao período de 1º de setembro a 14 de dezembro de 2026. 🔎O sarampo é uma doença infecciosa aguda, altamente contagiosa e viral, transmitida por meio de gotículas expelidas ao falar, tossir ou espirrar. Os principais sintomas incluem febre alta, tosse persistente, coriza, conjuntivite e o surgimento de manchas vermelhas pelo corpo.",
+   "local": "",
+   "agravo": "Sarampo",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-17",
+   "data_fmt": "17 dez 2026",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/17/amazonas-chega-a-45-casos-confirmados-de-sarampo-na-triplice-fronteira-quase-89percent-nao-eram-vacinados.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 10,
+   "paises": [
+    "BRA",
+    "PER",
+    "COL"
+   ],
+   "uf": "AM",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE50-2026/n10.svg"
+   }
+  }
+ ],
+ "outras": [
+  {
+   "titulo": "Chuvas intensas e granizo: Defesa civil emite alerta laranja para Campo Grande – CGNotícias",
+   "fonte": "Defesa Civil",
+   "data_fmt": "15 dez 2026",
+   "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/chuvas-intensas-e-granizo-defesa-civil-emite-alerta-laranja-para-campo-grande/",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil do RS alerta para mais temporais e risco de inundação em diferentes regiões do Estado",
+   "fonte": "Defesa Civil",
+   "data_fmt": "14 dez 2026",
+   "url": "https://www.estado.rs.gov.br/defesa-civil-do-rs-alerta-para-mais-temporais-e-risco-de-inundacao-em-diferentes-regioes-do-estado",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "fonte": "Agência Brasil",
+   "data_fmt": "15 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Inmet emite alerta laranja para tempestades em quatro estados",
+   "fonte": "Agência Brasil",
+   "data_fmt": "19 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Distrito Federal recebe 500 doses de vacina contra mpox",
+   "fonte": "Correio Braziliense",
+   "data_fmt": "19 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557256-distrito-federal-recebe-500-doses-de-vacina-contra-mpox.html",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
+   "fonte": "Metrópoles",
+   "data_fmt": "17 dez 2026",
+   "url": "https://www.metropoles.com/distrito-federal/numero-de-pessoas-infectadas-com-mpox-no-distrito-federal-salta-para-144",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Vacina contra a mpox no DF: veja quem pode se imunizar no HUB",
+   "fonte": "Correio Braziliense",
+   "data_fmt": "17 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556019-vacina-contra-a-mpox-no-df-veja-quem-pode-se-imunizar-no-hub.html",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Mpox: após morte de morador, Mogi Guaçu diz que há outros dois casos confirmados e dois em investigação",
+   "fonte": "G1",
+   "data_fmt": "16 dez 2026",
+   "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/mpox-apos-morte-de-morador-mogi-guacu-diz-que-ha-outros-dois-casos-confirmados-e-dois-em-investigacao.ghtml",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "OMS recomenda não fazer sexo com novos parceiros durante surtos de mpox",
+   "fonte": "Metrópoles",
+   "data_fmt": "19 dez 2026",
+   "url": "https://www.metropoles.com/saude/oms-recomenda-nao-fazer-sexo-com-novos-parceiros-durante-surtos-de-mpox",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Vídeo: temporal atinge vários pontos da capital nesta sexta (18/12)",
+   "fonte": "Correio Braziliense",
+   "data_fmt": "18 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556723-video-temporal-atinge-varios-pontos-da-capital-nesta-sexta-18-12.html",
+   "escopo": "DF"
+  },
+  {
+   "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+   "fonte": "Agência Brasil",
+   "data_fmt": "18 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+   "fonte": "Agência Brasil",
+   "data_fmt": "17 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+   "escopo": "Brasil"
+  }
+ ],
+ "total_coletado": 467,
+ "fontes": [
+  "Africa CDC",
+  "Agência Brasil",
+  "Agência Fiocruz de Notícias",
+  "CDC",
+  "CNN",
+  "CNN Brasil",
+  "Cemaden",
+  "Correio Braziliense",
+  "Defesa Civil",
+  "Defesa Civil Nacional",
+  "ECDC",
+  "G1",
+  "INMET",
+  "Metrópoles",
+  "Ministério da Saúde",
+  "OMS",
+  "OPAS",
+  "SES-GO"
+ ],
+ "ia": false,
+ "contagem_escopo": {
+  "DF": 4,
+  "Brasil": 2,
+  "Américas": 0,
+  "Internacional": 4
+ },
+ "mapa": "edicoes/img/SE50-2026/mapa-semana.svg",
+ "mapa_escuro": "edicoes/img/SE50-2026/mapa-semana-escuro.svg",
+ "pdf": "edicoes/clipping-SE50-2026.pdf"
+}

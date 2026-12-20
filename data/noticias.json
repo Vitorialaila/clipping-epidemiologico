@@ -1,5 +1,56 @@
 [
  {
+  "id": "59f3dd2e90b07f",
+  "titulo": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/20/avanco-do-sarampo-nos-eua-e-na-america-latina-acende-alerta-para-risco-de-surtos-no-brasil.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T10:48:42+00:00",
+  "municipios": [],
+  "pontuacao": 14.0,
+  "agravos": [
+   "Sarampo"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para",
+   "surtos"
+  ],
+  "categoria": "alerta",
+  "motivo": "Sarampo (notificação imediata) · surtos · Brasil"
+ },
+ {
+  "id": "1ff5fd4602f1fa",
+  "titulo": "Amazonas soma 1,7 mil casos confirmados de esporotricose humana; Manaus concentra 85,8% dos registros",
+  "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/20/amazonas-soma-17-mil-casos-confirmados-de-esporotricose-humana-manaus-concentra-858percent-dos-registros.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T10:48:42+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Micoses endêmicas"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "casos confirmados"
+  ],
+  "categoria": "atencao",
+  "motivo": "Micoses endêmicas (notificação semanal) · casos confirmados · Brasil"
+ },
+ {
   "id": "c258e46098afa4",
   "titulo": "Quando o Natal vira atração no DF",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556823-quando-o-natal-vira-atracao-no-df.html",
@@ -35,6 +86,29 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-20T04:56:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3107f92df2ab95",
+  "titulo": "Brasília e suas muitas faces: a capital narrada pelos moradores",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556483-brasilia-e-suas-muitas-faces-a-capital-narrada-pelos-moradores.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T10:48:42+00:00",
   "municipios": [
    "Distrito Federal"
   ],
