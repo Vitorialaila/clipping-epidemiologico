@@ -1,5 +1,24 @@
 [
  {
+  "t": "Middle East respiratory syndrome (MERS) - China",
+  "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+  "d": "2026-12-20",
+  "df": "20 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Disease Outbreak News",
+  "e": "Internacional",
+  "a": [
+   "Síndrome respiratória e coronavírus emergentes",
+   "Saúde Única: zoonoses e eventos em animais"
+  ],
+  "p": 15.0,
+  "se": "2026-51",
+  "r": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one…",
+  "i": "animal",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
   "u": "https://g1.globo.com/saude/noticia/2026/12/20/avanco-do-sarampo-nos-eua-e-na-america-latina-acende-alerta-para-risco-de-surtos-no-brasil.ghtml",
   "d": "2026-12-20",
@@ -34,6 +53,24 @@
   "i": "fungo",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
+  "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/mpox-alto-tiete-registra-15-casos-e-recebe-27-doses-de-vacina-em-2026.ghtml",
+  "d": "2026-12-20",
+  "df": "20 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Nipah virus infection-India",

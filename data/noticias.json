@@ -1,5 +1,35 @@
 [
  {
+  "id": "e7cb3245213c25",
+  "titulo": "Middle East respiratory syndrome (MERS) - China",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+  "fonte_id": "oms-don",
+  "fonte": "OMS | Disease Outbreak News",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical conditions. None were health and care workers. Based on case investigations as of 18 December 2026, China has reported that none of the three cases had a history of international travel or travel outside Urumqi during the 14 days preceding symptom onset, and none reported contact with MERS cases, camels or camel-derived products. Chinese authorities state that no epidemiological link among the three cases has been identified thus far. No secondary cases have been identified so far. Three hundred and sixty seven contacts have reportedly been identified from the three confirmed cases, and at present no secondary cases were reported to have been detected among contacts who completed follow-up, although investigations remain ongoing. Investigations into potential exposures of cases are ongoing, with public health measures implemented. China has previously reported one imported case of MERS-CoV infection in May 2015, linked to a healthcare-associated outbreak in the Republic of Korea. WHO will update its risk assessment based on the findings from the ongoing investigations in China. WHO last assessed the global risk of MERS-CoV…",
+  "coletado_em": "2026-12-20T20:03:32+00:00",
+  "municipios": [],
+  "pontuacao": 15.0,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes",
+   "Saúde Única: zoonoses e eventos em animais"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "outbreak",
+   "risk assessment",
+   "confirmed cases",
+   "death",
+   "investigation"
+  ],
+  "categoria": "alerta",
+  "motivo": "comunicado oficial de alerta · Síndrome respiratória e coronavírus emergentes (notificação imediata) · internacional"
+ },
+ {
   "id": "59f3dd2e90b07f",
   "titulo": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
   "url": "https://g1.globo.com/saude/noticia/2026/12/20/avanco-do-sarampo-nos-eua-e-na-america-latina-acende-alerta-para-risco-de-surtos-no-brasil.ghtml",
@@ -49,6 +79,29 @@
   ],
   "categoria": "atencao",
   "motivo": "Micoses endêmicas (notificação semanal) · casos confirmados · Brasil"
+ },
+ {
+  "id": "509716ee17d192",
+  "titulo": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
+  "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/mpox-alto-tiete-registra-15-casos-e-recebe-27-doses-de-vacina-em-2026.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T20:03:32+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 15 casos · Brasil"
  },
  {
   "id": "c258e46098afa4",
@@ -155,6 +208,75 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-20T16:08:23+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b9824417a9737e",
+  "titulo": "Mulher é presa por tráfico de drogas no centro de Brasília",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557484-mulher-e-presa-por-trafico-de-drogas-no-centro-de-brasilia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T20:03:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "eee9f860bf284b",
+  "titulo": "Evento de Natal na Estrutural entrega presentes a 3 mil crianças",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557467-evento-de-natal-na-estrutural-entrega-presentes-a-3-mil-criancas.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T20:03:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d9a40d1f4d33ad",
+  "titulo": "Celina anuncia reunião com funcionários do BRB para quarta-feira (23)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557413-celina-anuncia-reuniao-com-funcionarios-do-brb-para-quarta-feira-23.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-20T20:03:32+00:00",
   "municipios": [
    "Distrito Federal"
   ],
