@@ -115,8 +115,44 @@
   "c": "monitoramento"
  },
  {
+  "t": "Primeiro caso de Mpox é confirmado em Teresópolis; paciente está isolado",
+  "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/19/primeiro-caso-de-mpox-e-confirmado-em-teresopolis-paciente-esta-isolado.ghtml",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/mpox-doenca-confirmada-na-regiao-e-transmitida-pelo-contato-proximo.ghtml",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Vídeo: Paraíba confirma 83 casos de mpox e investiga outros 47 | Vídeos JPB2",
+  "u": "https://g1.globo.com/pb/paraiba/videos-jpb2/video/paraiba-confirma-83-casos-de-mpox-e-investiga-outros-47-15349567.ghtml",
   "d": "2026-12-19",
   "df": "19 dez 2026",
   "f": "G1",
@@ -149,6 +185,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Transmissão de Mpox por superfície é bem difícil de acontecer, diz médico",
+  "u": "https://www.cnnbrasil.com.br/saude/transmissao-de-mpox-por-superficie-e-bem-dificil-de-acontecer-diz-medico/",
+  "d": "2026-12-19",
+  "df": "19 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Mpox"
+  ],
+  "p": 6.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Yellow fever - WHO African Region",
@@ -2052,6 +2106,24 @@
  {
   "t": "Juiz de Fora registra mais de 400 casos de Covid-19 em novembro",
   "u": "https://g1.globo.com/mg/zona-da-mata/mg1-zona-da-mata/video/juiz-de-fora-registra-mais-de-400-casos-de-covid-19-em-novembro-15338043.ghtml",
+  "d": "2026-12-15",
+  "df": "15 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de covid aumentam 33% em Campo Grande, e dezembro concentra mais da metade dos registros",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/casos-de-covid-aumentam-33percent-em-campo-grande-e-dezembro-concentra-mais-da-metade-dos-registros.ghtml",
   "d": "2026-12-15",
   "df": "15 dez 2026",
   "f": "G1",

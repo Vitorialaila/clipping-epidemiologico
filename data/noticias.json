@@ -160,6 +160,31 @@
   "motivo": "Influenza e vírus respiratórios (notificação semanal) · sem ocorrência relatada no título · Brasil"
  },
  {
+  "id": "baacd4cf9b2f68",
+  "titulo": "Primeiro caso de Mpox é confirmado em Teresópolis; paciente está isolado",
+  "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/19/primeiro-caso-de-mpox-e-confirmado-em-teresopolis-paciente-esta-isolado.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T23:53:52+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil"
+ },
+ {
   "id": "479cc2ffb8ad5f",
   "titulo": "Mpox: doença confirmada na região é transmitida pelo contato próximo",
   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/mpox-doenca-confirmada-na-regiao-e-transmitida-pelo-contato-proximo.ghtml",
@@ -183,6 +208,29 @@
   "motivo": "Mpox (notificação imediata) · confirmada · Brasil"
  },
  {
+  "id": "2897e86833f93d",
+  "titulo": "Vídeo: Paraíba confirma 83 casos de mpox e investiga outros 47 | Vídeos JPB2",
+  "url": "https://g1.globo.com/pb/paraiba/videos-jpb2/video/paraiba-confirma-83-casos-de-mpox-e-investiga-outros-47-15349567.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T23:53:52+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
   "id": "c0191d3e7e5e12",
   "titulo": "Casos de Síndrome Respiratória Aguda Grave avançam no Maranhão, aponta Fiocruz",
   "url": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/casos-de-sindrome-respiratoria-aguda-grave-avancam-no-maranhao-aponta-fiocruz-15348496.ghtml",
@@ -204,6 +252,29 @@
   "termos_evento": [],
   "categoria": "atencao",
   "motivo": "Influenza e vírus respiratórios (notificação semanal) · avançam · Brasil"
+ },
+ {
+  "id": "4ccd4ef1a992da",
+  "titulo": "Transmissão de Mpox por superfície é bem difícil de acontecer, diz médico",
+  "url": "https://www.cnnbrasil.com.br/saude/transmissao-de-mpox-por-superficie-e-bem-dificil-de-acontecer-diz-medico/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T23:53:52+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · internacional"
  },
  {
   "id": "10458bc3984393",
@@ -647,6 +718,29 @@
   "se": "2026-50",
   "descricao": "",
   "coletado_em": "2026-12-19T21:15:39+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "117b7cfb87e3d7",
+  "titulo": "Governo Lula publica Medida Provisória que regulamenta acordo para socorrer BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557358-governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-19",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T23:53:52+00:00",
   "municipios": [
    "Distrito Federal"
   ],
@@ -7365,6 +7459,29 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "COVID-19 (notificação imediata) · 400 casos · Brasil"
+ },
+ {
+  "id": "c24cb44e92fdb4",
+  "titulo": "Casos de covid aumentam 33% em Campo Grande, e dezembro concentra mais da metade dos registros",
+  "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/casos-de-covid-aumentam-33percent-em-campo-grande-e-dezembro-concentra-mais-da-metade-dos-registros.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-15",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-19T23:53:52+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · Casos de covid · Brasil"
  },
  {
   "id": "99fa13ca3c015a",
