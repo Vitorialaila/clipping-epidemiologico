@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 40,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
    "Tokyo Forum advances country-led reforms towards universal health coverage",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,9 +90,9 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
    "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and",
@@ -100,59 +100,59 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
-   "Ministério da Saúde entrega 3 mil doses da vacina contra a mpox a São Paulo",
-   "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional"
+   "Ministério da Saúde inaugura unidade de saúde indígena em Grajaú, no Maranhão",
+   "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox",
+   "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
-  "novos": 7,
+  "novos": 6,
   "exemplos": [
-   "Nav. ed. pt Retrospectiva 2026 Hospital Federal da Lagoa",
-   "Nav. ed. pt Retrospectiva 2026 Internacionalizacao",
-   "Nav. ed. pt Retrospectiva 2026 Transplante no SUS"
+   "Nav. ed. pt Retrospectiva 2026 Vacina",
+   "Nav. ed. pt Retrospectiva 2026 Honoris Causa Tedros",
+   "Nav. ed. pt Retrospectiva 2026 Estruturacao do Cibs"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Brasil deve registrar menor número de casos de malária em 48 anos",
-   "Rio alerta para mudança na circulação do vírus da Influenza A",
-   "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox"
+   "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
+   "Câmara aprova exigência de educador físico em academias; veja regras",
+   "Brasil deve registrar menor número de casos de malária em 48 anos"
   ]
  },
  "ses-go": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
-  "novos": 10,
+  "novos": 7,
   "exemplos": [
-   "Extrato da Portaria nº 3827/2026 – SES/GO",
-   "Extrato da Portaria nº 3824/2026 – SES/GO",
-   "Extrato da Portaria nº 3820/2026 – SES/GO"
+   "Extrato do 1º Termo Aditivo ao Contrato n.º 102/2025 – SES/GO",
+   "Extrato da Portaria nº 3865/2025 – SES/GO",
+   "Fogos de fim de ano: Crer recomenda cuidados para autistas, idosos e pessoas sensíveis ao barulho"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 10,
-  "novos": 5,
+  "novos": 2,
   "exemplos": [
-   "Tiroteio deixa oito mortos e três feridos em Salvador",
-   "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
-   "Agência Nacional de Proteção de Dados abre primeiro processo seletivo"
+   "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
+   "Helena, Cecília e Miguel foram os nomes mais registrados em 2026",
+   "Tiroteio deixa oito mortos e três feridos em Salvador"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-21T15:11:58+00:00",
-  "lidos": 500,
-  "novos": 6,
+  "em": "2026-12-21T22:37:53+00:00",
+  "lidos": 525,
+  "novos": 7,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
    "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
@@ -160,8 +160,8 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-21T15:11:58+00:00",
-  "lidos": 146,
+  "em": "2026-12-21T22:37:53+00:00",
+  "lidos": 142,
   "novos": 0,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
@@ -170,19 +170,19 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 25,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "São Paulo bate 1 mil casos de Mpox; filas para vacinação se formam em meio à falta de informações",
    "Como os médicos identificam que um paciente está correndo risco de morrer?",
-   "Vida após o câncer: Dr. Kalil e especialistas conversam sobre retorno ao trabalho e manutenção da rotina",
-   "Robô ortopédico que permite cirurgias com próteses de diferentes fabricantes chega ao Brasil"
+   "Vida após o câncer: Dr. Kalil e especialistas conversam sobre retorno ao trabalho e manutenção da rotina"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 28,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "For the first time ever, a Florida chimp got a lifesaving pacemaker",
    "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds",
@@ -190,9 +190,9 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-21T15:11:58+00:00",
-  "lidos": 58,
-  "novos": 1,
+  "em": "2026-12-21T22:37:53+00:00",
+  "lidos": 61,
+  "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
    "China confirms first MERS cases since 2015, with one death",
@@ -200,19 +200,19 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
+   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026",
    "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
-   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste",
-   "Novo ciclo de tempestades atinge áreas da Região Sul, de Mato Grosso do Sul e de São Paulo a partir de sexta-feira (18)"
+   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste"
   ]
  },
  "cemaden": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 8,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
    "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
    "Estado do Clima, Extremos de Clima e Desastres no Brasil",
@@ -220,8 +220,8 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-21T15:11:58+00:00",
-  "lidos": 31,
+  "em": "2026-12-21T22:37:53+00:00",
+  "lidos": 28,
   "novos": 0,
   "exemplos": [
    "Legislação/Competências",
@@ -230,13 +230,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-21T15:11:58+00:00",
+  "em": "2026-12-21T22:37:53+00:00",
   "lidos": 20,
-  "novos": 9,
+  "novos": 10,
   "exemplos": [
    "Morre agente de custódia baleado por preso dentro de hospital no DF",
-   "Dois homens são assassinados em intervalo de menos de 1 hora em Ceilândia",
-   "Sinpol-DF lamenta morte de policial baleado por detento no Paranoá"
+   "Sinpol-DF lamenta morte de policial baleado por detento no Paranoá",
+   "Roubos em passagens subterrâneas do Plano Piloto caem 47%"
   ]
  }
 }

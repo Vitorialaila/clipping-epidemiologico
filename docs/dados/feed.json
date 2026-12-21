@@ -38,6 +38,42 @@
   "c": "alerta"
  },
  {
+  "t": "Mpox na Paraíba: casos confirmados chegam a 119; João Pessoa concentra quase 73% das infecções",
+  "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/21/mpox-na-paraiba-casos-confirmados-chegam-a-119-joao-pessoa-concentra-quase-73percent-das-infeccoes.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Secretaria de Vigilância em Saúde monitora casos de Mpox e orienta população",
+  "u": "https://g1.globo.com/ap/amapa/videos-jornal-do-amapa-1-edicao/video/secretaria-de-vigilancia-em-saude-monitora-casos-de-mpox-e-orienta-populacao-15353266.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Maranhão registra tendência de alta em casos de SRAG provocados pela Covid-19",
   "u": "https://g1.globo.com/ma/maranhao/videos-bom-dia-mirante/video/maranhao-registra-tendencia-de-alta-em-casos-de-srag-provocados-pela-covid-19-15352029.ghtml",
   "d": "2026-12-21",
@@ -73,6 +109,96 @@
   "i": "virus",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Sergipe registra nove casos de mpox e recebe primeiras vacinas",
+  "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/21/sergipe-registra-nove-casos-detectaveis-de-mpox-e-recebe-primeiras-vacinas.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Suspeita de MPOX: paciente tem 28 anos e está internado no Amapá",
+  "u": "https://g1.globo.com/am/amazonas/videos-bom-dia-amazonia/video/suspeita-de-mpox-paciente-tem-28-anos-e-esta-internado-no-amapa-15353425.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "RN recebe 300 doses de vacina contra mpox; estado registra 26 casos da doença",
+  "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/21/rn-recebe-300-doses-de-vacina-contra-mpox-estado-registra-26-casos-da-doenca.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Piauí recebe 200 doses de vacina contra mpox; estado registrou 30 casos",
+  "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0NBU29QOVBQMXRyenZnZk14T2U1eS1NbUhtSDJmYmdHbDZvbzBrd3Rldk4zNmljYjBhQzNreWYyenY5RXNqOS1QaktKcmM2Z3llZzBPaWNubjYtWXBPY1BFUnJ5YTdQWXNkLUY0enFDdWhGUDNEdkNZZEUzUmk2ZFFiQmUwSGdQUk0tOGJCbVkwWm9SZmxj0gGmAUFVX3lxTE5ibjhZeGw5NnBLei1oRHcyZ3BSb3R0TFBWbEVHSWh6V05IdFBGOVFfWU5hWXJzOFc0S1pQSGNSQWJVb0k1amp5MmF0R3lkNjM4RWNHM3Nsa2lybHZKYVVBQWFUMVVVYlZBNGxQVkQzRzhJSEZLLVpzS3plZWhWSGFVOFRxOTRGWG9WU01oU1NuY2JLZ2RyWlJ5TGkyUHFWajlCMXRNc3c?oc=5",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "São Paulo bate 1 mil casos de Mpox; filas para vacinação se formam em meio à falta de informações",
+  "u": "https://www.cnnbrasil.com.br/saude/sao-paulo-passa-de-1-mil-casos-de-mpox-filas-para-vacinacao-se-formam-em-meio-a-falta-de-informacoes/",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
@@ -112,6 +238,25 @@
   "c": "alerta"
  },
  {
+  "t": "Osvaldo Cruz registra alta de quase 96% nos casos de Covid-19 e de 66% na dengue",
+  "u": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/osvaldo-cruz-registra-alta-de-quase-96-nos-casos-de-covid-19-e-de-66-na-dengue-15352925.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue",
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Casos de dengue caem 55% e mortes têm redução de 64% em MG",
   "u": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
   "d": "2026-12-21",
@@ -128,6 +273,24 @@
   "i": "mosquito",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Cemaden participa de encontro em Ubatuba (SP) para discutir prevenção de riscos e impactos do El Niño",
+  "u": "https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/cemaden-participa-de-encontro-em-ubatuba-sp-para-discutir-prevencao-de-riscos-e-impactos-do-el-nino",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Cemaden",
+  "fn": "Cemaden | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
@@ -180,6 +343,24 @@
   "se": "2026-51",
   "r": "Pesquisadora da Fiocruz, Aldina Barral recebe a Grã-Cruz da Ordem Nacional do Mérito Científico A pesquisadora da Fiocruz Bahia, Aldina Barral, foi condecorada com a Grã-Cruz da Ordem Nacional do Mérito Científico, o mais alto grau da honraria concedida à…",
   "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reune-movimentos-sociais-em-sao-paulo-para-fortalecer-a-resposta-a-mpox",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 5.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "monitoramento"
  },
