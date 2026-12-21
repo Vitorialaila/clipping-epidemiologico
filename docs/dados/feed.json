@@ -1,5 +1,117 @@
 [
  {
+  "t": "Santa Catarina tem 53 casos confirmados de Mpox em 2026",
+  "u": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/santa-catarina-tem-53-casos-confirmados-de-mpox-em-2026-15352272.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mortes em hospital do DF: testemunha diz que custodiado atacou agente após ter algemas retiradas",
+  "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/21/testemunha-diz-que-custodiado-atacou-agente-apos-ter-algemas-retiradas.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "DF",
+  "a": [
+   "Surto ou óbitos em serviço de saúde"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "bacteria",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
+  "t": "Maranhão registra tendência de alta em casos de SRAG provocados pela Covid-19",
+  "u": "https://g1.globo.com/ma/maranhao/videos-bom-dia-mirante/video/maranhao-registra-tendencia-de-alta-em-casos-de-srag-provocados-pela-covid-19-15352029.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Professor de SC que faz 'diário' da mpox na web reorganizou casa para reduzir risco de contaminar irmã",
+  "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/21/professor-diario-mpox-reorganizou-casa-reduzir-risco-contaminar-irma.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 8.5,
+  "se": "2026-51",
+  "r": "Desabamento ocorrido durante as chuvas que caíram em Juiz de Fora (MG), neste domingo (20) deixou dois mortos, segundo o Corpo de Bombeiros mineiro. As vítimas são um homem de 58 anos e uma mulher de 60 anos. Uma jovem de 25 anos, que seria filha do casal…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Alta simultânea de casos de Covid e dengue pressiona hospitais no Oeste Paulista",
+  "u": "https://g1.globo.com/sp/bauru-marilia/videos-bom-dia-cidade/video/alta-simultanea-de-casos-de-covid-e-dengue-pressiona-hospitais-no-oeste-paulista-15352109.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue",
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Casos de dengue caem 55% e mortes têm redução de 64% em MG",
   "u": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
   "d": "2026-12-21",
@@ -16,6 +128,96 @@
   "i": "mosquito",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+  "u": "https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Africa CDC",
+  "fn": "Africa CDC | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 7.0,
+  "se": "2026-51",
+  "r": "In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening. In the neighbourhoods of Bunia, Ituri Province, the…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Após três casos de meningite, Extrema reforça vacinação e combate ao caramujo africano",
+  "u": "https://g1.globo.com/mg/sul-de-minas/videos-bom-dia-cidade/video/apos-tres-casos-de-meningite-extrema-reforca-vacinacao-e-combate-ao-caramujo-africano-15352137.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Internacional",
+  "a": [
+   "Doença meningocócica e meningites"
+  ],
+  "p": 5.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "bacteria",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Pesquisadora da Fiocruz, Aldina Barral recebe a Grã-Cruz da Ordem Nacional do Mérito Científico",
+  "u": "https://agencia.fiocruz.br/pesquisadora-da-fiocruz-aldina-barral-recebe-gra-cruz-da-ordem-nacional-do-merito-cientifico",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Leishmanioses"
+  ],
+  "p": 5.0,
+  "se": "2026-51",
+  "r": "Pesquisadora da Fiocruz, Aldina Barral recebe a Grã-Cruz da Ordem Nacional do Mérito Científico A pesquisadora da Fiocruz Bahia, Aldina Barral, foi condecorada com a Grã-Cruz da Ordem Nacional do Mérito Científico, o mais alto grau da honraria concedida à…",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+  "u": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Africa CDC",
+  "fn": "Africa CDC | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Norovirus is here for the holidays. Here’s how to avoid it — and what to do if you get sick",
+  "u": "https://edition.cnn.com/2026/12/21/health/norovirus-symptoms-treatment-wellness",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "CNN",
+  "fn": "CNN | Health",
+  "e": "Internacional",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Middle East respiratory syndrome (MERS) - China",
@@ -107,6 +309,24 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+  "u": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+  "d": "2026-12-20",
+  "df": "20 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Nipah virus infection-India",
