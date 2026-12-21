@@ -1,5 +1,120 @@
 [
  {
+  "id": "c5a9a210822d12",
+  "titulo": "Casos de dengue caem 55% e mortes têm redução de 64% em MG",
+  "url": "https://www.metropoles.com/minas-gerais/casos-de-dengue-caem-55-e-mortes-tem-reducao-de-64-em-mg",
+  "fonte_id": "metropoles-busca",
+  "fonte": "Metrópoles",
+  "sigla": "Metrópoles",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Dengue"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Dengue (óbito de notificação imediata) · mortes · Brasil"
+ },
+ {
+  "id": "82e4e5c733576b",
+  "titulo": "Vídeo: veja momento em que preso rouba arma de policial em hospital",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557570-video-veja-momento-em-que-preso-rouba-arma-de-policial-em-hospital.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c3f5069354268b",
+  "titulo": "Natal sem dor de cabeça",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7553946-natal-sem-dor-de-cabeca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "65448b95ca8a23",
+  "titulo": "Perigo que vem do céu: incidência de raios aumenta 112%",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556230-perigo-que-vem-do-ceu-incidencia-de-raios-aumenta-112.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2ff39f15f61667",
+  "titulo": "Coletivos resgatam cultura e ancestralidade no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556632-coletivos-resgatam-cultura-e-ancestralidade-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "e7cb3245213c25",
   "titulo": "Middle East respiratory syndrome (MERS) - China",
   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
@@ -102,6 +217,29 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · 15 casos · Brasil"
+ },
+ {
+  "id": "6622e8b46f780f",
+  "titulo": "Isso é Fantástico — aumentam os casos de MPOX no Brasil; quais são os sintomas e como se proteger",
+  "url": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/20/isso-e-fantastico-aumentam-os-casos-de-mpox-no-brasil-quais-sao-os-sintomas-e-como-se-proteger.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos de MPOX · Brasil"
  },
  {
   "id": "210d9e23c53171",
@@ -396,6 +534,29 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2225698bb6d8a1",
+  "titulo": "Agente baleado por preso em hospital está em estado grave; criminoso morreu",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557561-agente-baleado-por-preso-em-hospital-esta-em-estado-grave-criminoso-morreu.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-21T05:35:28+00:00",
   "municipios": [
    "Distrito Federal"
   ],
