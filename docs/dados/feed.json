@@ -1,5 +1,60 @@
 [
  {
+  "t": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "HIV/aids e IST"
+  ],
+  "p": 10.5,
+  "se": "2026-51",
+  "r": "O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Passo Fundo investiga possível morte por dengue",
+  "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-cruz-alta-erechim-passo-fundo-e-santa-rosa/video/passo-fundo-investiga-possivel-morte-por-dengue-15354778.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Tempestades voltam a atingir o Rio Grande do Sul a partir desta segunda-feira (21)",
+  "u": "https://www.estado.rs.gov.br/tempestades-voltam-a-atingir-o-rio-grande-do-sul-a-partir-desta-segunda-feira-21",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Portal do Estado do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Santa Catarina tem 53 casos confirmados de Mpox em 2026",
   "u": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/santa-catarina-tem-53-casos-confirmados-de-mpox-em-2026-15352272.ghtml",
   "d": "2026-12-21",
@@ -451,6 +506,24 @@
   "se": "2026-51",
   "r": "",
   "i": "agua",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Statement on the antigen composition of COVID-19 vaccines",
+  "u": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
   "m": [],
   "c": "monitoramento"
  },

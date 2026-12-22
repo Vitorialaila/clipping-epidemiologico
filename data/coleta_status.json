@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 40,
-  "novos": 0,
+  "novos": 5,
   "exemplos": [
-   "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-   "Tokyo Forum advances country-led reforms towards universal health coverage",
-   "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight again"
+   "New foresight report explores future of dual-use research",
+   "Approaching evaluation as a tool for change",
+   "Evaluation of WHO's contribution in Armenia 2020–2024"
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,9 +100,9 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 15,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Ministérios da Saúde e de Portos e Aeroportos firmam acordo de dez anos para aprimorar transporte de órgãos pelo país",
    "Ministério da Saúde inaugura unidade de saúde indígena em Grajaú, no Maranhão",
@@ -110,49 +110,43 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-22T03:55:17+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Nav. ed. pt Retrospectiva 2026 Vacina",
-   "Nav. ed. pt Retrospectiva 2026 Honoris Causa Tedros",
-   "Nav. ed. pt Retrospectiva 2026 Estruturacao do Cibs"
-  ]
+  "em": "2026-12-22T11:33:23+00:00",
+  "erro": "500 Server Error: Internal Server Error for url: https://agencia.fiocruz.br/rss.xml"
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
-   "Câmara aprova exigência de educador físico em academias; veja regras",
-   "Brasil deve registrar menor número de casos de malária em 48 anos"
+   "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+   "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+   "Anvisa proíbe venda de produto antimofo, sem registro sanitário"
   ]
  },
  "ses-go": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Extrato do 1º Termo Aditivo ao Contrato n.º 102/2025 – SES/GO",
-   "Extrato da Portaria nº 3865/2025 – SES/GO",
-   "Fogos de fim de ano: Crer recomenda cuidados para autistas, idosos e pessoas sensíveis ao barulho"
+   "Aviso de Adiamento “Sine Die” – P.E. n.º 239/2026",
+   "Aviso de Republicação do P.E. n.º 248/2026",
+   "Extrato do 1º Termo Aditivo ao Contrato n.º 102/2025 – SES/GO"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
-   "Helena, Cecília e Miguel foram os nomes mais registrados em 2026",
-   "Tiroteio deixa oito mortos e três feridos em Salvador"
+   "Bancos terão horários especiais de funcionamento no fim do ano",
+   "Prefeitura do Rio lança plano municipal de segurança pública",
+   "Gilmar Mendes vota contra guerra de decisões monocráticas no STF"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-22T03:55:17+00:00",
-  "lidos": 524,
-  "novos": 2,
+  "em": "2026-12-22T11:33:23+00:00",
+  "lidos": 520,
+  "novos": 1,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
    "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
@@ -160,9 +154,9 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 144,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
    "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
@@ -170,17 +164,17 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-22T03:55:17+00:00",
-  "lidos": 25,
+  "em": "2026-12-22T11:33:23+00:00",
+  "lidos": 24,
   "novos": 0,
   "exemplos": [
+   "Emergência no fim de ano: veja onde buscar atendimento (UBS, UPA, Samu e farmácias) durante os feriados no Brasil",
    "São Paulo bate 1 mil casos de Mpox; filas para vacinação se formam em meio à falta de informações",
-   "Como os médicos identificam que um paciente está correndo risco de morrer?",
-   "Vida após o câncer: Dr. Kalil e especialistas conversam sobre retorno ao trabalho e manutenção da rotina"
+   "Como os médicos identificam que um paciente está correndo risco de morrer?"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -190,8 +184,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-22T03:55:17+00:00",
-  "lidos": 56,
+  "em": "2026-12-22T11:33:23+00:00",
+  "lidos": 59,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
@@ -200,7 +194,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -210,7 +204,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-22T03:55:17+00:00",
-  "lidos": 28,
-  "novos": 0,
+  "em": "2026-12-22T11:33:23+00:00",
+  "lidos": 29,
+  "novos": 1,
   "exemplos": [
    "Legislação/Competências",
    "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
-   "Reconhecida emergência em 24 cidades afetadas por desastres"
+   "Reconhecida emergência em 14 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-22T03:55:17+00:00",
+  "em": "2026-12-22T11:33:23+00:00",
   "lidos": 20,
   "novos": 5,
   "exemplos": [
-   "Antes de tiroteio em hospital, preso tentou fugir da PM em Planaltina",
-   "Concurso do GDF abre 217 vagas para planejamento urbano e infraestrutura",
-   "Caminhão de coleta de lixo pega fogo na EPNB, próximo a Samambaia"
+   "Após morte de agente, PCDF vai apurar falhas em escolta dentro de hospital",
+   "Mulher é presa por estupro de vulnerável contra parentes em Sobradinho",
+   "Bares do DF para curtir na semana das posses em janeiro"
   ]
  }
 }
