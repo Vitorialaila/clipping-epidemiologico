@@ -21,7 +21,7 @@ def baixar(edicao: str) -> int:
     s = sessao_http()
     baixados = 0
     for url in exp.get("urls", []):
-        m = re.search(r"/(\d{4})-\d+\.(png|jpg)", url)
+        m = re.search(r"/(\d{4})-[0-9A-Za-z]+\.(png|jpg)", url)
         if not m:
             continue
         arq = destino / f"{int(m.group(1)):02d}.{m.group(2)}"
