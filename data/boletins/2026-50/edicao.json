@@ -1,0 +1,33 @@
+{
+ "edicao": "2026-50",
+ "se_codigo": "2026-50",
+ "rotulo": "SE 50/2026",
+ "se_numero": "50",
+ "se_ano": 2026,
+ "periodo": "13 a 19 de dezembro de 2026",
+ "pdf": "boletins/boletim-SE50-2026.pdf",
+ "resumo": "A SE 50 de 2026 (13 a 19 de dezembro) foi marcada por eventos climáticos extremos associados ao El Niño na América do Sul e pela continuidade da transmissão de arboviroses e mpox no Brasil. No alerta ambiental, um deslizamento em Huancavelica (Peru) deixou ao menos 21 mortos, a cheia do rio Paraguai deslocou 32.830 famílias no Paraguai e as chuvas levaram 40 dos 79 municípios de Mato Grosso do Sul a decretar emergência. Na Grande São Paulo, as chuvas e a cheia do Tietê causaram duas mortes na capital e mantinham 139 pessoas em abrigo em Itaquaquecetuba, e o rio transbordou em Salto; no Rio Grande do Sul, os temporais afetaram 80.727 pessoas em 80 municípios. No sentido oposto, a onda de calor persistiu no oeste da Bahia e no norte de Minas Gerais, com 16 localidades acima de 40 °C, e Santarém (PA) registrou a terceira morte associada à fumaça das queimadas. O prognóstico para o verão indica calor acima da média em quase todo o país, mais chuva no Sul e no Sudeste e déficit no Norte, o que exige atenção à leptospirose, às doenças diarreicas, às arboviroses e aos efeitos do calor e da fumaça. A dengue soma 56.400 casos prováveis nas SE 46 a 49, alta de 12,2%, com Goiás à frente, e a chikungunya segue concentrada em Mato Grosso do Sul, com 46,6% dos 5.449 casos do país. O Brasil acumula 3.185 casos confirmados de mpox e 5 óbitos em 2026, com pico na SE 47, e o Distrito Federal chega a 144 casos confirmados. Entre as atualidades, a China confirmou 3 casos de MERS, os primeiros no país desde 2015, e a OMS mantém o risco global da doença como moderado.",
+ "secoes": [
+  {
+   "nome": "Alerta ambiental",
+   "risco": "Risco 2",
+   "itens": 9
+  },
+  {
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "itens": 2
+  },
+  {
+   "nome": "Mpox",
+   "risco": "Risco 2",
+   "itens": 3
+  },
+  {
+   "nome": "Atualidades",
+   "risco": "",
+   "itens": 1
+  }
+ ],
+ "gerado_em": "2026-12-22T17:00:09+00:00"
+}
