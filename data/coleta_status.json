@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,17 +10,11 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 40,
-  "novos": 5,
-  "exemplos": [
-   "New foresight report explores future of dual-use research",
-   "Approaching evaluation as a tool for change",
-   "Evaluation of WHO's contribution in Armenia 2020–2024"
-  ]
+  "em": "2026-12-22T19:18:09+00:00",
+  "erro": "404 Client Error: Not Found for url: https://www.who.int/api/news/newsitems?sf_culture=en&$orderby=PublicationDateAndTime%20desc&$top=40"
  },
  "opas-alertas": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,17 +24,17 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "El Niño: PAHO warns health risks could increase across the Americas in 2027",
    "2026: Diez acontecimientos que marcaron la salud en las Américas",
-   "PAHO launches regional roadmap to strengthen action on air quality and health",
-   "La OPS pide reforzar la vacunación ante la expansión de la fiebre amarilla hacia nuevas zonas de las Américas"
+   "PAHO launches regional roadmap to strengthen action on air quality and health"
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +44,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +54,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +64,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +74,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +84,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,111 +94,117 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Ministérios da Saúde e de Portos e Aeroportos firmam acordo de dez anos para aprimorar transporte de órgãos pelo país",
-   "Ministério da Saúde inaugura unidade de saúde indígena em Grajaú, no Maranhão",
-   "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox"
+   "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+   "Saúde lança cartilhas sobre o cenário da formação em Fonoaudiologia, Terapia Ocupacional e Física Médica",
+   "Ministério da Saúde aprova primeiro Plano Anual de Monitoramento e Avaliação de políticas públicas"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "erro": "500 Server Error: Internal Server Error for url: https://agencia.fiocruz.br/rss.xml"
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 10,
+  "novos": 7,
+  "exemplos": [
+   "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+   "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+   "Fiocruz divulga novos materiais sobre poluição do ar frente às queimadas na Amazônia"
+  ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
-   "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
-   "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
-   "Anvisa proíbe venda de produto antimofo, sem registro sanitário"
+   "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+   "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
+   "Hemorio convoca voluntários para reforçar estoques de sangue no verão"
   ]
  },
  "ses-go": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 8,
   "exemplos": [
-   "Aviso de Adiamento “Sine Die” – P.E. n.º 239/2026",
-   "Aviso de Republicação do P.E. n.º 248/2026",
-   "Extrato do 1º Termo Aditivo ao Contrato n.º 102/2025 – SES/GO"
+   "Webinars – VISA",
+   "Resoluções CIB – VISA",
+   "Manual e demais documentos para Pactuação das Ações de VISA"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 5,
   "exemplos": [
-   "Bancos terão horários especiais de funcionamento no fim do ano",
-   "Prefeitura do Rio lança plano municipal de segurança pública",
-   "Gilmar Mendes vota contra guerra de decisões monocráticas no STF"
+   "Seis em cada dez roubos na capital paulista têm celulares como alvo",
+   "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+   "Identidade visual da plataforma SouGov passa por mudança"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 520,
-  "novos": 1,
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 496,
+  "novos": 7,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
-   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
-   "Carmo do Cajuru | Cidade"
+   "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico",
+   "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 144,
-  "novos": 0,
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 142,
+  "novos": 1,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
-   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
-   "Mpox: com 64% dos casos em SP, capital terá prioridade em lote de vacinas"
+   "Academias e saunas: Ministério pede que espaços alertem contra mpox",
+   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 24,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Emergência no fim de ano: veja onde buscar atendimento (UBS, UPA, Samu e farmácias) durante os feriados no Brasil",
-   "São Paulo bate 1 mil casos de Mpox; filas para vacinação se formam em meio à falta de informações",
-   "Como os médicos identificam que um paciente está correndo risco de morrer?"
+   "Vacinação contra Mpox em 2026 se aproxima do total de 2023, ano com mais doses aplicadas; Ministério aceitou mais 127 mi",
+   "Mpox: casos caem nos cinco estados mais afetados, mas sobem no Nordeste e no RS, diz Ministério da Saúde",
+   "Emergência no fim de ano: veja onde buscar atendimento (UBS, UPA, Samu e farmácias) durante os feriados no Brasil"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 28,
-  "novos": 0,
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 26,
+  "novos": 1,
   "exemplos": [
-   "For the first time ever, a Florida chimp got a lifesaving pacemaker",
-   "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds",
-   "Trump administration extends Obamacare enrollment after complaints about new ID requirements"
+   "Breaking News CDC estimates it will take three to seven years for US to regain measles elimination status",
+   "Is Tamiflu safe for kids? A pediatrician answers parents’ most common questions",
+   "FDA approves combination GLP-1 drug, offering a new option for weight loss"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 59,
-  "novos": 0,
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 48,
+  "novos": 1,
   "exemplos": [
+   "CDC estimates it will take three to seven years for US to regain measles elimination status",
    "Anthrax-infected hippo meat kills 5 people in Kenya",
-   "China confirms first MERS cases since 2015, with one death",
-   "Snow strands passengers at Seattle’s airport as Christmas week storm begins cross-country trek"
+   "China confirms first MERS cases since 2015, with one death"
   ]
  },
  "inmet": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
-   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026",
-   "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
-   "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste"
+   "Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior",
+   "Previsão de chuvas mantêm atenção às lavouras de feijão no Paraná e em Santa Catarina",
+   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026"
   ]
  },
  "cemaden": {
-  "em": "2026-12-22T11:33:23+00:00",
+  "em": "2026-12-22T19:18:09+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,23 +214,17 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 29,
-  "novos": 1,
-  "exemplos": [
-   "Legislação/Competências",
-   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
-   "Reconhecida emergência em 14 cidades afetadas por desastres"
-  ]
+  "em": "2026-12-22T19:18:09+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Defesa%20Civil%22%20alerta%20chuvas%20OR%20calor%20OR%20seca%20OR%20inc%C3%AAndio%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "correio-braziliense-df": {
-  "em": "2026-12-22T11:33:23+00:00",
-  "lidos": 20,
-  "novos": 5,
+  "em": "2026-12-22T19:18:09+00:00",
+  "lidos": 22,
+  "novos": 18,
   "exemplos": [
    "Após morte de agente, PCDF vai apurar falhas em escolta dentro de hospital",
-   "Mulher é presa por estupro de vulnerável contra parentes em Sobradinho",
-   "Bares do DF para curtir na semana das posses em janeiro"
+   "CLDF vota criação de estatal para viabilizar acordo de socorro ao BRB",
+   "\"O desafio é muito grande\", diz presidente do Sindivarejista"
   ]
  }
 }

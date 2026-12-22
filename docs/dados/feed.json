@@ -1,5 +1,81 @@
 [
  {
+  "t": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+  "u": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "DF",
+  "a": [
+   "Mpox",
+   "Influenza e vírus respiratórios",
+   "Imunização"
+  ],
+  "p": 15.5,
+  "se": "2026-51",
+  "r": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades A alta de casos de mpox registrados em 2026 tem chamado a atenção da população e reforçado ações de vigilância das autoridades de saúde.Dados do…",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "alerta"
+ },
+ {
+  "t": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+  "u": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Doença de Chagas aguda"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
+  "u": "https://goias.gov.br/saude/governo-de-goias-reforca-combate-a-dengue-apos-estado-entrar-em-fase-de-alerta/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "SES-GO",
+  "fn": "SES-GO | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "Secretaria da Saúde orienta os 246 municípios a intensificar medidas de prevenção e preparar a rede de atendimento; cenário ainda não configura situação de emergência",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de Mpox triplicam no país e causam 5 mortes; Pará já tem 21 casos confirmados",
+  "u": "https://g1.globo.com/pa/para/videos-bom-dia-para/video/casos-de-mpox-triplicam-no-pais-e-causam-5-mortes-para-ja-tem-21-casos-confirmados-15355859.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
   "d": "2026-12-22",
@@ -14,6 +90,187 @@
   "p": 10.5,
   "se": "2026-51",
   "r": "O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "HIV/aids e IST"
+  ],
+  "p": 10.5,
+  "se": "2026-51",
+  "r": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico",
+  "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/22/mpox-em-ribeirao-preto-cidade-tem-14-casos-da-doenca-e-saude-alerta-sobre-sintomas-e-diagnostico.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de mpox no ES mais que dobram em apenas um mês",
+  "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/22/casos-de-mpox-no-es-mais-que-dobram-em-apenas-um-mes.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Jovem morre com mpox, e Goiás registra primeira morte pela doença",
+  "u": "https://g1.globo.com/go/goias/noticia/2026/12/22/goias-confirma-primeira-morte-por-mpox.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Risco de transmissão da mpox em academias é baixo, mas não é zero",
+  "u": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/risco-de-transmissao-da-mpox-em-academias-e-baixo-mas-nao-e-zero-15355438.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Casos de mpox aumentam no Ceará e exigem cuidados nas academias",
+  "u": "https://g1.globo.com/ce/ceara/videos-bom-dia-ceara/video/casos-de-mpox-aumentam-no-ceara-e-exigem-cuidados-nas-academias-15355274.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de Mpox crescem no Brasil",
+  "u": "https://g1.globo.com/mg/vales-mg/videos-inter-1/video/casos-de-mpox-crescem-no-brasil-15356607.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de mpox caem em 5 estados e sobem no Nordeste e RS",
+  "u": "https://www.metropoles.com/saude/brasil-tem-3-379-casos-de-mpox-e-5-mortes-e-alta-atinge-ba-pb-e-ma",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: casos caem nos cinco estados mais afetados, mas sobem no Nordeste e no RS, diz Ministério da Saúde",
+  "u": "https://www.cnnbrasil.com.br/saude/mpox-casos-caem-nos-cinco-estados-mais-afetados-mas-sobem-no-nordeste-e-no-rs-diz-ministerio-da-saude/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
   "i": "virus",
   "m": [],
   "c": "monitoramento"
@@ -51,6 +308,114 @@
   "se": "2026-51",
   "r": "",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Fiocruz divulga novos materiais sobre poluição do ar frente às queimadas na Amazônia",
+  "u": "https://agencia.fiocruz.br/fiocruz-divulga-novos-materiais-sobre-poluicao-do-ar-frente-queimadas-na-amazonia",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "Fiocruz divulga novos materiais sobre poluição do ar frente às queimadas na Amazônia",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "El Niño: PAHO warns health risks could increase across the Americas in 2027",
+  "u": "https://www.paho.org/en/news/22-12-2026-nino-paho-warns-health-risks-could-increase-across-americas-2027",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "OPAS",
+  "fn": "OPAS | Notícias",
+  "e": "Américas",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.0,
+  "se": "2026-51",
+  "r": "El Niño: PAHO warns health risks could increase across the Americas in 2027 Cristina Mitchell 22 Dec 2026",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+  "u": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Tuberculose"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+  "i": "bacteria",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Vacinação contra Mpox em 2026 se aproxima do total de 2023, ano com mais doses aplicadas; Ministério aceitou mais 127 mil frascos",
+  "u": "https://www.cnnbrasil.com.br/saude/vacinacao-contra-mpox-em-2026-se-aproxima-do-total-de-2023-ano-com-mais-doses-aplicadas-ministerio-aceitou-mais-127-mil-frascos/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Mpox"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Breaking News CDC estimates it will take three to seven years for US to regain measles elimination status",
+  "u": "https://edition.cnn.com/2026/12/22/health/measles-elimination-plan",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN",
+  "fn": "CNN | Health",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "CDC estimates it will take three to seven years for US to regain measles elimination status",
+  "u": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "monitoramento"
  },
