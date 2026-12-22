@@ -166,7 +166,7 @@
  },
  {
   "t": "Piauí recebe 200 doses de vacina contra mpox; estado registrou 30 casos",
-  "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0NBU29QOVBQMXRyenZnZk14T2U1eS1NbUhtSDJmYmdHbDZvbzBrd3Rldk4zNmljYjBhQzNreWYyenY5RXNqOS1QaktKcmM2Z3llZzBPaWNubjYtWXBPY1BFUnJ5YTdQWXNkLUY0enFDdWhGUDNEdkNZZEUzUmk2ZFFiQmUwSGdQUk0tOGJCbVkwWm9SZmxj0gGmAUFVX3lxTE5ibjhZeGw5NnBLei1oRHcyZ3BSb3R0TFBWbEVHSWh6V05IdFBGOVFfWU5hWXJzOFc0S1pQSGNSQWJVb0k1amp5MmF0R3lkNjM4RWNHM3Nsa2lybHZKYVVBQWFUMVVVYlZBNGxQVkQzRzhJSEZLLVpzS3plZWhWSGFVOFRxOTRGWG9WU01oU1NuY2JLZ2RyWlJ5TGkyUHFWajlCMXRNc3c?oc=5",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/21/piaui-recebe-doses-vacina-contra-mpox.ghtml",
   "d": "2026-12-21",
   "df": "21 dez 2026",
   "f": "G1",
@@ -189,6 +189,42 @@
   "df": "21 dez 2026",
   "f": "CNN Brasil",
   "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Goiás registra 34 casos de Mpox em 12 municípios",
+  "u": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/goias-registra-34-casos-de-mpox-em-12-municipios-15354280.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Minas Gerais já registrou mais de 100 casos de Mpox em 2026",
+  "u": "https://g1.globo.com/mg/sul-de-minas/videos-jornal-da-eptv-2-edicao/video/minas-gerais-ja-registrou-mais-de-100-casos-de-mpox-em-2026-15354385.ghtml",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "G1",
+  "fn": "G1",
   "e": "Brasil",
   "a": [
    "Mpox"
@@ -309,6 +345,24 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Mers-CoV: China registra 3 casos e 1 morte por coronavírus ligado a camelos",
+  "u": "https://www.metropoles.com/mundo/mers-cov-china-registra-3-casos-e-1-morte-por-coronavirus-ligado-a-camelos",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Internacional",
+  "a": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Após três casos de meningite, Extrema reforça vacinação e combate ao caramujo africano",

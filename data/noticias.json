@@ -1,5 +1,28 @@
 [
  {
+  "id": "82315af5cf7a5a",
+  "titulo": "Caminhão de coleta de lixo pega fogo na EPNB, próximo a Samambaia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558129-caminhao-de-coleta-de-lixo-pega-fogo-na-epnb-proximo-a-samambaia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "072aa2a6aecc75",
   "titulo": "Santa Catarina tem 53 casos confirmados de Mpox em 2026",
   "url": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/santa-catarina-tem-53-casos-confirmados-de-mpox-em-2026-15352272.ghtml",
@@ -220,7 +243,7 @@
  {
   "id": "0611330899698e",
   "titulo": "Piauí recebe 200 doses de vacina contra mpox; estado registrou 30 casos",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0NBU29QOVBQMXRyenZnZk14T2U1eS1NbUhtSDJmYmdHbDZvbzBrd3Rldk4zNmljYjBhQzNreWYyenY5RXNqOS1QaktKcmM2Z3llZzBPaWNubjYtWXBPY1BFUnJ5YTdQWXNkLUY0enFDdWhGUDNEdkNZZEUzUmk2ZFFiQmUwSGdQUk0tOGJCbVkwWm9SZmxj0gGmAUFVX3lxTE5ibjhZeGw5NnBLei1oRHcyZ3BSb3R0TFBWbEVHSWh6V05IdFBGOVFfWU5hWXJzOFc0S1pQSGNSQWJVb0k1amp5MmF0R3lkNjM4RWNHM3Nsa2lybHZKYVVBQWFUMVVVYlZBNGxQVkQzRzhJSEZLLVpzS3plZWhWSGFVOFRxOTRGWG9WU01oU1NuY2JLZ2RyWlJ5TGkyUHFWajlCMXRNc3c?oc=5",
+  "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/21/piaui-recebe-doses-vacina-contra-mpox.ghtml",
   "fonte_id": "g1-busca",
   "fonte": "G1",
   "sigla": "G1",
@@ -238,7 +261,8 @@
   "escopo": "Brasil",
   "termos_evento": [],
   "categoria": "alerta",
-  "motivo": "Mpox (notificação imediata) · 30 casos · Brasil"
+  "motivo": "Mpox (notificação imediata) · 30 casos · Brasil",
+  "link_tentado": true
  },
  {
   "id": "5454b5ea9f0044",
@@ -262,6 +286,52 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · 1 mil casos · Brasil"
+ },
+ {
+  "id": "a39480728ceffd",
+  "titulo": "Goiás registra 34 casos de Mpox em 12 municípios",
+  "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/goias-registra-34-casos-de-mpox-em-12-municipios-15354280.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 34 casos · Brasil"
+ },
+ {
+  "id": "2afcb3893c4550",
+  "titulo": "Minas Gerais já registrou mais de 100 casos de Mpox em 2026",
+  "url": "https://g1.globo.com/mg/sul-de-minas/videos-jornal-da-eptv-2-edicao/video/minas-gerais-ja-registrou-mais-de-100-casos-de-mpox-em-2026-15354385.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 100 casos · Brasil"
  },
  {
   "id": "50fe566205e28e",
@@ -404,6 +474,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Doença pelo vírus Ebola (notificação imediata) · sem ocorrência relatada no título · internacional"
+ },
+ {
+  "id": "e8a10c5395d5c1",
+  "titulo": "Mers-CoV: China registra 3 casos e 1 morte por coronavírus ligado a camelos",
+  "url": "https://www.metropoles.com/mundo/mers-cov-china-registra-3-casos-e-1-morte-por-coronavirus-ligado-a-camelos",
+  "fonte_id": "metropoles-busca",
+  "fonte": "Metrópoles",
+  "sigla": "Metrópoles",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · morte · internacional"
  },
  {
   "id": "b4a3ab627174ad",
@@ -1843,6 +1936,119 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-21T22:37:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "8427881b11258c",
+  "titulo": "Ministérios da Saúde e de Portos e Aeroportos firmam acordo de dez anos para aprimorar transporte de órgãos pelo país",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerios-da-saude-e-de-portos-e-aeroportos-firmam-acordo-de-dez-anos-para-aprimorar-transporte-de-orgaos-pelo-pais",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e9f4fd9d2e3a71",
+  "titulo": "Celina envia à CLDF projeto que cria empresa para gerir passivos do BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558147-celina-envia-a-cldf-projeto-que-cria-empresa-para-gerir-passivos-do-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "96147cc80828f7",
+  "titulo": "Réveillon e posse presidencial abrem 300 vagas para ambulantes no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558018-reveillon-e-posse-presidencial-abrem-300-vagas-para-ambulantes-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ec8323b7edb8b1",
+  "titulo": "Empresa se manifesta sobre tiros em show do Forró Boys no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558108-empresa-se-manifesta-sobre-tiros-em-show-do-forro-boys-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "221412bcc21b8d",
+  "titulo": "Mulher é presa por estupro de vulnerável contra parentes em Sobradinho",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557969-mulher-e-presa-por-estupro-de-vulneravel-contra-parentes-em-sobradinho.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-22T03:55:17+00:00",
   "municipios": [
    "Distrito Federal"
   ],

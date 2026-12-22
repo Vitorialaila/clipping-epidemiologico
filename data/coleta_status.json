@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,19 +100,19 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 15,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
+   "Ministérios da Saúde e de Portos e Aeroportos firmam acordo de dez anos para aprimorar transporte de órgãos pelo país",
    "Ministério da Saúde inaugura unidade de saúde indígena em Grajaú, no Maranhão",
-   "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox",
-   "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados"
+   "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 0,
   "exemplos": [
    "Nav. ed. pt Retrospectiva 2026 Vacina",
    "Nav. ed. pt Retrospectiva 2026 Honoris Causa Tedros",
@@ -120,9 +120,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
    "Câmara aprova exigência de educador físico em academias; veja regras",
@@ -130,9 +130,9 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
-  "novos": 7,
+  "novos": 0,
   "exemplos": [
    "Extrato do 1º Termo Aditivo ao Contrato n.º 102/2025 – SES/GO",
    "Extrato da Portaria nº 3865/2025 – SES/GO",
@@ -140,9 +140,9 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
    "Helena, Cecília e Miguel foram os nomes mais registrados em 2026",
@@ -150,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-21T22:37:53+00:00",
-  "lidos": 525,
-  "novos": 7,
+  "em": "2026-12-22T03:55:17+00:00",
+  "lidos": 524,
+  "novos": 2,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
    "Mpox: bebê de 8 meses é internado em Teresina; estado tem 25 casos confirmados da doença",
@@ -160,9 +160,9 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-21T22:37:53+00:00",
-  "lidos": 142,
-  "novos": 0,
+  "em": "2026-12-22T03:55:17+00:00",
+  "lidos": 144,
+  "novos": 1,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
    "Número de pessoas infectadas com mpox no Distrito Federal salta para 144",
@@ -170,9 +170,9 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 25,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "São Paulo bate 1 mil casos de Mpox; filas para vacinação se formam em meio à falta de informações",
    "Como os médicos identificam que um paciente está correndo risco de morrer?",
@@ -180,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
@@ -190,8 +190,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-21T22:37:53+00:00",
-  "lidos": 61,
+  "em": "2026-12-22T03:55:17+00:00",
+  "lidos": 56,
   "novos": 0,
   "exemplos": [
    "Anthrax-infected hippo meat kills 5 people in Kenya",
@@ -200,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -210,9 +210,9 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 8,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
    "Estado do Clima, Extremos de Clima e Desastres no Brasil",
@@ -220,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 28,
   "novos": 0,
   "exemplos": [
    "Legislação/Competências",
    "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
-   "Reconhecida emergência em 31 cidades afetadas por desastres"
+   "Reconhecida emergência em 24 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-21T22:37:53+00:00",
+  "em": "2026-12-22T03:55:17+00:00",
   "lidos": 20,
-  "novos": 10,
+  "novos": 5,
   "exemplos": [
-   "Morre agente de custódia baleado por preso dentro de hospital no DF",
-   "Sinpol-DF lamenta morte de policial baleado por detento no Paranoá",
-   "Roubos em passagens subterrâneas do Plano Piloto caem 47%"
+   "Antes de tiroteio em hospital, preso tentou fugir da PM em Planaltina",
+   "Concurso do GDF abre 217 vagas para planejamento urbano e infraestrutura",
+   "Caminhão de coleta de lixo pega fogo na EPNB, próximo a Samambaia"
   ]
  }
 }
