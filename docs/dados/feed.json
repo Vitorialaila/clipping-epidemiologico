@@ -1,5 +1,42 @@
 [
  {
+  "t": "Cuiabá está entre as 6 capitais com alerta para aumento de casos de SRAG",
+  "u": "https://g1.globo.com/mt/mato-grosso/videos-bom-dia-mt/video/cuiaba-esta-entre-as-6-capitais-com-alerta-para-aumento-de-casos-de-srag-15358133.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 10.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Morte por mpox em Goiás: homem vivia com HIV e não tinha se vacinado contra doença, diz superintendente",
+  "u": "https://g1.globo.com/go/goias/noticia/2026/12/23/morte-por-mpox-em-goias-homem-vivia-com-hiv-e-nao-tinha-se-vacinado-contra-doenca-diz-superintendente.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "HIV/aids e IST"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Número de casos de MPOX na Região Norte do país chega a 50 pacientes",
   "u": "https://g1.globo.com/ap/amapa/videos-jornal-do-amapa-2-edicao/video/numero-de-casos-de-mpox-na-regiao-norte-do-pais-chega-a-50-pacientes-15357474.ghtml",
   "d": "2026-12-23",
@@ -16,6 +53,96 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Saúde investiga três casos suspeitos de mpox em Paranarama",
+  "u": "https://g1.globo.com/ma/maranhao/videos-bom-dia-mirante/video/saude-investiga-tres-casos-suspeitos-de-mpox-em-paranarama-15357778.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Segunda maior cidade da Bahia confirma mais três casos de Mpox e chega a oito registros",
+  "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/casos-de-mpox-na-bahia.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Santa Catarina tem mais de 1.600 casos confirmados de dengue neste ano",
+  "u": "https://g1.globo.com/sc/santa-catarina/videos-nsc-noticias/video/santa-catarina-tem-mais-de-1600-casos-confirmados-de-dengue-neste-ano-15357687.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Casos de mpox aumentam em AL e Sesau confirma 5 casos; quatro são em Maceió e um em Arapiraca",
+  "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/23/casos-de-mpox-aumentam-em-alagoas-e-sesau-confirma-cinco-casos-quatro-sao-em-maceio-e-um-em-arapiraca.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox no Natal, no Ano Novo e no Carnaval: beijo, abraço e academia transmitem? Veja orientações do Ministério da Saúde",
+  "u": "https://www.cnnbrasil.com.br/saude/mpox-no-natal-no-ano-novo-e-no-carnaval-beijo-abraco-e-academia-transmitem-veja-orientacoes-do-ministerio-da-saude/",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
@@ -36,6 +163,79 @@
   "c": "alerta"
  },
  {
+  "t": "Surto de sarampo entre Suíça e Alemanha põe mais de 70 em quarentena",
+  "u": "https://www.metropoles.com/mundo/surto-de-sarampo-entre-suica-e-alemanha-poe-mais-de-70-em-quarentena",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 8.5,
+  "se": "2026-51",
+  "r": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Mais cedo, uma…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Casa de três andares desaba na Grande São Paulo",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 8.5,
+  "se": "2026-51",
+  "r": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento . Ela foi socorrida pelo…",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Mato Grosso registra mais mortes por Covid do que por dengue em 2026",
+  "u": "https://g1.globo.com/mt/mato-grosso/videos-bom-dia-mt/video/mato-grosso-registra-mais-mortes-por-covid-do-que-por-dengue-em-2026-15358128.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue",
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Casos de Covid-19 triplicam em Registro, SP; prefeitura faz alerta e reforça orientações",
   "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/22/casos-de-covid-19-triplicam-em-registro-sp-prefeitura-faz-alerta-e-reforca-orientacoes.ghtml",
   "d": "2026-12-23",
@@ -52,6 +252,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Update to COVID-19 vaccine composition",
+  "u": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
