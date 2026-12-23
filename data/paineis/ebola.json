@@ -2,7 +2,7 @@
  "nome": "Ebola na RDC, 2026",
  "sigla": "EBOLA",
  "descricao": "Doença pelo vírus Bundibugyo na República Democrática do Congo. Casos e óbitos confirmados segundo o ECDC, até 22/12/2026.",
- "atualizado_em": "2026-12-23T12:06:27.588008",
+ "atualizado_em": "2026-12-23T17:48:18.306824",
  "fonte_dados": "ECDC",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -659,6 +659,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -750,6 +761,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -1008,6 +1030,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -1675,6 +1700,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -1766,6 +1802,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -2024,6 +2071,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -2582,6 +2632,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -2673,6 +2734,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -2931,6 +3003,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -3487,6 +3562,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -3578,6 +3664,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -3836,6 +3933,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {

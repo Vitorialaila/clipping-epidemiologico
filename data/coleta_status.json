@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 40,
-  "novos": 3,
+  "novos": 0,
   "exemplos": [
    "Update to COVID-19 vaccine composition",
    "IPC South Sudan food insecurity and malnutrition analysis",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,91 +90,67 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
-   "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and",
-   "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
  },
  "ms-noticias": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 15,
-  "novos": 0,
-  "exemplos": [
-   "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
-   "Inscrições abertas para o Aperfeiçoamento da Prática em Coordenação do Cuidado a partir da Atenção Primária à Saúde até ",
-   "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "fiocruz": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 10,
-  "novos": 3,
-  "exemplos": [
-   "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
-   "Radis de dezembro destaca experiência do Consultório na Rua do SUS",
-   "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7fd9acf484a0>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
    "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-   "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-   "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação"
+   "Anvisa proíbe venda de incensos, cosméticos e produto médico"
   ]
  },
  "ses-go": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "erro": "503 Server Error: Service Unavailable for url: https://goias.gov.br/saude/feed/"
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7fd9ae661220>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 3,
   "exemplos": [
-   "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
-   "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-   "Operação busca 15 suspeitos de planejar ataques em Brasília"
+   "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+   "Sobe para dois número de mortos em desabamento na Grande SP",
+   "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 484,
-  "novos": 7,
-  "exemplos": [
-   "Saúde investiga três casos suspeitos de mpox em Paranarama",
-   "Amapá registra caso suspeito de Mpox em 2026",
-   "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20surto%20OR%20%22casos%20confirmados%22%20OR%20%22caso%20confirmado%22%20OR%20%22primeiro%20caso%22%20OR%20%22aulas%20suspensas%22%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "metropoles-busca": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 139,
+  "em": "2026-12-23T20:39:55+00:00",
+  "lidos": 136,
   "novos": 1,
   "exemplos": [
+   "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
-   "Mpox: Goiás confirma primeira morte pela doença no estado",
    "Academias e saunas: ministério pede que espaços alertem contra mpox"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 24,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
-   "Mpox no Natal, no Ano Novo e no Carnaval: beijo, abraço e academia transmitem? Veja orientações do Ministério da Saúde",
-   "Câncer de mama: da mastectomia radical à possibilidade de não operar",
-   "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos"
+   "Pembrolizumabe: Saúde conclui negociação para ampliar acesso à imunoterapia de alto custo contra câncer no SUS",
+   "CNN Brasil renova parceria com Dr. Roberto Kalil e prepara novidades para o CNN Sinais Vitais",
+   "Mpox no Natal, no Ano Novo e no Carnaval: beijo, abraço e academia transmitem? Veja orientações do Ministério da Saúde"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -184,8 +160,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 40,
+  "em": "2026-12-23T20:39:55+00:00",
+  "lidos": 41,
   "novos": 0,
   "exemplos": [
    "CDC estimates it will take three to seven years for US to regain measles elimination status",
@@ -194,37 +170,31 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 9,
-  "novos": 0,
-  "exemplos": [
-   "Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior",
-   "Previsão de chuvas mantêm atenção às lavouras de feijão no Paraná e em Santa Catarina",
-   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7fd9ad150890>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
  },
  "cemaden": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "lidos": 8,
-  "novos": 0,
-  "exemplos": [
-   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
-   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
-   "5. Agrometeorologia e Incêndios Florestais"
-  ]
+  "em": "2026-12-23T20:39:55+00:00",
+  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "defesa-civil-busca": {
-  "em": "2026-12-23T14:53:13+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Defesa%20Civil%22%20alerta%20chuvas%20OR%20calor%20OR%20seca%20OR%20inc%C3%AAndio%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-23T20:39:55+00:00",
+  "lidos": 26,
+  "novos": 7,
+  "exemplos": [
+   "Reconhecida emergência em 27 cidades afetadas por desastres",
+   "Reconhecida emergência em 24 cidades afetadas por desastres",
+   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres"
+  ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-23T14:53:13+00:00",
+  "em": "2026-12-23T20:39:55+00:00",
   "lidos": 20,
-  "novos": 16,
+  "novos": 11,
   "exemplos": [
    "Rede extremista que planejava ataques na posse de Lula é alvo de operação",
-   "Homenagens a um herói: agente de custódia é enterrado sob comoção",
-   "IPCA-15 acelera em Brasília e fecha o ano impulsionado por transportes"
+   "Ministros e autoridades eram alvos de integrantes de rede extremista",
+   "Morre em Brasília o pediatra e neonatologista Murilo Secunho, aos 77 anos"
   ]
  }
 }

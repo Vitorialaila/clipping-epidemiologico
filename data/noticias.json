@@ -1,5 +1,108 @@
 [
  {
+  "id": "3ce9fdf08799da",
+  "titulo": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
+  "url": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura Municipal de Duque de Caxias",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "emite alerta"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "d3aaf65138cbb5",
+  "titulo": "Defesa Civil de Ibatiba alerta para onda de calor e reforça cuidados durante o verão",
+  "url": "https://www.ibatiba.es.gov.br/noticia/ler/3311/defesa-civil-de-ibatiba-alerta-para-onda-de-calor-e-reforca-cuidados-durante-o-verao",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "8024816b68f1b3",
+  "titulo": "Defesa Civil alerta para baixa umidade do ar e temperaturas de até 38°C em Juazeiro",
+  "url": "https://www.juazeiro.ba.gov.br/defesa-civil-alerta-para-baixa-umidade-do-ar-e-temperaturas-de-ate-38c-em-juazeiro/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura Municipal de Juazeiro - BA",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "baixa umidade",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "00384a543f17d5",
+  "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres. Elas seriam a mãe e a avó da adolescente de 17 anos que foi resgatada, com vida, mais cedo. Com a ajuda de cães farejadores, os bombeiros prosseguem com as buscas pelo pai da jovem, que ainda estaria sob os escombros.",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "desabamento"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · mortos · Brasil"
+ },
+ {
   "id": "b43077e5021504",
   "titulo": "Cuiabá está entre as 6 capitais com alerta para aumento de casos de SRAG",
   "url": "https://g1.globo.com/mt/mato-grosso/videos-bom-dia-mt/video/cuiaba-esta-entre-as-6-capitais-com-alerta-para-aumento-de-casos-de-srag-15358133.ghtml",
@@ -48,6 +151,81 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · Morte · Brasil"
+ },
+ {
+  "id": "30fab9f97dca22",
+  "titulo": "Colatina está sob alerta de onda de calor até segunda-feira (28)",
+  "url": "https://www.colatina.es.gov.br/detalhe-da-materia/info/3525/colatina-esta-sob-alerta-de-onda-de-calor-ate-segunda-feira-28/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura Municipal de Colatina",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "4b3aa0e01777af",
+  "titulo": "Em meio a onda de calor, Campinas deve chegar a 35º C; veja orientações",
+  "url": "https://campinas.sp.gov.br/noticias/em-meio-a-onda-de-calor-campinas-deve-chegar-a-35-c-veja-orientacoes-157671",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Campinas",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "b78c9cd09fac6a",
+  "titulo": "Onda de calor no Natal exige atenção da população em Rio Preto",
+  "url": "https://www.riopreto.sp.gov.br/noticias/onda-de-calor-no-natal-exige-atencao-da-populacao-em-rio-preto",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de São José do Rio Preto (SP)",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "e8bf9bb4ad7621",
@@ -188,6 +366,31 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "06c553f73edcb3",
+  "titulo": "El Niño deve influenciar o verão: previsão aponta mais calor e chuva em Jundiaí e região",
+  "url": "https://jundiai.sp.gov.br/noticias/2026/12/23/el-nino-deve-influenciar-o-verao-previsao-aponta-mais-calor-e-chuva-em-jundiai-e-regiao/?apenas_conteudo=S",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Jundiaí",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "previsao"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "ed636a5fdc3752",
@@ -335,6 +538,29 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "COVID-19 (notificação imediata) · Casos de Covid-19 · Brasil"
+ },
+ {
+  "id": "7fa0c112201821",
+  "titulo": "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
+  "url": "https://www.metropoles.com/sao-paulo/governo-confirma-7-casos-de-leptospirose-em-atibaia-apos-corrida-na-lama",
+  "fonte_id": "metropoles-busca",
+  "fonte": "Metrópoles",
+  "sigla": "Metrópoles",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Leptospirose"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Leptospirose (notificação semanal) · confirma · Brasil"
  },
  {
   "id": "db5039cacdd8af",
@@ -828,6 +1054,324 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-23T14:53:13+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6384ed987a88e6",
+  "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha.",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "54c6cdb0d9b965",
+  "titulo": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial.",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c3588f8e87c563",
+  "titulo": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi vistoriado em todo o país.",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e77be2c13acd35",
+  "titulo": "Ministros e autoridades eram alvos de integrantes de rede extremista",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558854-ministros-e-autoridades-eram-alvos-de-integrantes-de-rede-extremista.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "cf95f24039638d",
+  "titulo": "Morre em Brasília o pediatra e neonatologista Murilo Secunho, aos 77 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559053-morre-em-brasilia-o-pediatra-e-neonatologista-murilo-secunho-aos-77-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4abf53377d1ad7",
+  "titulo": "Obituário: 36 funerais nesta quarta-feira (23/12); confira a lista",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559051-obituario-36-funerais-nesta-quarta-feira-23-12-confira-a-lista.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "23d13f2032e38e",
+  "titulo": "Distritais debatem criação de empresa para gerir passivos do BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559035-distritais-debatem-criacao-de-empresa-para-gerir-passivos-do-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0a4a791cd287ee",
+  "titulo": "\"O recado é que estamos atentos\", afirma secretário de Segurança do DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559013-o-recado-e-que-estamos-atentos-afirma-secretario-de-seguranca-do-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f2eb5c9330b144",
+  "titulo": "Projeto que cria empresa para gerir passivos do BRB recebe 81 emendas na CLDF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559000-projeto-que-cria-empresa-para-gerir-passivos-do-brb-recebe-81-emendas-na-cldf.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "79e454a9c3ec9e",
+  "titulo": "Celina Leão participa de almoço natalino com pessoas em situação de rua",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558896-celina-leao-participa-de-almoco-natalino-com-pessoas-em-situacao-de-rua.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "8e742ff06ec405",
+  "titulo": "Vídeo: mãe denuncia filho que chegou em casa com cabeça humana em caixa",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558831-video-mae-denuncia-filho-que-chegou-em-casa-com-cabeca-humana-em-caixa.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6fa6d89eacff17",
+  "titulo": "BRB: Celina afirma que empresa pública irá garantir os depósitos judiciais",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558856-brb-celina-afirma-que-empresa-publica-ira-garantir-os-depositos-judiciais.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4716a99b5e6325",
+  "titulo": "Ex-policial, CAC e instrutor de tiro estavam entre suspeitos de ataque",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558843-ex-policial-cac-e-instrutor-de-tiro-estavam-entre-suspeitos-de-ataque.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f594beb5a85a60",
+  "titulo": "Grupo extremista tinha banco de talentos para organizar ataques",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558837-grupo-extremista-tinha-banco-de-talentos-para-organizar-ataques.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T20:39:55+00:00",
   "municipios": [
    "Distrito Federal"
   ],

@@ -1,5 +1,77 @@
 [
  {
+  "t": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
+  "u": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Duque de Caxias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de Ibatiba alerta para onda de calor e reforça cuidados durante o verão",
+  "u": "https://www.ibatiba.es.gov.br/noticia/ler/3311/defesa-civil-de-ibatiba-alerta-para-onda-de-calor-e-reforca-cuidados-durante-o-verao",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "PREFEITURA MUNICIPAL DE IBATIBA - ES",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta para baixa umidade do ar e temperaturas de até 38°C em Juazeiro",
+  "u": "https://www.juazeiro.ba.gov.br/defesa-civil-alerta-para-baixa-umidade-do-ar-e-temperaturas-de-ate-38c-em-juazeiro/",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Juazeiro - BA",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Sobe para dois número de mortos em desabamento na Grande SP",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres. Elas…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Cuiabá está entre as 6 capitais com alerta para aumento de casos de SRAG",
   "u": "https://g1.globo.com/mt/mato-grosso/videos-bom-dia-mt/video/cuiaba-esta-entre-as-6-capitais-com-alerta-para-aumento-de-casos-de-srag-15358133.ghtml",
   "d": "2026-12-23",
@@ -35,6 +107,60 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Colatina está sob alerta de onda de calor até segunda-feira (28)",
+  "u": "https://www.colatina.es.gov.br/detalhe-da-materia/info/3525/colatina-esta-sob-alerta-de-onda-de-calor-ate-segunda-feira-28/",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura Municipal de Colatina",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Em meio a onda de calor, Campinas deve chegar a 35º C; veja orientações",
+  "u": "https://campinas.sp.gov.br/noticias/em-meio-a-onda-de-calor-campinas-deve-chegar-a-35-c-veja-orientacoes-157671",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campinas",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Onda de calor no Natal exige atenção da população em Rio Preto",
+  "u": "https://www.riopreto.sp.gov.br/noticias/onda-de-calor-no-natal-exige-atencao-da-populacao-em-rio-preto",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de São José do Rio Preto (SP)",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Número de casos de MPOX na Região Norte do país chega a 50 pacientes",
@@ -141,6 +267,24 @@
   "se": "2026-51",
   "r": "",
   "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "El Niño deve influenciar o verão: previsão aponta mais calor e chuva em Jundiaí e região",
+  "u": "https://jundiai.sp.gov.br/noticias/2026/12/23/el-nino-deve-influenciar-o-verao-previsao-aponta-mais-calor-e-chuva-em-jundiai-e-regiao/?apenas_conteudo=S",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Jundiaí",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
   "m": [],
   "c": "monitoramento"
  },
@@ -252,6 +396,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
+  "u": "https://www.metropoles.com/sao-paulo/governo-confirma-7-casos-de-leptospirose-em-atibaia-apos-corrida-na-lama",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Update to COVID-19 vaccine composition",

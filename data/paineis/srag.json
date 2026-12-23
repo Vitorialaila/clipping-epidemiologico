@@ -2,7 +2,7 @@
  "nome": "SRAG no Brasil e no Distrito Federal",
  "sigla": "SRAG",
  "descricao": "Casos de síndrome respiratória aguda grave por semana de início de sintomas, segundo o InfoGripe. Última semana: SE 50/2026 (13/12 a 19/12/2026).",
- "atualizado_em": "2026-12-23T12:06:17.928853",
+ "atualizado_em": "2026-12-23T17:47:29.498004",
  "fonte_dados": "InfoGripe",
  "serie_temporal": [],
  "distribuicao_geografica": [],
@@ -968,6 +968,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -1059,6 +1070,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -1317,6 +1339,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -15815,6 +15840,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -15906,6 +15942,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -16164,6 +16211,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -17092,6 +17142,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -17183,6 +17244,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -17441,6 +17513,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
@@ -18476,6 +18551,17 @@
         "type": "pie"
        }
       ],
+      "quiver": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "quiver"
+       }
+      ],
       "scatter3d": [
        {
         "line": {
@@ -18567,6 +18653,17 @@
          "solidity": 0.2
         },
         "type": "scatter"
+       }
+      ],
+      "scatterternarygl": [
+       {
+        "marker": {
+         "colorbar": {
+          "outlinewidth": 0,
+          "ticks": ""
+         }
+        },
+        "type": "scatterternarygl"
        }
       ],
       "scatterternary": [
@@ -18825,6 +18922,9 @@
        "align": "left"
       },
       "hovermode": "closest",
+      "map": {
+       "style": "light"
+      },
       "paper_bgcolor": "white",
       "plot_bgcolor": "white",
       "polar": {
