@@ -1,5 +1,59 @@
 [
  {
+  "t": "Número de casos de MPOX na Região Norte do país chega a 50 pacientes",
+  "u": "https://g1.globo.com/ap/amapa/videos-jornal-do-amapa-2-edicao/video/numero-de-casos-de-mpox-na-regiao-norte-do-pais-chega-a-50-pacientes-15357474.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de Covid-19 triplicam em Registro, SP; prefeitura faz alerta e reforça orientações",
+  "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/22/casos-de-covid-19-triplicam-em-registro-sp-prefeitura-faz-alerta-e-reforca-orientacoes.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
   "u": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
   "d": "2026-12-22",

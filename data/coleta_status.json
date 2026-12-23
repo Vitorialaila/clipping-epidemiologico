@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,11 +10,17 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-23T00:28:18+00:00",
-  "erro": "404 Client Error: Not Found for url: https://www.who.int/api/news/newsitems?sf_culture=en&$orderby=PublicationDateAndTime%20desc&$top=40"
+  "em": "2026-12-23T07:13:25+00:00",
+  "lidos": 40,
+  "novos": 0,
+  "exemplos": [
+   "New foresight report explores future of dual-use research",
+   "Approaching evaluation as a tool for change",
+   "Evaluation of WHO's contribution in Armenia 2020–2024"
+  ]
  },
  "opas-alertas": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -24,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -34,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -44,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -54,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -64,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -74,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -84,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -94,9 +100,9 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 15,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
    "Inscrições abertas para o Aperfeiçoamento da Prática em Coordenação do Cuidado a partir da Atenção Primária à Saúde até ",
@@ -104,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -114,9 +120,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Goiás registra primeira morte por Mpox; 26 casos são investigados",
    "Anvisa proíbe venda de incensos, cosméticos e produto médico",
@@ -124,9 +130,9 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Programa Nascer HEJ encerra o ano aproximando gestantes da unidade hospitalar",
    "Cursos aplicáveis às VISAS",
@@ -134,7 +140,7 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -144,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-23T00:28:18+00:00",
-  "lidos": 488,
-  "novos": 2,
+  "em": "2026-12-23T07:13:25+00:00",
+  "lidos": 483,
+  "novos": 3,
   "exemplos": [
    "Amapá registra caso suspeito de Mpox em 2026",
    "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico",
@@ -154,19 +160,19 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-23T00:28:18+00:00",
-  "lidos": 131,
+  "em": "2026-12-23T07:13:25+00:00",
+  "lidos": 143,
   "novos": 0,
   "exemplos": [
    "Mpox: com 932 casos e 2 mortes em SP, veja quem pode se vacinar no estado",
-   "Academias e saunas: ministério pede que espaços alertem contra mpox",
-   "Número de pessoas infectadas com mpox no Distrito Federal salta para 144"
+   "Mpox: Goiás confirma primeira morte pela doença no estado",
+   "Academias e saunas: ministério pede que espaços alertem contra mpox"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 24,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
    "Vacinação contra Mpox em 2026 se aproxima do total de 2023, ano com mais doses aplicadas; Ministério aceitou mais 127 mi",
@@ -174,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -184,9 +190,9 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-23T00:28:18+00:00",
-  "lidos": 44,
-  "novos": 1,
+  "em": "2026-12-23T07:13:25+00:00",
+  "lidos": 43,
+  "novos": 0,
   "exemplos": [
    "CDC estimates it will take three to seven years for US to regain measles elimination status",
    "Anthrax-infected hippo meat kills 5 people in Kenya",
@@ -194,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -204,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,19 +220,13 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-23T00:28:18+00:00",
-  "lidos": 23,
-  "novos": 4,
-  "exemplos": [
-   "Último Bate-Papo com a Defesa Civil do ano debate criação do Centro Nacional de Emergências Ambientais e Climáticas — Mi",
-   "Reconhecida emergência em 27 cidades afetadas por desastres",
-   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres"
-  ]
+  "em": "2026-12-23T07:13:25+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Defesa%20Civil%22%20alerta%20chuvas%20OR%20calor%20OR%20seca%20OR%20inc%C3%AAndio%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "correio-braziliense-df": {
-  "em": "2026-12-23T00:28:18+00:00",
+  "em": "2026-12-23T07:13:25+00:00",
   "lidos": 22,
-  "novos": 9,
+  "novos": 0,
   "exemplos": [
    "Cerca de 300 pessoas se despedem de agente de custódia morto no Paranoá",
    "BRB: parte dos deputados vai votar a criação de estatal de forma remota",
