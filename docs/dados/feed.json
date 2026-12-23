@@ -22,6 +22,45 @@
   "c": "alerta"
  },
  {
+  "t": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox",
+   "HIV/aids e IST"
+  ],
+  "p": 15.0,
+  "se": "2026-51",
+  "r": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A…",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "DF tem seis novos pontos de vacinação contra mpox",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558608-df-tem-seis-novos-pontos-de-vacinacao-contra-mpox.html",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
   "u": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
   "d": "2026-12-22",
@@ -38,6 +77,24 @@
   "i": "mosquito",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
@@ -74,6 +131,61 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Viçosa confirma primeiro caso de Mpox e investiga outro suspeito",
+  "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/22/vicosa-confirma-primeiro-caso-de-mpox-e-investiga-outro-suspeito.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+  "u": "https://www.cnnbrasil.com.br/saude/goias-confirma-a-primeira-morte-por-mpox-e-brasil-ja-chega-a-6-obitos/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta para temperaturas elevadas e possibilidade de temporais nos primeiros dias do verão em São Paulo",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-temperaturas-elevadas-e-possibilidade-de-temporais-nos-primeiros-dias-do-verao-em-sao-paulo/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
@@ -276,6 +388,43 @@
   "c": "monitoramento"
  },
  {
+  "t": "Natal será marcado por calor intenso e temporais isolados em Santa Catarina",
+  "u": "https://defesacivil.sc.gov.br/natal-sera-marcado-por-calor-intenso-e-temporais-isolados-em-santa-catarina/",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "EUA anunciam plano de cinco pontos para conter avanço do sarampo após 22 mortes",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/22/eua-anunciam-plano-de-cinco-pontos-para-conter-avanco-do-sarampo-apos-22-mortes.ghtml",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Américas",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 8.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Passo Fundo investiga possível morte por dengue",
   "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-cruz-alta-erechim-passo-fundo-e-santa-rosa/video/passo-fundo-investiga-possivel-morte-por-dengue-15354778.ghtml",
   "d": "2026-12-22",
@@ -420,6 +569,24 @@
   "c": "monitoramento"
  },
  {
+  "t": "How Long Will It Take to Re-Eliminate Measles?",
+  "u": "https://www.cnn.com/audio/podcasts/5-things/episodes/5e23f12e-b04d-11f0-a7a7-336ec8bc93e9",
+  "d": "2026-12-22",
+  "df": "22 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Internacional",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Santa Catarina tem 53 casos confirmados de Mpox em 2026",
   "u": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/santa-catarina-tem-53-casos-confirmados-de-mpox-em-2026-15352272.ghtml",
   "d": "2026-12-21",
@@ -474,6 +641,25 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina",
+  "u": "https://noticias.sc.gov.br/verao-comeca-com-onda-de-calor-e-possibilidade-de-temporais-isolados-em-santa-catarina/",
+  "d": "2026-12-21",
+  "df": "21 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Santa Catarina",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Secretaria de Vigilância em Saúde monitora casos de Mpox e orienta população",

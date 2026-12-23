@@ -30,6 +30,59 @@
   "motivo": "Mpox (notificação imediata) · alta de casos · DF e RIDE"
  },
  {
+  "id": "ce64e0053e5c32",
+  "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV.",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 15.0,
+  "agravos": [
+   "Mpox",
+   "HIV/aids e IST"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "casos confirmados",
+   "obito",
+   "investigacao"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · morte · Brasil"
+ },
+ {
+  "id": "f541fceac94944",
+  "titulo": "DF tem seis novos pontos de vacinação contra mpox",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558608-df-tem-seis-novos-pontos-de-vacinacao-contra-mpox.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 12.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · DF e RIDE"
+ },
+ {
   "id": "28c8330bccf512",
   "titulo": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
   "url": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
@@ -54,6 +107,32 @@
   ],
   "categoria": "alerta",
   "motivo": "Doença de Chagas aguda (notificação imediata) · surto · Brasil"
+ },
+ {
+  "id": "6d2dc4fc49639c",
+  "titulo": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano",
+  "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "bdff144224e494",
@@ -105,6 +184,82 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · mortes · Brasil"
+ },
+ {
+  "id": "124a912995d7d9",
+  "titulo": "Viçosa confirma primeiro caso de Mpox e investiga outro suspeito",
+  "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/22/vicosa-confirma-primeiro-caso-de-mpox-e-investiga-outro-suspeito.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "bb95e9592f8b90",
+  "titulo": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+  "url": "https://www.cnnbrasil.com.br/saude/goias-confirma-a-primeira-morte-por-mpox-e-brasil-ja-chega-a-6-obitos/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "obitos"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "cb8ba5c934f52b",
+  "titulo": "Defesa Civil alerta para temperaturas elevadas e possibilidade de temporais nos primeiros dias do verão em São Paulo",
+  "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-temperaturas-elevadas-e-possibilidade-de-temporais-nos-primeiros-dias-do-verao-em-sao-paulo/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "14817ae500cb01",
@@ -362,6 +517,53 @@
   "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
  },
  {
+  "id": "8319954f91e1ec",
+  "titulo": "Natal será marcado por calor intenso e temporais isolados em Santa Catarina",
+  "url": "https://defesacivil.sc.gov.br/natal-sera-marcado-por-calor-intenso-e-temporais-isolados-em-santa-catarina/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil - SC",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "71e2251a084730",
+  "titulo": "EUA anunciam plano de cinco pontos para conter avanço do sarampo após 22 mortes",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/22/eua-anunciam-plano-de-cinco-pontos-para-conter-avanco-do-sarampo-apos-22-mortes.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 8.5,
+  "agravos": [
+   "Sarampo"
+  ],
+  "escopo": "Américas",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Sarampo (notificação imediata) · mortes · Américas"
+ },
+ {
   "id": "054cc040caf1b6",
   "titulo": "Passo Fundo investiga possível morte por dengue",
   "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-cruz-alta-erechim-passo-fundo-e-santa-rosa/video/passo-fundo-investiga-possivel-morte-por-dengue-15354778.ghtml",
@@ -535,6 +737,29 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-22T19:18:09+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Sarampo"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Sarampo (notificação imediata) · sem ocorrência relatada no título · internacional"
+ },
+ {
+  "id": "484793ad27c417",
+  "titulo": "How Long Will It Take to Re-Eliminate Measles?",
+  "url": "https://www.cnn.com/audio/podcasts/5-things/episodes/5e23f12e-b04d-11f0-a7a7-336ec8bc93e9",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
   "municipios": [],
   "pontuacao": 6.5,
   "agravos": [
@@ -1572,6 +1797,299 @@
   "motivo": ""
  },
  {
+  "id": "377878c919e131",
+  "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "068d5bbba4b41e",
+  "titulo": "Inscrições abertas para o Aperfeiçoamento da Prática em Coordenação do Cuidado a partir da Atenção Primária à Saúde até 4 de janeiro",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/inscricoes-abertas-para-o-aperfeicoamento-da-pratica-em-coordenacao-do-cuidado-a-partir-da-atencao-primaria-a-saude-ate-4-de-janeiro",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "1d67fbffbf16d0",
+  "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen.",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4cbe872c572590",
+  "titulo": "Programa Nascer HEJ encerra o ano aproximando gestantes da unidade hospitalar",
+  "url": "https://goias.gov.br/saude/programa-nascer-hej-encerra-o-ano-aproximando-gestantes-da-unidade-hospitalar/",
+  "fonte_id": "ses-go",
+  "fonte": "SES-GO | Notícias",
+  "sigla": "SES-GO",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Ação se consolidou como principal estratégia de humanização, vínculo e educação em saúde para gestantes no sudoeste goiano",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ee1c3737a770f3",
+  "titulo": "Cursos aplicáveis às VISAS",
+  "url": "https://goias.gov.br/saude/cursos-aplicaveis-as-visas/",
+  "fonte_id": "ses-go",
+  "fonte": "SES-GO | Notícias",
+  "sigla": "SES-GO",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Introdução à Vigilância SanitáriaPlataforma: EV.G/EnapCarga Horária: 100 hLink: https://www.escolavirtual.gov.br/curso/117 Segurança do Paciente e Qualidade em Serviços de SaúdePlataforma: EV.G/EnapCarga Horária: 100 hLink: https://www.escolavirtual.gov.br/curso/236 Boas Práticas de Manipulação em Serviços de AlimentaçãoPlataforma: EV.G/EnapCarga Horária 12hLink: https://www.escolavirtual.gov.br/curso/287 Harmonização do Conteúdo de Relatórios de Inspeção em Distribuidoras, Importadoras e Armazenadoras de Produtos para SaúdePlataforma: AVA ANVISACarga Horária: 8hLink: […]",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "32bba95aa079d4",
+  "titulo": "Templo da Boa Vontade promove Réveillon Espiritual gratuito",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558524-templo-da-boa-vontade-promove-reveillon-espiritual-gratuito.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "98d509fb745b34",
+  "titulo": "Homem é preso com arma israelense .9mm e 2 kg de maconha no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558611-homem-e-preso-com-arma-israelense-9mm-e-2-kg-de-maconha-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "1f0d11d0812de1",
+  "titulo": "Paradas gastronômicas tradicionais nas estradas saindo de Brasília",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558587-paradas-gastronomicas-tradicionais-nas-estradas-saindo-de-brasilia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "8590a9424e83fa",
+  "titulo": "Carros elétricos e híbridos terão isenção de IPVA no DF em 2027",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558580-carros-eletricos-e-hibridos-terao-isencao-de-ipva-no-df-em-2027.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "493724f29a3164",
+  "titulo": "Celina Leão anuncia repasse de R$ 11 milhões a creches no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558564-celina-leao-anuncia-repasse-de-rs-11-milhoes-a-creches-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "bd4533e80b9b50",
+  "titulo": "Oferta de ônibus será reforçada na véspera de Natal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558539-oferta-de-onibus-sera-reforcada-na-vespera-de-natal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6dcc6313200dfb",
+  "titulo": "Rodoviários de cooperativa fazem paralisação nesta terça-feira (22)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558527-rodoviarios-de-cooperativa-fazem-paralisacao-nesta-terca-feira-22.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0fa0efb956dc37",
+  "titulo": "Saidão de Natal libera 1.521 presos do semiaberto no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558519-saidao-de-natal-libera-1-521-presos-do-semiaberto-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-22",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "072aa2a6aecc75",
   "titulo": "Santa Catarina tem 53 casos confirmados de Mpox em 2026",
   "url": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/santa-catarina-tem-53-casos-confirmados-de-mpox-em-2026-15352272.ghtml",
@@ -1645,6 +2163,32 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
+ },
+ {
+  "id": "3b9fe35eb3e932",
+  "titulo": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina",
+  "url": "https://noticias.sc.gov.br/verao-comeca-com-onda-de-calor-e-possibilidade-de-temporais-isolados-em-santa-catarina/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Santa Catarina",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-21",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-23T00:28:18+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "06797b256280b0",
