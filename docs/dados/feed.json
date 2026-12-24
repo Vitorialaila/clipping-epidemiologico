@@ -54,6 +54,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil emite alerta de onda de calor para Juiz de Fora até 31 de dezembro",
+  "u": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90237",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Juiz de Fora (PJF)",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/23/casos-de-mpox-no-brasil-estao-em-tendencia-de-queda-mas-ha-alerta-para-ne-e-rs.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Sobe para dois número de mortos em desabamento na Grande SP",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
   "d": "2026-12-23",
@@ -161,6 +197,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Onda de calor atinge a região nesta quarta e quinta-feira; Defesa Civil de Içara orienta população",
+  "u": "https://www.icara.sc.gov.br/noticias/noticia?post=onda-de-calor-atinge-a-regiao-nesta-quarta-e-quinta-feira-defesa-civil-de-icara-orienta-populacao-42683",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Município de Içara",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Número de casos de MPOX na Região Norte do país chega a 50 pacientes",
@@ -289,6 +343,60 @@
   "c": "monitoramento"
  },
  {
+  "t": "Petrolina confirma quinto caso de Mpox e registra 12 notificações da doença",
+  "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/23/petrolina-confirma-quinto-caso-de-mpox-e-registra-12-notificacoes-da-doenca.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox avança e Espírito Santo confirma 59 casos",
+  "u": "https://g1.globo.com/es/espirito-santo/videos-estv-2-edicao/video/mpox-avanca-e-espirito-santo-confirma-59-casos-15359821.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Bahia registra 97 casos de Mpox em 2026",
+  "u": "https://g1.globo.com/ba/bahia/videos-jornal-da-manha/video/bahia-registra-97-casos-de-mpox-em-2026-15360011.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
   "u": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
   "d": "2026-12-23",
@@ -404,6 +512,24 @@
   "df": "23 dez 2026",
   "f": "Metrópoles",
   "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Leptospirose"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Governo de SP confirma sete casos de leptospirose após corrida na lama em Atibaia; outros 41 casos são investigados",
+  "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/23/governo-de-sp-confirma-sete-casos-de-leptospirose-apos-corrida-na-lama-em-atibaia-outros-41-casos-sao-investigados.ghtml",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "G1",
+  "fn": "G1",
   "e": "Brasil",
   "a": [
    "Leptospirose"

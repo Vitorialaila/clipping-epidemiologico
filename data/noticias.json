@@ -78,6 +78,57 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "5a7f6ff0d13fc5",
+  "titulo": "Defesa Civil emite alerta de onda de calor para Juiz de Fora até 31 de dezembro",
+  "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90237",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Juiz de Fora (PJF)",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "emite alerta"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "2ecbc7425bcdcf",
+  "titulo": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/23/casos-de-mpox-no-brasil-estao-em-tendencia-de-queda-mas-ha-alerta-para-ne-e-rs.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "tendencia"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Casos de Mpox · Brasil"
+ },
+ {
   "id": "00384a543f17d5",
   "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
@@ -226,6 +277,31 @@
   ],
   "categoria": "monitoramento",
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "925a82f7f0808d",
+  "titulo": "Onda de calor atinge a região nesta quarta e quinta-feira; Defesa Civil de Içara orienta população",
+  "url": "https://www.icara.sc.gov.br/noticias/noticia?post=onda-de-calor-atinge-a-regiao-nesta-quarta-e-quinta-feira-defesa-civil-de-icara-orienta-populacao-42683",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Município de Içara",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "atencao",
+  "motivo": "Saúde ambiental e clima · atinge · Brasil"
  },
  {
   "id": "e8bf9bb4ad7621",
@@ -393,6 +469,75 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "0ec670d98db6ff",
+  "titulo": "Petrolina confirma quinto caso de Mpox e registra 12 notificações da doença",
+  "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/23/petrolina-confirma-quinto-caso-de-mpox-e-registra-12-notificacoes-da-doenca.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "2b1e03749e678a",
+  "titulo": "Mpox avança e Espírito Santo confirma 59 casos",
+  "url": "https://g1.globo.com/es/espirito-santo/videos-estv-2-edicao/video/mpox-avanca-e-espirito-santo-confirma-59-casos-15359821.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · avança · Brasil"
+ },
+ {
+  "id": "7b1fab64637f1b",
+  "titulo": "Bahia registra 97 casos de Mpox em 2026",
+  "url": "https://g1.globo.com/ba/bahia/videos-jornal-da-manha/video/bahia-registra-97-casos-de-mpox-em-2026-15360011.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 97 casos · Brasil"
+ },
+ {
   "id": "ed636a5fdc3752",
   "titulo": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
   "url": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
@@ -552,6 +697,29 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Leptospirose"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "atencao",
+  "motivo": "Leptospirose (notificação semanal) · confirma · Brasil"
+ },
+ {
+  "id": "59dbec24851d68",
+  "titulo": "Governo de SP confirma sete casos de leptospirose após corrida na lama em Atibaia; outros 41 casos são investigados",
+  "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/23/governo-de-sp-confirma-sete-casos-de-leptospirose-apos-corrida-na-lama-em-atibaia-outros-41-casos-sao-investigados.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
   "municipios": [],
   "pontuacao": 7.5,
   "agravos": [
@@ -1372,6 +1540,167 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-23T20:39:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "719227f0177513",
+  "titulo": "Confira locais para admirar a superlua em Brasília, a maior desde 2019",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559098-confira-locais-para-admirar-a-superlua-em-brasilia-a-maior-desde-2019.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "55ea8295077972",
+  "titulo": "Empresa para gerir passivos do BRB é aprovada na CLDF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559115-empresa-para-gerir-passivos-do-brb-e-aprovada-na-cldf.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9c325c37d49408",
+  "titulo": "Celina reduz tempo mínimo para promoção de policiais militares",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559112-celina-reduz-tempo-minimo-para-promocao-de-policiais-militares.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2dd63211c7163f",
+  "titulo": "\"Mais um passo para garantir o futuro do BRB\", celebra Celina durante votação",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559125-mais-um-passo-para-garantir-o-futuro-do-brb-celebra-celina-durante-votacao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "49b21604e611be",
+  "titulo": "Suspeitos de integrar grupo especializado em roubo de canetas emagrecedoras são presos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559085-suspeitos-de-integrar-grupo-especializado-em-roubo-de-canetas-emagrecedoras-sao-presos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9aa5cb998fa907",
+  "titulo": "PMDF prende homem por tráfico de drogas em Santa Maria",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559109-pmdf-prende-homem-por-trafico-de-drogas-em-santa-maria.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "22ab143f645787",
+  "titulo": "CLDF aprova em 1º turno criação de empresa para gerir passivos do BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559090-cldf-aprova-em-1-turno-criacao-de-empresa-para-gerir-passivos-do-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T01:27:26+00:00",
   "municipios": [
    "Distrito Federal"
   ],
