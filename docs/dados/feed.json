@@ -1,5 +1,171 @@
 [
  {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando em Caçapava do Sul",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d20c2a345e",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Covid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz",
+  "u": "https://www.cnnbrasil.com.br/saude/covid-19-grave-sobe-em-13-estados-e-desacelera-no-df-e-na-ba-nao-ha-evidencia-de-que-nova-linhagem-escape-da-vacina-diz-fiocruz/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Amazonas registra 48 casos de sarampo; quase 90% dos infectados não estavam vacinados",
+  "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/amazonas-registra-48-casos-de-sarampo-quase-90percent-dos-infectados-nao-estavam-vacinados.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Sarampo"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Casos de Mpox são confirmados em Silvânia",
+  "u": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/casos-de-mpox-sao-confirmados-em-silvania-15361083.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
+  "u": "https://www.cnnbrasil.com.br/saude/mpox-anvisa-atualiza-orientacoes-para-hospitais-e-postos-e-recomenda-isolar-suspeitos-antes-mesmo-do-resultado-do-exame/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ chuvas intensas atuando próximo a Pelotas e Piratini",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d1e1257dfd",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Outras cinco pessoas passaram mal após comer mesmo prato que mulher que contraiu bactéria em jantar de noivado da filha e morreu no Ceará",
   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/outras-cinco-pessoas-passaram-mal-apos-comer-mesmo-prato-que-mulher-que-contraiu-bacteria-em-jantar-de-noivado-da-filha-e-morreu-no-ceara.ghtml",
   "d": "2026-12-24",
@@ -16,6 +182,60 @@
   "i": "agua",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Covid: casos graves sobem em 13 estados e nova PJ.2.1 se espalha pelo país",
+  "u": "https://www.metropoles.com/saude/covid-casos-graves-sobem-em-13-estados-e-nova-pj-2-1-chega-a-66-do-total",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Governo de Goiás amplia oferta de medicamentos para prevenção do HIV pelo SUS",
+  "u": "https://goias.gov.br/saude/governo-de-goias-amplia-oferta-de-medicamentos-para-prevencao-do-hiv-pelo-sus/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "SES-GO",
+  "fn": "SES-GO | Notícias",
+  "e": "Brasil",
+  "a": [
+   "HIV/aids e IST"
+  ],
+  "p": 7.0,
+  "se": "2026-51",
+  "r": "Estado passa a contar com 85 unidades dispensadoras de PEP e 27 de PrEP; número de pacientes atendidos com profilaxia pré-exposição cresceu 13,4% em 2026",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ceia de Natal exige cuidados com armazenamento e preparo para evitar intoxicação alimentar; veja orientações",
+  "u": "https://www.cnnbrasil.com.br/saude/ceia-de-natal-exige-cuidados-com-armazenamento-e-preparo-para-evitar-intoxicacao-alimentar-veja-orientacoes/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Internacional",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
@@ -251,6 +471,43 @@
   "i": "clima",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
+  "u": "https://agencia.fiocruz.br/infogripe-srag-por-covid-19-mantem-crescimento-no-pais",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Onda de calor segue até o próximo sábado (26)",
+  "u": "https://defesacivil.sc.gov.br/onda-de-calor-segue-ate-o-proximo-sabado-26/",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Número de casos de MPOX na Região Norte do país chega a 50 pacientes",
@@ -2137,6 +2394,24 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Vídeo: Itapetininga confirma primeiro caso de mpox do ano | Vídeos TEM Notícias 1ª Edição",
+  "u": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/itapetininga-confirma-primeiro-caso-de-mpox-do-ano-15346068.ghtml",
+  "d": "2026-12-18",
+  "df": "18 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-50",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Pai e dois filhos morrem em desabamento de casa em São Paulo",

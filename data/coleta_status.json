@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,9 +90,9 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
    "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
@@ -100,27 +100,27 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 15,
-  "novos": 4,
+  "novos": 1,
   "exemplos": [
+   "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
    "Ministério da Saúde seleciona 194 instituições para receber recursos destinados a projetos de oncologia e atenção à pess",
-   "Ministério da Saúde seleciona 92 projetos para Programa de Educação pelo Trabalho",
-   "Negociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS"
+   "Ministério da Saúde seleciona 92 projetos para Programa de Educação pelo Trabalho"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 1,
   "exemplos": [
    "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil",
    "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
-   "Radis de dezembro destaca experiência do Consultório na Rua do SUS"
+   "InfoGripe: SRAG por Covid-19 mantém crescimento no país"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,29 +130,29 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
-  "novos": 10,
+  "novos": 2,
   "exemplos": [
-   "Escala HDT – Janeiro",
-   "Rede estadual amplia acesso à saúde e fortalece assistência na Macrorregião Centro-Oeste",
-   "Papai Noel doa sangue e espalha solidariedade no Hemocentro de Goiás"
+   "Governo de Goiás amplia oferta de medicamentos para prevenção do HIV pelo SUS",
+   "Governo de Goiás fortalece saúde na Macrorregião Centro-Sudeste com ampliação dos serviços e novos investimentos",
+   "Escala HDT – Janeiro"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-   "Sobe para dois número de mortos em desabamento na Grande SP",
-   "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares"
+   "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+   "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+   "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-24T08:49:36+00:00",
-  "lidos": 502,
-  "novos": 1,
+  "em": "2026-12-24T16:29:02+00:00",
+  "lidos": 476,
+  "novos": 3,
   "exemplos": [
    "Saúde investiga três casos suspeitos de mpox em Paranarama",
    "Governo de SP confirma sete casos de leptospirose após corrida na lama em Atibaia; outros 41 casos são investigados",
@@ -160,27 +160,27 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-24T08:49:36+00:00",
-  "lidos": 139,
-  "novos": 0,
+  "em": "2026-12-24T16:29:02+00:00",
+  "lidos": 135,
+  "novos": 1,
   "exemplos": [
    "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
-   "Mpox: Goiás confirma primeira morte pela doença no estado",
-   "Academias e saunas: ministério pede que espaços alertem contra mpox"
+   "Academias e saunas: ministério pede que espaços alertem contra mpox",
+   "Mpox: com 64% dos casos em SP, capital terá prioridade em lote de vacinas"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 24,
-  "novos": 0,
+  "novos": 3,
   "exemplos": [
-   "Festas de fim de ano reduzem doações de sangue e pressionam estoques nos hemocentros; veja requisitos para doar",
-   "Qual é a temperatura mais saudável para beber água? A resposta pode surpreender",
-   "\"Silêncio dos neurônios\" antes de crises de convulsão é descoberta por pesquisadores brasileiros"
+   "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
+   "Por que é tão fácil perder a paciência durante a ceia de Natal?",
+   "Ceia de Natal exige cuidados com armazenamento e preparo para evitar intoxicação alimentar; veja orientações"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -190,15 +190,27 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-24T08:49:36+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20measles%20OR%20outbreak%20OR%20epidemic%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  "em": "2026-12-24T16:29:02+00:00",
+  "lidos": 41,
+  "novos": 0,
+  "exemplos": [
+   "CDC estimates it will take three to seven years for US to regain measles elimination status",
+   "China confirms first MERS cases since 2015, with one death",
+   "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary"
+  ]
  },
  "inmet": {
-  "em": "2026-12-24T08:49:36+00:00",
-  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Read timed out. (read timeout=30)"
+  "em": "2026-12-24T16:29:02+00:00",
+  "lidos": 9,
+  "novos": 0,
+  "exemplos": [
+   "Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior",
+   "Previsão de chuvas mantêm atenção às lavouras de feijão no Paraná e em Santa Catarina",
+   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026"
+  ]
  },
  "cemaden": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -208,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-24T08:49:36+00:00",
-  "lidos": 28,
-  "novos": 1,
+  "em": "2026-12-24T16:29:02+00:00",
+  "lidos": 31,
+  "novos": 5,
   "exemplos": [
    "Reconhecida emergência em 27 cidades afetadas por desastres",
-   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres",
-   "Reconhecida emergência em 24 cidades afetadas por desastres"
+   "Reconhecida emergência em 11 cidades afetadas por desastres",
+   "Reconhecida emergência em 20 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-24T08:49:36+00:00",
+  "em": "2026-12-24T16:29:02+00:00",
   "lidos": 20,
-  "novos": 4,
+  "novos": 9,
   "exemplos": [
-   "Morre em Brasília o pediatra Murilo Secunho, aos 77 anos",
-   "Celina reduz tempo mínimo para promoção de policiais militares",
-   "Grupos virtuais organizavam funções para planejar atentados em Brasília"
+   "Caso BRB: entenda o que muda com a nova empresa pública",
+   "Segurança da posse terá três linhas de revista e monitoramento por câmeras",
+   "Quiosque na Asa Norte é destruído pelo fogo"
   ]
  }
 }

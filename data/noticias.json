@@ -1,5 +1,228 @@
 [
  {
+  "id": "9f64e3e42d7e27",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "167667afd905f0",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando em Caçapava do Sul",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d20c2a345e",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "e21b384abd1f5c",
+  "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. As vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem.",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "desabamento"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · desabamento · Brasil"
+ },
+ {
+  "id": "55c65f323a5afd",
+  "titulo": "Covid-19 grave sobe em 13 estados e desacelera no DF e na BA; não há evidência de que nova linhagem escape da vacina, diz Fiocruz",
+  "url": "https://www.cnnbrasil.com.br/saude/covid-19-grave-sobe-em-13-estados-e-desacelera-no-df-e-na-ba-nao-ha-evidencia-de-que-nova-linhagem-escape-da-vacina-diz-fiocruz/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 10.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · DF e RIDE"
+ },
+ {
+  "id": "469d59009f5ac6",
+  "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "1d58c934f70ccc",
+  "titulo": "Amazonas registra 48 casos de sarampo; quase 90% dos infectados não estavam vacinados",
+  "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/amazonas-registra-48-casos-de-sarampo-quase-90percent-dos-infectados-nao-estavam-vacinados.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Sarampo"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Sarampo (notificação imediata) · infectados · Brasil"
+ },
+ {
+  "id": "1259eef6debebf",
+  "titulo": "Casos de Mpox são confirmados em Silvânia",
+  "url": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/casos-de-mpox-sao-confirmados-em-silvania-15361083.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Casos de Mpox · Brasil"
+ },
+ {
+  "id": "6421890a7a115e",
+  "titulo": "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame",
+  "url": "https://www.cnnbrasil.com.br/saude/mpox-anvisa-atualiza-orientacoes-para-hospitais-e-postos-e-recomenda-isolar-suspeitos-antes-mesmo-do-resultado-do-exame/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "1192d51863d424",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ chuvas intensas atuando próximo a Pelotas e Piratini",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d1e1257dfd",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "21e135cc845895",
   "titulo": "Outras cinco pessoas passaram mal após comer mesmo prato que mulher que contraiu bactéria em jantar de noivado da filha e morreu no Ceará",
   "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/outras-cinco-pessoas-passaram-mal-apos-comer-mesmo-prato-que-mulher-que-contraiu-bacteria-em-jantar-de-noivado-da-filha-e-morreu-no-ceara.ghtml",
@@ -21,6 +244,75 @@
   "termos_evento": [],
   "categoria": "atencao",
   "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · morreu · Brasil"
+ },
+ {
+  "id": "6acc195d0d0063",
+  "titulo": "Covid: casos graves sobem em 13 estados e nova PJ.2.1 se espalha pelo país",
+  "url": "https://www.metropoles.com/saude/covid-casos-graves-sobem-em-13-estados-e-nova-pj-2-1-chega-a-66-do-total",
+  "fonte_id": "metropoles-busca",
+  "fonte": "Metrópoles",
+  "sigla": "Metrópoles",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · se espalha · Brasil"
+ },
+ {
+  "id": "7aed26d4d5f9c0",
+  "titulo": "Governo de Goiás amplia oferta de medicamentos para prevenção do HIV pelo SUS",
+  "url": "https://goias.gov.br/saude/governo-de-goias-amplia-oferta-de-medicamentos-para-prevencao-do-hiv-pelo-sus/",
+  "fonte_id": "ses-go",
+  "fonte": "SES-GO | Notícias",
+  "sigla": "SES-GO",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Estado passa a contar com 85 unidades dispensadoras de PEP e 27 de PrEP; número de pacientes atendidos com profilaxia pré-exposição cresceu 13,4% em 2026",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 7.0,
+  "agravos": [
+   "HIV/aids e IST"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "HIV/aids e IST (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "c019987fbabc08",
+  "titulo": "Ceia de Natal exige cuidados com armazenamento e preparo para evitar intoxicação alimentar; veja orientações",
+  "url": "https://www.cnnbrasil.com.br/saude/ceia-de-natal-exige-cuidados-com-armazenamento-e-preparo-para-evitar-intoxicacao-alimentar-veja-orientacoes/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 4.5,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · sem ocorrência relatada no título · internacional"
  },
  {
   "id": "b50dec3ce571d9",
@@ -104,6 +396,255 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-24T08:49:36+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b713e64eb06d54",
+  "titulo": "Governo de Goiás fortalece saúde na Macrorregião Centro-Sudeste com ampliação dos serviços e novos investimentos",
+  "url": "https://goias.gov.br/saude/governo-de-goias-fortalece-saude-na-macrorregiao-centro-sudeste-com-ampliacao-dos-servicos-e-novos-investimentos/",
+  "fonte_id": "ses-go",
+  "fonte": "SES-GO | Notícias",
+  "sigla": "SES-GO",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Rede estadual fortalece Macrorregião Centro-Sudeste com emergência, cirurgias, oncologia e atenção integral à saúde mental",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "108ebfc2f1baa4",
+  "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27), período em que a expectativa é de aumento no fluxo de veículos em razão das viagens e confraternizações de fim de ano. Entre as as prioridades da fiscalização está o uso obrigatório do cinto de segurança por todos os ocupantes dos veículos, inclusive no banco traseiro . Também haverá atenção especial ao transporte de crianças, verificando a utilização correta dos dispositivos de retenção, como bebê-conforto, cadeirinha e assento de elevação, conforme a idade, o peso e a altura.",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d7b60d17762690",
+  "titulo": "Quiosque na Asa Norte é destruído pelo fogo",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559319-quiosque-na-asa-norte-e-destruido-pelo-fogo.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "5acfc60387a5a3",
+  "titulo": "Mulher é encontrada morta em praça de São Sebastião",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559373-mulher-e-encontrada-morta-em-praca-de-sao-sebastiao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0dfe16d39993dd",
+  "titulo": "\"Nenhum empregado do BRB será demitido\", garante presidente do banco",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559357-nenhum-empregado-do-brb-sera-demitido-garante-presidente-do-banco.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c1c6c89959c005",
+  "titulo": "BRB: Celina aponta perda de R$ 2,5 bi com fraudes e diz que rombo pode crescer",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559320-brb-celina-aponta-perda-de-rs-25-bi-com-fraudes-e-diz-que-rombo-pode-crescer.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "366a89210ee5c4",
+  "titulo": "Celina diz que acordo evitou rombo de R$ 30 bi e quebra de 11 bancos no BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559292-celina-diz-que-acordo-evitou-rombo-de-rs-30-bi-e-quebra-de-11-bancos-no-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "92d35cd1a34b9b",
+  "titulo": "BRB: deputados divergem sobre custo e transparência após voto",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559160-brb-deputados-divergem-sobre-custo-e-transparencia-apos-voto.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f71dd188446139",
+  "titulo": "Balanço do BRB vai ser publicado em janeiro, diz presidente do banco",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559304-balanco-do-brb-vai-ser-publicado-em-janeiro-diz-presidente-do-banco.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b22267948b5502",
+  "titulo": "\"Mercado não tem dó\", diz Celina ao defender solução do BRB sem verba do GDF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559289-mercado-nao-tem-do-diz-celina-ao-defender-solucao-do-brb-sem-verba-do-gdf.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "194de5d17b5f33",
+  "titulo": "Presépio vivo e Papai Noel de helicóptero: o Natal de Brasília há 60 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7551256-o-natal-de-brasilia-ha-60-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
   "municipios": [
    "Distrito Federal"
   ],
@@ -205,6 +746,32 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-24T01:27:26+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "emite alerta"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "da385bc92c1540",
+  "titulo": "Defesa Civil emite alerta de onda de calor para Juiz de Fora até 31 de dezembro",
+  "url": "https://pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90237",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Juiz de Fora (PJF)",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
   "municipios": [],
   "pontuacao": 12.0,
   "agravos": [
@@ -443,6 +1010,57 @@
   ],
   "categoria": "atencao",
   "motivo": "Saúde ambiental e clima · atinge · Brasil"
+ },
+ {
+  "id": "118963b5c46c7a",
+  "titulo": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
+  "url": "https://agencia.fiocruz.br/infogripe-srag-por-covid-19-mantem-crescimento-no-pais",
+  "fonte_id": "fiocruz",
+  "fonte": "Agência Fiocruz de Notícias",
+  "sigla": "Fiocruz",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "InfoGripe: SRAG por Covid-19 mantém crescimento no país",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "infogripe"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Influenza e vírus respiratórios (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "d6d59a5641afc2",
+  "titulo": "Onda de calor segue até o próximo sábado (26)",
+  "url": "https://defesacivil.sc.gov.br/onda-de-calor-segue-ate-o-proximo-sabado-26/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil - SC",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "e8bf9bb4ad7621",
@@ -7974,6 +8592,31 @@
   ],
   "categoria": "monitoramento",
   "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "e027bb59d25bdb",
+  "titulo": "Vídeo: Itapetininga confirma primeiro caso de mpox do ano | Vídeos TEM Notícias 1ª Edição",
+  "url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-1-edicao/video/itapetininga-confirma-primeiro-caso-de-mpox-do-ano-15346068.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-18",
+  "data_estimada": false,
+  "se": "2026-50",
+  "descricao": "",
+  "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
  },
  {
   "id": "eb3c27fa6008b5",
