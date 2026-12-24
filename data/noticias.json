@@ -54,6 +54,57 @@
   "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "660c58e69203a3",
+  "titulo": "Defesa Civil alerta para onda de calor no Ceará, com temperaturas de até 41 °C",
+  "url": "https://www.ce.gov.br/defesacivil/2026/12/24/defesa-civil-alerta-para-onda-de-calor-no-ceara-com-temperaturas-de-ate-41-c/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Governo do Estado do Ceará",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "dfa1cc668000f9",
+  "titulo": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém",
+  "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/24/santarem-confirma-primeiro-caso-de-mpox-paciente-teve-contato-com-infectado-em-belem.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
   "id": "e21b384abd1f5c",
   "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
@@ -66,6 +117,31 @@
   "se": "2026-51",
   "descricao": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. As vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem.",
   "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "desabamento"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · desabamento · Brasil"
+ },
+ {
+  "id": "76b25556d61c8b",
+  "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia Civil, que investiga as circunstâncias do desabamento. Equipes da Delegacia de Franco da Rocha tentam localizar o homem, de 66 anos. A suspeita é que a obra possa ter contribuído para o desabamento do imóvel vizinho, de três andares, ocorrido na madrugada dessa quarta-feira (23).",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
   "municipios": [],
   "pontuacao": 11.0,
   "agravos": [
@@ -127,6 +203,29 @@
   ],
   "categoria": "monitoramento",
   "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "46cbd7d83efb35",
+  "titulo": "Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros para reforçar prevenção à mpox",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Mpox (notificação imediata) · sem ocorrência relatada no título · Brasil"
  },
  {
   "id": "1d58c934f70ccc",
@@ -223,6 +322,78 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "99fb9ae64e7fc3",
+  "titulo": "Marabá confirma quarto caso de mpox e monitora pacientes em isolamento",
+  "url": "https://g1.globo.com/pa/para/noticia/2026/12/24/maraba-confirma-quarto-caso-de-mpox-e-monitora-pacientes-em-isolamento.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "c4b720d3942f5d",
+  "titulo": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
+  "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-em-sp-previsao-indica-temperaturas-altas-nos-proximos-dias-saiba-como-se-proteger/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · estudo, orientação ou relato retrospectivo · Brasil"
+ },
+ {
+  "id": "83fe40556ddef4",
+  "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença. A autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 8.0,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
   "id": "21e135cc845895",
   "titulo": "Outras cinco pessoas passaram mal após comer mesmo prato que mulher que contraiu bactéria em jantar de noivado da filha e morreu no Ceará",
   "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/outras-cinco-pessoas-passaram-mal-apos-comer-mesmo-prato-que-mulher-que-contraiu-bacteria-em-jantar-de-noivado-da-filha-e-morreu-no-ceara.ghtml",
@@ -267,6 +438,52 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "COVID-19 (notificação imediata) · se espalha · Brasil"
+ },
+ {
+  "id": "e5dd6f8793455c",
+  "titulo": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/24/nova-variante-da-covid-19-se-espalha-por-todo-o-brasil-e-ja-e-a-mais-frequente-aponta-fiocruz.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · se espalha · Brasil"
+ },
+ {
+  "id": "3c79d1a185a041",
+  "titulo": "Retrospectiva meteorológica - Maio registra frio intenso, chuvas abaixo da média e tempestade severa em SC",
+  "url": "https://defesacivil.sc.gov.br/retrospectiva-meteorologica-maio-registra-frio-intenso-chuvas-abaixo-da-media-e-tempestade-severa-em-sc/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil - SC",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "7aed26d4d5f9c0",
@@ -645,6 +862,255 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "903b6845208423",
+  "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no Diário Oficial da União desta quinta-feira (24). Persódio Bella Donna",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "46e936bbfb6c4b",
+  "titulo": "Macrorregião Nordeste: Governo de Goiás investe na saúde e supera 3,9 milhões de atendimentos nos últimos 8 anos",
+  "url": "https://goias.gov.br/saude/macrorregiao-nordeste-governo-de-goias-investe-na-saude-e-supera-39-milhoes-de-atendimentos-nos-ultimos-8-anos/",
+  "fonte_id": "ses-go",
+  "fonte": "SES-GO | Notícias",
+  "sigla": "SES-GO",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "Região conta com 5 unidades estaduais especializadas e atende população de 1,3 milhão de habitantes distribuída em 31 municípios",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "e048d70915300c",
+  "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário. A Gol e a Latam, as duas companhias aéreas com maior número de voos no aeroporto, informaram, em nota, que os cancelamentos foram provocados por condições meteorológicas adversas.",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "fbf6149a7d424d",
+  "titulo": "Motoristas de volta ao volante",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7552348-motoristas-de-volta-ao-volante.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "06f7fc9820e45b",
+  "titulo": "\"O negacionismo continua fazendo vítimas\"",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7557901-o-negacionismo-continua-fazendo-vitimas.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "fad16c8b4b55c4",
+  "titulo": "Natal das \"lembrancinhas\" aquece vendas de presentes no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558994-natal-das-lembrancinhas-aquece-vendas-de-presentes-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9383ab9933ad67",
+  "titulo": "Governadora fala em austeridade e apresenta novo rumo para o BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559380-governadora-fala-em-austeridade-e-apresenta-novo-rumo-para-o-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2bff07f21efcbf",
+  "titulo": "Morre a socialite brasiliense Anna Paula Bastos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559443-morre-a-socialite-brasiliense-anna-paula-bastos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "83cd50fae5f85a",
+  "titulo": "\"Estamos aprendendo a medir o impacto\", diz psiquiatra sobre eventos climáticos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559404-estamos-aprendendo-a-medir-o-impacto-diz-psiquiatra-sobre-eventos-climaticos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "52618b838ddfdb",
+  "titulo": "Natal no DF: Confira quais serviços funcionam no feriado",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559379-natal-no-df-confira-quais-servicos-funcionam-no-feriado.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b6612eddf5f972",
+  "titulo": "Homem que roubou carro troca tiros com a polícia e morre",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559296-homem-que-roubou-carro-troca-tiros-com-a-policia-e-morre.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-24T21:58:42+00:00",
   "municipios": [
    "Distrito Federal"
   ],

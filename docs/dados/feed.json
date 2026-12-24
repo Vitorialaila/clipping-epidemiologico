@@ -38,6 +38,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil alerta para onda de calor no Ceará, com temperaturas de até 41 °C",
+  "u": "https://www.ce.gov.br/defesacivil/2026/12/24/defesa-civil-alerta-para-onda-de-calor-no-ceara-com-temperaturas-de-ate-41-c/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Governo do Estado do Ceará",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Santarém confirma primeiro caso de Mpox; paciente teve contato com infectado em Belém",
+  "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/24/santarem-confirma-primeiro-caso-de-mpox-paciente-teve-contato-com-infectado-em-belem.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
   "d": "2026-12-24",
@@ -51,6 +87,24 @@
   "p": 11.0,
   "se": "2026-51",
   "r": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Franco da Rocha, na Grande São Paulo. A prisão foi pedida pela Polícia Civil, que investiga…",
   "i": "desastre",
   "m": [],
   "c": "atencao"
@@ -90,6 +144,24 @@
   "se": "2026-51",
   "r": "",
   "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros para reforçar prevenção à mpox",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
   "m": [],
   "c": "monitoramento"
  },
@@ -166,6 +238,60 @@
   "c": "monitoramento"
  },
  {
+  "t": "Marabá confirma quarto caso de mpox e monitora pacientes em isolamento",
+  "u": "https://g1.globo.com/pa/para/noticia/2026/12/24/maraba-confirma-quarto-caso-de-mpox-e-monitora-pacientes-em-isolamento.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-em-sp-previsao-indica-temperaturas-altas-nos-proximos-dias-saiba-como-se-proteger/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-51",
+  "r": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Outras cinco pessoas passaram mal após comer mesmo prato que mulher que contraiu bactéria em jantar de noivado da filha e morreu no Ceará",
   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/outras-cinco-pessoas-passaram-mal-apos-comer-mesmo-prato-que-mulher-que-contraiu-bacteria-em-jantar-de-noivado-da-filha-e-morreu-no-ceara.ghtml",
   "d": "2026-12-24",
@@ -200,6 +326,42 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/24/nova-variante-da-covid-19-se-espalha-por-todo-o-brasil-e-ja-e-a-mais-frequente-aponta-fiocruz.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Retrospectiva meteorológica - Maio registra frio intenso, chuvas abaixo da média e tempestade severa em SC",
+  "u": "https://defesacivil.sc.gov.br/retrospectiva-meteorologica-maio-registra-frio-intenso-chuvas-abaixo-da-media-e-tempestade-severa-em-sc/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Governo de Goiás amplia oferta de medicamentos para prevenção do HIV pelo SUS",
