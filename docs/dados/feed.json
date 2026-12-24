@@ -1,5 +1,23 @@
 [
  {
+  "t": "Outras cinco pessoas passaram mal após comer mesmo prato que mulher que contraiu bactéria em jantar de noivado da filha e morreu no Ceará",
+  "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/24/outras-cinco-pessoas-passaram-mal-apos-comer-mesmo-prato-que-mulher-que-contraiu-bacteria-em-jantar-de-noivado-da-filha-e-morreu-no-ceara.ghtml",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
   "u": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
   "d": "2026-12-23",
@@ -85,6 +103,24 @@
   "p": 11.5,
   "se": "2026-51",
   "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+  "u": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Africa CDC",
+  "fn": "Africa CDC | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission…",
   "i": "virus",
   "m": [],
   "c": "alerta"
@@ -488,6 +524,24 @@
   "c": "alerta"
  },
  {
+  "t": "Ministério da Saúde envia orientações por aplicativo de mensagens para pessoas em regiões afetadas por queimadas no Norte",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-envia-orientacoes-por-aplicativo-de-mensagens-para-pessoas-em-regioes-afetadas-por-queimadas-no-norte",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Casos de Covid-19 triplicam em Registro, SP; prefeitura faz alerta e reforça orientações",
   "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/22/casos-de-covid-19-triplicam-em-registro-sp-prefeitura-faz-alerta-e-reforca-orientacoes.ghtml",
   "d": "2026-12-23",
@@ -540,6 +594,24 @@
   "i": "agua",
   "m": [],
   "c": "atencao"
+ },
+ {
+  "t": "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil",
+  "u": "https://agencia.fiocruz.br/covid-19-linhagem-pj21-do-sars-cov-2-se-espalha-para-todas-regioes-do-brasil",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Update to COVID-19 vaccine composition",
@@ -22788,42 +22860,6 @@
   "se": "2026-38",
   "r": "",
   "i": "respiratorio",
-  "m": [],
-  "c": "monitoramento"
- },
- {
-  "t": "Hepatitis A Outbreak Associated with Cuba - Florida, June 2024-February 2026",
-  "u": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766503",
-  "d": "2026-09-24",
-  "df": "24 set 2026",
-  "f": "CDC",
-  "fn": "CDC | MMWR",
-  "e": "Américas",
-  "a": [
-   "Hepatites virais"
-  ],
-  "p": 7.5,
-  "se": "2026-38",
-  "r": "This report describes an unusually high number of hepatitis A cases among Florida travelers who had recently been to Cuba.",
-  "i": "virus",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Notes from the Field: The First 100 Days of Five Ebola Outbreaks - Democratic Republic of the Congo, Uganda, and West Africa, 2007-2026",
-  "u": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766447",
-  "d": "2026-09-24",
-  "df": "24 set 2026",
-  "f": "CDC",
-  "fn": "CDC | MMWR",
-  "e": "Internacional",
-  "a": [
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 6.5,
-  "se": "2026-38",
-  "r": "This report describes the first 100 days of the 2026 Ebola outbreak in the Democratic Republic of the Congo compared to other Ebola outbreaks.",
-  "i": "virus",
   "m": [],
   "c": "monitoramento"
  }

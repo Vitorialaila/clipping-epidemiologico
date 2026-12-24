@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,25 +90,37 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
    "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
-   "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and",
-   "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC"
+   "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and"
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 15,
+  "novos": 4,
+  "exemplos": [
+   "Ministério da Saúde seleciona 194 instituições para receber recursos destinados a projetos de oncologia e atenção à pess",
+   "Ministério da Saúde seleciona 92 projetos para Programa de Educação pelo Trabalho",
+   "Negociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS"
+  ]
  },
  "fiocruz": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7fe84bc616d0>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 10,
+  "novos": 1,
+  "exemplos": [
+   "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil",
+   "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
+   "Radis de dezembro destaca experiência do Consultório na Rua do SUS"
+  ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -118,11 +130,17 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7fe84bbdf1d0>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 10,
+  "novos": 10,
+  "exemplos": [
+   "Escala HDT – Janeiro",
+   "Rede estadual amplia acesso à saúde e fortalece assistência na Macrorregião Centro-Oeste",
+   "Papai Noel doa sangue e espalha solidariedade no Hemocentro de Goiás"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -132,18 +150,18 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "lidos": 539,
-  "novos": 5,
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 502,
+  "novos": 1,
   "exemplos": [
    "Saúde investiga três casos suspeitos de mpox em Paranarama",
-   "Amapá registra caso suspeito de Mpox em 2026",
-   "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico"
+   "Governo de SP confirma sete casos de leptospirose após corrida na lama em Atibaia; outros 41 casos são investigados",
+   "Amapá registra caso suspeito de Mpox em 2026"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "lidos": 136,
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 139,
   "novos": 0,
   "exemplos": [
    "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
@@ -152,17 +170,17 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
-   "\"Silêncio dos neurônios\" antes de crises de convulsão é descoberta por pesquisadores brasileiros",
-   "Pembrolizumabe: Saúde conclui negociação para ampliar acesso à imunoterapia de alto custo contra câncer no SUS",
-   "CNN Brasil renova parceria com Dr. Roberto Kalil e prepara novidades para o CNN Sinais Vitais"
+   "Festas de fim de ano reduzem doações de sangue e pressionam estoques nos hemocentros; veja requisitos para doar",
+   "Qual é a temperatura mais saudável para beber água? A resposta pode surpreender",
+   "\"Silêncio dos neurônios\" antes de crises de convulsão é descoberta por pesquisadores brasileiros"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -172,41 +190,41 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "lidos": 41,
-  "novos": 0,
-  "exemplos": [
-   "CDC estimates it will take three to seven years for US to regain measles elimination status",
-   "Anthrax-infected hippo meat kills 5 people in Kenya",
-   "China confirms first MERS cases since 2015, with one death"
-  ]
+  "em": "2026-12-24T08:49:36+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20measles%20OR%20outbreak%20OR%20epidemic%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
  },
  "inmet": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7fe84a82d2b0>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-24T08:49:36+00:00",
+  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Read timed out. (read timeout=30)"
  },
  "cemaden": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 8,
+  "novos": 0,
+  "exemplos": [
+   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
+   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
+   "5. Agrometeorologia e Incêndios Florestais"
+  ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-24T01:27:26+00:00",
-  "lidos": 24,
-  "novos": 2,
+  "em": "2026-12-24T08:49:36+00:00",
+  "lidos": 28,
+  "novos": 1,
   "exemplos": [
    "Reconhecida emergência em 27 cidades afetadas por desastres",
-   "Reconhecida emergência em 24 cidades afetadas por desastres",
-   "Reconhecida emergência em 14 cidades afetadas por desastres"
+   "Abin e Sedec lançam publicação sobre uso da Inteligência na gestão de riscos e desastres",
+   "Reconhecida emergência em 24 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-24T01:27:26+00:00",
+  "em": "2026-12-24T08:49:36+00:00",
   "lidos": 20,
-  "novos": 7,
+  "novos": 4,
   "exemplos": [
-   "Ministros e autoridades eram alvos de integrantes de rede extremista",
-   "Ex-policial, CAC e instrutor de tiro estavam entre suspeitos de ataque",
-   "Confira locais para admirar a superlua em Brasília, a maior desde 2019"
+   "Morre em Brasília o pediatra Murilo Secunho, aos 77 anos",
+   "Celina reduz tempo mínimo para promoção de policiais militares",
+   "Grupos virtuais organizavam funções para planejar atentados em Brasília"
   ]
  }
 }
