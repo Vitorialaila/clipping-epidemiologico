@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,9 +10,9 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 40,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
    "Update to COVID-19 vaccine composition",
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,19 +90,37 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+   "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+   "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and"
+  ]
  },
  "ms-noticias": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 15,
+  "novos": 0,
+  "exemplos": [
+   "Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros para reforçar prevenção à mpox",
+   "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
+   "Ministério da Saúde seleciona 194 instituições para receber recursos destinados a projetos de oncologia e atenção à pess"
+  ]
  },
  "fiocruz": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='agencia.fiocruz.br', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agencia.fiocruz.br', port=443) at 0x7f02fe8f6a80>, 'Connection to agencia.fiocruz.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Covid-19: linhagem PJ.2.1 do Sars-Cov-2 se espalha para todas as regiões do Brasil",
+   "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
+   "InfoGripe: SRAG por Covid-19 mantém crescimento no país"
+  ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -112,11 +130,17 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /saude/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f02fe973470>, 'Connection to goias.gov.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Macrorregião Nordeste: Governo de Goiás investe na saúde e supera 3,9 milhões de atendimentos nos últimos 8 anos",
+   "Governo de Goiás amplia oferta de medicamentos para prevenção do HIV pelo SUS",
+   "Governo de Goiás fortalece saúde na Macrorregião Centro-Sudeste com ampliação dos serviços e novos investimentos"
+  ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -126,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "lidos": 487,
-  "novos": 1,
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 482,
+  "novos": 0,
   "exemplos": [
    "Saúde investiga três casos suspeitos de mpox em Paranarama",
    "Amapá registra caso suspeito de Mpox em 2026",
@@ -136,8 +160,8 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "lidos": 93,
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 84,
   "novos": 0,
   "exemplos": [
    "Mpox: Anvisa revisa regra e orienta isolar casos suspeitos antes de exame",
@@ -146,18 +170,18 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
-   "\"Abuse dos líquidos\": médico dá dicas para enfrentar calor durante a ceia de Natal",
-   "Novo remédio que trata e previne enxaqueca chega ao Brasil no início de 2027",
-   "Mpox: Anvisa atualiza orientações para hospitais e postos e recomenda isolar suspeitos antes mesmo do resultado do exame"
+   "Almoço de Natal: veja alerta de médico para excessos e saiba como evitar problemas digestivos",
+   "Engasgo e a manobra de Heimlich: saiba como agir e evitar acidentes com bebês e crianças",
+   "\"Abuse dos líquidos\": médico dá dicas para enfrentar calor durante a ceia de Natal"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "lidos": 25,
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 26,
   "novos": 0,
   "exemplos": [
    "CDC estimates it will take three to seven years for US to regain measles elimination status",
@@ -166,8 +190,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "lidos": 35,
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 33,
   "novos": 0,
   "exemplos": [
    "CDC estimates it will take three to seven years for US to regain measles elimination status",
@@ -176,31 +200,43 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='portal.inmet.gov.br', port=443): Max retries exceeded with url: /noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.inmet.gov.br', port=443) at 0x7f02fe93b0b0>, 'Connection to portal.inmet.gov.br timed out. (connect timeout=30)'))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 9,
+  "novos": 0,
+  "exemplos": [
+   "Semana do Natal deve ter calor acima da média em grande parte do Brasil, chuva no RS e no Norte e tempo seco no interior",
+   "Previsão de chuvas mantêm atenção às lavouras de feijão no Paraná e em Santa Catarina",
+   "INMET divulga previsão para semana de 21 a 28 de dezembro de 2026"
+  ]
  },
  "cemaden": {
-  "em": "2026-12-25T02:33:40+00:00",
-  "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /cemaden/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "em": "2026-12-25T10:27:17+00:00",
+  "lidos": 8,
+  "novos": 0,
+  "exemplos": [
+   "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
+   "Estado do Clima, Extremos de Clima e Desastres no Brasil",
+   "5. Agrometeorologia e Incêndios Florestais"
+  ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 31,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
-   "Reconhecida emergência em 27 cidades afetadas por desastres",
    "Reconhecida emergência em 11 cidades afetadas por desastres",
+   "Reconhecida emergência em 27 cidades afetadas por desastres",
    "Reconhecida emergência em 20 cidades afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-25T02:33:40+00:00",
+  "em": "2026-12-25T10:27:17+00:00",
   "lidos": 20,
-  "novos": 3,
+  "novos": 1,
   "exemplos": [
-   "BRB: Celina aponta perda de R$ 2,5 bi com fraudes e diz que rombo pode crescer",
-   "Mulher é encontrada morta em praça de São Sebastião",
-   "\"O diálogo deve prevalecer\", diz arcebispo de Brasília em missa de Natal"
+   "\"O diálogo deve prevalecer\", diz arcebispo de Brasília em missa de Natal",
+   "GDF sanciona lei que cria estatal para depósitos judiciais ligados ao BRB",
+   "Polícia apreende 113 mil comprimidos de ecstasy na Rodoviária Interestadual"
   ]
  }
 }
