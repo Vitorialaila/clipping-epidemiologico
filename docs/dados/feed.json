@@ -1,5 +1,115 @@
 [
  {
+  "t": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação",
+  "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/25/alagoas-chega-a-12-casos-confirmados-de-mpox-outros-14-estao-em-investigacao.ghtml",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "DF",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao Brasil no final de…",
+  "i": "respiratorio",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Dom Expedito Lopes registra caso suspeito de mpox no Piauí",
+  "u": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/dom-expedito-lopes-registra-caso-suspeito-de-mpox-no-piaui-15363320.ghtml",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: aeroportos terão avisos sobre a doença em ação do Ministério da Saúde para as festas de fim de ano e o Carnaval",
+  "u": "https://www.cnnbrasil.com.br/saude/mpox-aeroportos-terao-avisos-sobre-a-doenca-em-acao-do-ministerio-da-saude-para-as-festas-de-fim-de-ano-e-o-carnaval/",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Mais de 95% dos idosos e das gestantes estão com a vacina da Covid-19 atrasada, diz Ministério da Saúde",
+  "u": "https://www.cnnbrasil.com.br/saude/mais-de-95-dos-idosos-e-das-gestantes-estao-com-a-vacina-da-covid-19-atrasada-diz-ministerio-da-saude/",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
   "u": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
   "d": "2026-12-25",
@@ -16,6 +126,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/confira-dicas-para-se-proteger-dos-efeitos-extremos-do-el-nino-neste-verao",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Governo Federal",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 4.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
