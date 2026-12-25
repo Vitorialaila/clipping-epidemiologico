@@ -1,5 +1,23 @@
 [
  {
+  "t": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Internacional",
+  "a": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916",
   "d": "2026-12-24",
@@ -378,6 +396,24 @@
   "se": "2026-51",
   "r": "Estado passa a contar com 85 unidades dispensadoras de PEP e 27 de PrEP; número de pacientes atendidos com profilaxia pré-exposição cresceu 13,4% em 2026",
   "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
+  "u": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "OMS",
+  "fn": "OMS | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "p": 6.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
   "m": [],
   "c": "monitoramento"
  },

@@ -1,5 +1,28 @@
 [
  {
+  "id": "9b2f42630378cd",
+  "titulo": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · confirma · internacional"
+ },
+ {
   "id": "9f64e3e42d7e27",
   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916",
@@ -507,6 +530,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "HIV/aids e IST (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "284c89bb346536",
+  "titulo": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
+  "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+  "fonte_id": "oms-noticias",
+  "fonte": "OMS | Notícias",
+  "sigla": "OMS",
+  "idioma": "en",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
+  "municipios": [],
+  "pontuacao": 6.5,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · sem ocorrência relatada no título · internacional"
  },
  {
   "id": "c019987fbabc08",
@@ -1122,6 +1168,75 @@
   "motivo": ""
  },
  {
+  "id": "2fdbe6a71cb9c5",
+  "titulo": "\"O diálogo deve prevalecer\", diz arcebispo de Brasília em missa de Natal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559473-o-dialogo-deve-prevalecer-diz-arcebispo-de-brasilia-em-missa-de-natal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c81f3b962e262e",
+  "titulo": "Padre Kelmon acompanha missa de Natal na Catedral de Brasília",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559472-padre-kelmon-acompanha-missa-de-natal-na-catedral-de-brasilia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "aa0f98b7c45717",
+  "titulo": "GDF sanciona lei que cria estatal para depósitos judiciais ligados ao BRB",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559471-gdf-sanciona-lei-que-cria-estatal-para-depositos-judiciais-ligados-ao-brb.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "3ce9fdf08799da",
   "titulo": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
   "url": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
@@ -1516,6 +1631,31 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-24T16:29:02+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "31b5e7dd05ce54",
+  "titulo": "Colatina está sob alerta de onda de calor até segunda-feira (28)",
+  "url": "https://www.colatina.es.gov.br/detalhe-da-materia/info/3525/colatina-esta-sob-alerta-de-onda-de-calor-ate-segunda-feira-28",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura Municipal de Colatina",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-25T02:33:40+00:00",
   "municipios": [],
   "pontuacao": 10.0,
   "agravos": [
