@@ -56,6 +56,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Surto de salmonela ligado à manga pré-cortada deixa 43 doentes",
+  "u": "https://www.metropoles.com/mundo/surto-de-salmonela-ligado-a-manga-pre-cortada-deixa-43-doentes",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Metrópoles",
+  "fn": "Metrópoles",
+  "e": "Brasil",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 10.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Dom Expedito Lopes registra caso suspeito de mpox no Piauí",
   "u": "https://g1.globo.com/pi/piaui/videos-pitv-1-edicao/video/dom-expedito-lopes-registra-caso-suspeito-de-mpox-no-piaui-15363320.ghtml",
   "d": "2026-12-25",
@@ -416,6 +452,25 @@
   "se": "2026-51",
   "r": "",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Temporais e rajadas de vento marcam a véspera de Natal em Santa Catarina",
+  "u": "https://defesacivil.sc.gov.br/nota-meteorologica-sdc-sc-24-12-temporais-e-rajadas-de-vento-marcam-a-vespera-de-natal-em-santa-catarina/",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
   "m": [],
   "c": "monitoramento"
  },

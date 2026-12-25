@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 2369,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,19 +120,19 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
   "novos": 1,
   "exemplos": [
+   "Síndrome Respiratória Aguda Grave mantém aumento no país",
    "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-   "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
-   "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada"
+   "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo"
   ]
  },
  "ses-go": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Macrorregião Sudoeste se consolida como polo de alta complexidade em saúde pública após investimentos do Governo de Goiá",
    "Macrorregião Nordeste: Governo de Goiás investe na saúde e supera 3,9 milhões de atendimentos nos últimos 8 anos",
@@ -140,29 +140,29 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
    "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-   "Justiça decreta prisão de responsável por obra ao lado de desabamento",
-   "PRF intensifica fiscalização nas rodovias que cortam o Rio"
+   "Justiça decreta prisão de responsável por obra ao lado de desabamento"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-25T17:43:09+00:00",
-  "lidos": 449,
-  "novos": 2,
+  "em": "2026-12-25T22:51:35+00:00",
+  "lidos": 434,
+  "novos": 0,
   "exemplos": [
    "Dom Expedito Lopes registra caso suspeito de mpox no Piauí",
    "Saúde investiga três casos suspeitos de mpox em Paranarama",
-   "Amapá registra caso suspeito de Mpox em 2026"
+   "Mpox em Ribeirão Preto: cidade tem 14 casos da doença, e Saúde alerta sobre sintomas e diagnóstico"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 74,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
    "Mpox: Anvisa revisa regra e orienta isolar casos suspeitos antes de exame",
    "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
@@ -170,9 +170,9 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 25,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
    "Mpox: aeroportos terão avisos sobre a doença em ação do Ministério da Saúde para as festas de fim de ano e o Carnaval",
    "Mais de 95% dos idosos e das gestantes estão com a vacina da Covid-19 atrasada, diz Ministério da Saúde",
@@ -180,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -190,8 +190,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-25T17:43:09+00:00",
-  "lidos": 32,
+  "em": "2026-12-25T22:51:35+00:00",
+  "lidos": 31,
   "novos": 0,
   "exemplos": [
    "CDC estimates it will take three to seven years for US to regain measles elimination status",
@@ -200,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -210,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,9 +220,9 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-25T17:43:09+00:00",
-  "lidos": 31,
-  "novos": 2,
+  "em": "2026-12-25T22:51:35+00:00",
+  "lidos": 28,
+  "novos": 1,
   "exemplos": [
    "Reconhecida emergência em 11 cidades afetadas por desastres",
    "Reconhecida emergência em 27 cidades afetadas por desastres",
@@ -230,13 +230,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-25T17:43:09+00:00",
+  "em": "2026-12-25T22:51:35+00:00",
   "lidos": 20,
-  "novos": 6,
+  "novos": 9,
   "exemplos": [
-   "Dois acidentes são registrados na EPTG em intervalo de oito minutos",
    "Homem morre atropelado pelo próprio caminhão em Planaltina",
-   "Suspeito é preso por posse de arma e tráfico de drogas em Samambaia Sul"
+   "Dois acidentes são registrados na EPTG em intervalo de oito minutos",
+   "Vídeo: Rolezinho de motociclistas termina com um ferido e três detidos"
   ]
  }
 }
