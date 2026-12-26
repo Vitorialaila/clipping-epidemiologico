@@ -1,5 +1,198 @@
 [
  {
+  "id": "75b9e576e4ba65",
+  "titulo": "Secretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local",
+  "url": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/secretaria-confirma-primeiro-caso-de-mpox-em-morador-do-to-mas-sem-transmissao-local-15364167.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "1778f1c5f2695e",
+  "titulo": "Temporais e alagamentos podem acender alerta para casos de leptospirose no verão; veja sintomas e como se proteger",
+  "url": "https://www.cnnbrasil.com.br/saude/temporais-e-alagamentos-podem-acender-alerta-para-casos-de-leptospirose-no-verao-veja-sintomas-e-como-se-proteger/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima",
+   "Leptospirose"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "alagamentos",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Leptospirose (notificação semanal) · sem ocorrência relatada no título · internacional"
+ },
+ {
+  "id": "509048a1224c8e",
+  "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
+  "url": "https://www.cnnbrasil.com.br/saude/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "a3707aca7f06a9",
+  "titulo": "DF registra uma autuação por álcool ao volante a cada 18 minutos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556676-df-registra-uma-autuacao-por-alcool-ao-volante-a-cada-18-minutos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "2a2eb30d62cf97",
+  "titulo": "Vai ficar em Brasília? Veja 5 atrações para aproveitar o fim de ano",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559052-vai-ficar-em-brasilia-veja-5-atracoes-para-aproveitar-o-fim-de-ano.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c4fc87d5fbff34",
+  "titulo": "Como as mudanças climáticas afetam a saúde mental? Psiquiatra explica",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559399-como-as-mudancas-climaticas-afetam-a-saude-mental-psiquiatra-explica.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f70ea652f334c5",
+  "titulo": "Alerta vermelho: DF registra máximas acima da média nos últimos três dias",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559644-alerta-vermelho-df-registra-maximas-acima-da-media-nos-ultimos-tres-dias.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "21d78cabac6bc1",
+  "titulo": "Nova estatal do BRB: veja como será o funcionamento da empresa",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559665-nova-estatal-do-brb-veja-como-sera-o-funcionamento-da-empresa.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T09:54:32+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "b579c833a3281d",
   "titulo": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação",
   "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/25/alagoas-chega-a-12-casos-confirmados-de-mpox-outros-14-estao-em-investigacao.ghtml",
@@ -110946,78 +111139,5 @@
   "municipios": [],
   "categoria": "monitoramento",
   "motivo": ""
- },
- {
-  "id": "b312316936dd02",
-  "titulo": "Threat Assessment Brief – Assessing the risk of influenza for the EU/EEA in the context of increasing circulation of A(H3N2) subclade K",
-  "url": "https://www.ecdc.europa.eu/en/publications-data/threat-assessment-brief-assessing-risk-influenza-november-2025",
-  "fonte_id": "ecdc-avaliacoes",
-  "fonte": "ECDC | Risk assessments",
-  "sigla": "ECDC",
-  "idioma": "en",
-  "data": "2025-11-20",
-  "data_estimada": false,
-  "se": "2025-47",
-  "descricao": "Circulating respiratory viruses, including influenza viruses, SARS-CoV-2 and RSV, all contribute to pressure on healthcare systems during winter in the EU/EEA.",
-  "coletado_em": "2026-10-15T16:45:38+00:00",
-  "pontuacao": 8.0,
-  "agravos": [
-   "Influenza e vírus respiratórios",
-   "COVID-19"
-  ],
-  "escopo": "Internacional",
-  "termos_evento": [
-   "threat assessment"
-  ],
-  "municipios": [],
-  "categoria": "alerta",
-  "motivo": "comunicado oficial de alerta · Influenza e vírus respiratórios (notificação semanal) · internacional"
- },
- {
-  "id": "d08261c5222058",
-  "titulo": "Nirsevimab Effectiveness Against Intensive Care Unit Admission for Respiratory Syncytial Virus in Infants - 24 States, December 2024-April 2025",
-  "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=761559",
-  "fonte_id": "cdc-mmwr",
-  "fonte": "CDC | MMWR",
-  "sigla": "CDC",
-  "idioma": "en",
-  "data": "2025-11-20",
-  "data_estimada": false,
-  "se": "2025-47",
-  "descricao": "This report describes a multicenter case-control investigation that found nirsevimab was 80% effective at preventing RSV-associated ICU admissions among infants.",
-  "coletado_em": "2026-10-15T16:45:38+00:00",
-  "pontuacao": 1.0,
-  "agravos": [
-   "Influenza e vírus respiratórios"
-  ],
-  "escopo": "Internacional",
-  "termos_evento": [],
-  "municipios": [],
-  "categoria": "monitoramento",
-  "motivo": "Influenza e vírus respiratórios (notificação semanal) · estudo, orientação ou relato retrospectivo · internacional"
- },
- {
-  "id": "a0648bcb802f28",
-  "titulo": "Notes from the Field: Expanding Birthing Hospital Enrollment in the Vaccines for Children Program to Increase Infant Immunization Against Respiratory Syncytial Virus - United States, October 2023-March 2025",
-  "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=761560",
-  "fonte_id": "cdc-mmwr",
-  "fonte": "CDC | MMWR",
-  "sigla": "CDC",
-  "idioma": "en",
-  "data": "2025-11-20",
-  "data_estimada": false,
-  "se": "2025-47",
-  "descricao": "This report describes a CDC collaboration with professional organizations and health departments to enroll birthing hospitals in the Vaccines for Children Program to increase infant immunization against respiratory syncytial virus.",
-  "coletado_em": "2026-10-15T16:45:38+00:00",
-  "pontuacao": 0.0,
-  "agravos": [
-   "Influenza e vírus respiratórios",
-   "Imunização"
-  ],
-  "escopo": "Américas",
-  "termos_evento": [],
-  "municipios": [],
-  "categoria": "monitoramento",
-  "motivo": "Influenza e vírus respiratórios (notificação semanal) · estudo, orientação ou relato retrospectivo · Américas"
  }
 ]
