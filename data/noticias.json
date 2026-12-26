@@ -78,6 +78,31 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "bd0095a766bb5f",
+  "titulo": "Surto de ebola deixa mais de 7 mil mortos no Congo",
+  "url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Doença pelo vírus Ebola"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "alerta",
+  "motivo": "Doença pelo vírus Ebola (notificação imediata) · Surto · internacional"
+ },
+ {
   "id": "5bf19dcd50ca93",
   "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
@@ -446,6 +471,119 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-26T16:22:05+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0b5240b60cf82f",
+  "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio. De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada.",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "cf0d060e8966cf",
+  "titulo": "Nova estatal do BRB: modelo de gestão de passivos já foi usado no país",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559883-nova-estatal-do-brb-modelo-de-gestao-de-passivos-ja-foi-usado-no-pais.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "cab22488c53a41",
+  "titulo": "Obituário: 47 funerais neste sábado (26/12); confira a lista",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559875-obituario-47-funerais-neste-sabado-26-12-confira-a-lista.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b5808aad4bc3a8",
+  "titulo": "Jovem de 19 anos é ferido a tiros no Setor Leste, na Estrutural",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559827-jovem-de-19-anos-e-ferido-a-tiros-no-setor-leste-na-estrutural.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "911c5ec2080d97",
+  "titulo": "Homem morre após ser esfaqueado em São Sebastião",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559817-homem-morre-apos-ser-esfaqueado-em-sao-sebastiao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T20:52:04+00:00",
   "municipios": [
    "Distrito Federal"
   ],
