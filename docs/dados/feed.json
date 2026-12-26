@@ -36,6 +36,24 @@
   "c": "monitoramento"
  },
  {
+  "t": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados",
+  "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/25/notificacoes-de-mpox-aumentam-35percent-em-cinco-dias-no-maranhao-estado-tem-65-casos-confirmados.ghtml",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
   "d": "2026-12-25",
@@ -144,6 +162,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
+  "u": "https://www.cnnbrasil.com.br/saude/nova-variante-da-covid-19-se-espalha-por-todas-as-regioes-do-brasil/",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "CNN Brasil",
+  "fn": "CNN Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",

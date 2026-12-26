@@ -52,6 +52,31 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "c55a109a76895c",
+  "titulo": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados",
+  "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/25/notificacoes-de-mpox-aumentam-35percent-em-cinco-dias-no-maranhao-estado-tem-65-casos-confirmados.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T02:58:37+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "casos confirmados"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
+ },
+ {
   "id": "8f618b752b1a6f",
   "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
@@ -194,6 +219,29 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "971307a2febe1a",
+  "titulo": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
+  "url": "https://www.cnnbrasil.com.br/saude/nova-variante-da-covid-19-se-espalha-por-todas-as-regioes-do-brasil/",
+  "fonte_id": "cnn-brasil-saude",
+  "fonte": "CNN Brasil | Saúde",
+  "sigla": "CNN Brasil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T02:58:37+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "COVID-19"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "COVID-19 (notificação imediata) · se espalha · Brasil"
  },
  {
   "id": "9b2f42630378cd",
@@ -618,6 +666,52 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-25T22:51:35+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "6e3f40e8836823",
+  "titulo": "DF Folia 2027: edital aponta R$ 5 milhões em apoio a 42 blocos de Carnaval",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559690-df-folia-2027-edital-aponta-rs-5-milhoes-em-apoio-a-42-blocos-de-carnaval.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T02:58:37+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "489c14f197ed1d",
+  "titulo": "Morre Dilson Honório, professor e integrante de tradicional grupo de pelada",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559697-morre-dilson-honorio-professor-e-integrante-de-tradicional-grupo-de-pelada.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-26T02:58:37+00:00",
   "municipios": [
    "Distrito Federal"
   ],
