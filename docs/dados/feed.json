@@ -1,5 +1,100 @@
 [
  {
+  "t": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Santa Maria",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e7b9a7524f",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Bom Jesus",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b2ffe055c3b3",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando próximo a Arroio Grande e Jaguarão",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2f87b72a57c",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Secretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local",
   "u": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/secretaria-confirma-primeiro-caso-de-mpox-em-morador-do-to-mas-sem-transmissao-local-15364167.ghtml",
   "d": "2026-12-26",
@@ -16,6 +111,25 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+  "u": "https://defesacivil.sc.gov.br/temporais-com-rajadas-de-vento-tsunami-meteorologico-no-litoral-sul-e-fim-da-onda-de-calor-marcam-este-sabado-26/",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Temporais e alagamentos podem acender alerta para casos de leptospirose no verão; veja sintomas e como se proteger",
@@ -38,6 +152,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "INUNDAÇÃO do rio Ibirapuitã",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-ibirapuita",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
   "u": "https://www.cnnbrasil.com.br/saude/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos/",
   "d": "2026-12-26",
@@ -54,6 +204,24 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Brasil registra cerca de 4,3 mil casos de Mpox",
+  "u": "https://g1.globo.com/globonews/jornal-globonews/video/brasil-registra-cerca-de-43-mil-casos-de-mpox-15365424.ghtml",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Surto de ebola deixa mais de 7 mil mortos no Congo",
@@ -74,6 +242,25 @@
   "c": "alerta"
  },
  {
+  "t": "Defesa Civil registra rajadas de vento de 117 km/h e quedas de árvores provocadas por temporais em municípios paulistas",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-registra-rajadas-de-vento-de-117-km-h-e-quedas-de-arvores-provocadas-por-temporais-em-municipios-paulistas/",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Justiça manda restabelecer energia a consumidores no Rio",
   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
   "d": "2026-12-26",
@@ -88,6 +275,25 @@
   "se": "2026-51",
   "r": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A…",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando em Candelária",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e9f396d5a0",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
   "m": [],
   "c": "monitoramento"
  },
@@ -146,6 +352,44 @@
   "c": "alerta"
  },
  {
+  "t": "Defesa Civil alerta: condição de ALETA para chuva, vento e granizo atuam nas proximidades de Encruzilhada do Sul",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-encruzilhada-do-sul",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta SEVERO/CELL BROADCAST para tempestades com granizo grande e vendaval atuam nas proximidades de Santana",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestades-com-granizo-grande-e-vendaval-atuam-nas-proximidades-de-santana",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
   "d": "2026-12-25",
@@ -164,6 +408,24 @@
    "Distrito Federal"
   ],
   "c": "monitoramento"
+ },
+ {
+  "t": "INUNDAÇÃO do rio Quaraí",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-quarai-6b2ee259e0873",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
  },
  {
   "t": "Síndrome Respiratória Aguda Grave mantém aumento no país",
@@ -382,6 +644,25 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ATENÇÃO para tempestade c/ granizo e vento, devem atuar ao longo da madrugada em áreas do Sul",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-tempestade-c-granizo-e-vento-devem-atuar-ao-longo-da-madrugada-em-areas-do-sul",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
@@ -743,6 +1024,25 @@
   "se": "2026-51",
   "r": "",
   "i": "agua",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Uruguaiana",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2ba362710e8",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
   "m": [],
   "c": "monitoramento"
  },

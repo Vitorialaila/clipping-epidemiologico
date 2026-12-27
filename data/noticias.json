@@ -1,5 +1,140 @@
 [
  {
+  "id": "d95af4ebf612fe",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "f8be318e02373c",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Santa Maria",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e7b9a7524f",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "f97f01b3b4ddbd",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Bom Jesus",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b2ffe055c3b3",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "a8cdef2b127cef",
+  "titulo": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
+  "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "previsao"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "5b4962a49d170e",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando próximo a Arroio Grande e Jaguarão",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2f87b72a57c",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "75b9e576e4ba65",
   "titulo": "Secretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local",
   "url": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/secretaria-confirma-primeiro-caso-de-mpox-em-morador-do-to-mas-sem-transmissao-local-15364167.ghtml",
@@ -23,6 +158,32 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "4563f0267789ac",
+  "titulo": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+  "url": "https://defesacivil.sc.gov.br/temporais-com-rajadas-de-vento-tsunami-meteorologico-no-litoral-sul-e-fim-da-onda-de-calor-marcam-este-sabado-26/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil - SC",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "1778f1c5f2695e",
@@ -53,6 +214,56 @@
   "motivo": "Leptospirose (notificação semanal) · sem ocorrência relatada no título · internacional"
  },
  {
+  "id": "ef609e98d13be5",
+  "titulo": "INUNDAÇÃO do rio Ibirapuitã",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-ibirapuita",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · INUNDAÇÃO · Brasil"
+ },
+ {
+  "id": "fbf687dd9205a7",
+  "titulo": "elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · inundação · Brasil"
+ },
+ {
   "id": "509048a1224c8e",
   "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
   "url": "https://www.cnnbrasil.com.br/saude/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos/",
@@ -78,6 +289,29 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "c53ef045692d6d",
+  "titulo": "Brasil registra cerca de 4,3 mil casos de Mpox",
+  "url": "https://g1.globo.com/globonews/jornal-globonews/video/brasil-registra-cerca-de-43-mil-casos-de-mpox-15365424.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 4,3 mil casos · Brasil"
+ },
+ {
   "id": "bd0095a766bb5f",
   "titulo": "Surto de ebola deixa mais de 7 mil mortos no Congo",
   "url": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
@@ -101,6 +335,30 @@
   ],
   "categoria": "alerta",
   "motivo": "Doença pelo vírus Ebola (notificação imediata) · Surto · internacional"
+ },
+ {
+  "id": "7eed60fc572b8d",
+  "titulo": "Defesa Civil registra rajadas de vento de 117 km/h e quedas de árvores provocadas por temporais em municípios paulistas",
+  "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-registra-rajadas-de-vento-de-117-km-h-e-quedas-de-arvores-provocadas-por-temporais-em-municipios-paulistas/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "5bf19dcd50ca93",
@@ -595,6 +853,148 @@
   "motivo": ""
  },
  {
+  "id": "c67a7de063eea6",
+  "titulo": "Homem é morto a tiros no Itapoã; é o terceiro homicídio desde o Natal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559919-homem-e-morto-a-tiros-no-itapoa-e-o-terceiro-homicidio-desde-o-natal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c88867c2f72fa2",
+  "titulo": "Três pessoas ficam feridas após carro bater em passarela na BR-020",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559917-tres-pessoas-ficam-feridas-apos-carro-bater-em-passarela-na-br-020.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "97a11167af7810",
+  "titulo": "Líder de facção foragido do DF é preso em Cristalina (GO)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559899-lider-de-faccao-foragido-do-df-e-preso-em-cristalina-go.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "fd3880359f90da",
+  "titulo": "Cápsula do tempo: o que esperar daqui a 10 anos?",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559894-capsula-do-tempo-o-que-esperar-daqui-a-10-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "fbe3cb9ae1ef5d",
+  "titulo": "Tio do deputado Chico Vigilante morre aos 89 anos em Hospital no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559895-tio-do-deputado-chico-vigilante-morre-aos-89-anos-em-hospital-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "cdb845663e5205",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando em Candelária",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e9f396d5a0",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "b579c833a3281d",
   "titulo": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação",
   "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/25/alagoas-chega-a-12-casos-confirmados-de-mpox-outros-14-estao-em-investigacao.ghtml",
@@ -672,6 +1072,58 @@
   "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
  },
  {
+  "id": "306435124d6941",
+  "titulo": "Defesa Civil alerta: condição de ALETA para chuva, vento e granizo atuam nas proximidades de Encruzilhada do Sul",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-encruzilhada-do-sul",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "192916921a7d85",
+  "titulo": "Defesa Civil alerta SEVERO/CELL BROADCAST para tempestades com granizo grande e vendaval atuam nas proximidades de Santana",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestades-com-granizo-grande-e-vendaval-atuam-nas-proximidades-de-santana",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "8f618b752b1a6f",
   "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
@@ -695,6 +1147,31 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "COVID-19 (notificação imediata) · sem ocorrência relatada no título · DF e RIDE"
+ },
+ {
+  "id": "7b863d1317ed73",
+  "titulo": "INUNDAÇÃO do rio Quaraí",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-quarai-6b2ee259e0873",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · INUNDAÇÃO · Brasil"
  },
  {
   "id": "de7ccb04227a22",
@@ -1421,6 +1898,32 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "3551280a8775fa",
+  "titulo": "Defesa Civil alerta: condição de ATENÇÃO para tempestade c/ granizo e vento, devem atuar ao longo da madrugada em áreas do Sul",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-tempestade-c-granizo-e-vento-devem-atuar-ao-longo-da-madrugada-em-areas-do-sul",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-24",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "e21b384abd1f5c",
@@ -2577,6 +3080,33 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": ""
+ },
+ {
+  "id": "768109ac521829",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Uruguaiana",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2ba362710e8",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "3ce9fdf08799da",
