@@ -1,5 +1,241 @@
 [
  {
+  "id": "5ab6eaf1b33b4f",
+  "titulo": "Onda de calor pode continuar até o réveillon; veja como se proteger",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559874-onda-de-calor-pode-continuar-ate-o-reveillon-veja-como-se-proteger.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 13.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "DF",
+  "termos_evento": [
+   "onda de calor"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · DF e RIDE"
+ },
+ {
+  "id": "2b16664cdaaf6d",
+  "titulo": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença",
+  "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/27/casos-de-mpox-em-rondonia.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "casos confirmados"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
+ },
+ {
+  "id": "c8ee7187ea5f94",
+  "titulo": "Angra dos Reis registra primeiro caso de mpox",
+  "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/27/angra-dos-reis-registra-primeiro-caso-de-mpox.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · primeiro caso · Brasil"
+ },
+ {
+  "id": "2b96a9026b2dd0",
+  "titulo": "El Niño aumenta risco de perdas para a agricultura no DF em 2027",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7553303-el-nino-aumenta-risco-de-perdas-para-a-agricultura-no-df-em-2027.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · DF e RIDE"
+ },
+ {
+  "id": "d22d6b3fe8d8e6",
+  "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "Uma idosa de 78 anos morreu neste domingo (27) devido a um incêndio na casa de repouso em que residia, na zona leste de São Paulo. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas. O imóvel em que funcionava o estabelecimento não estava liberado pelo Corpo de Bombeiros para desempenhar suas atividades.",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b8eab9e71cd1b9",
+  "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "Dois militares do Corpo de Bombeiros morreram neste domingo (27) no combate a um incêndio de grandes proporções no bairro do Méier, na zona norte do Rio de Janeiro. Um dos militares, um soldado, chegou a ser levado com vida para o Hospital Municipal Salgado Filho, no mesmo bairro, mas não resistiu aos ferimentos. O outro, um aspirante a oficial, combatia as chamas no subsolo da loja, onde o fogo teria começado, e seu corpo ainda não havia sido resgatado até o fechamento dessa reportagem.",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c0905a31cba399",
+  "titulo": "Brasília lidera alta nas buscas por destinos para o réveillon 2027",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559837-brasilia-lidera-alta-nas-buscas-por-destinos-para-o-reveillon-2027.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "63e7d7aec648ee",
+  "titulo": "Dois motociclistas ficam feridos após colisão na DF-270",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560025-dois-motociclistas-ficam-feridos-apos-colisao-na-df-270.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3faee1c55cf5ad",
+  "titulo": "Homem é baleado com três tiros no Sol Nascente",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560017-homem-e-baleado-com-tres-tiros-no-sol-nascente.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3c5fcefb392c22",
+  "titulo": "Brasília além da política: 10 espaços de arte para visitar na capital",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559124-brasilia-alem-da-politica-10-espacos-de-arte-para-visitar-na-capital.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "d95af4ebf612fe",
   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
@@ -389,6 +625,29 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · 4,3 mil casos · Brasil"
+ },
+ {
+  "id": "fb39cea34a294d",
+  "titulo": "Top 3 do g1: casos de mpox estão entre as notícias mais lidas da semana",
+  "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/top-3-do-g1-casos-de-mpox-estao-entre-as-noticias-mais-lidas-da-semana-15364582.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos de mpox · Brasil"
  },
  {
   "id": "bd0095a766bb5f",
@@ -10099,6 +10358,31 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-20T23:32:12+00:00",
+  "municipios": [],
+  "pontuacao": 2.0,
+  "agravos": [
+   "Síndrome respiratória e coronavírus emergentes"
+  ],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "death"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Síndrome respiratória e coronavírus emergentes (notificação imediata) · estudo, orientação ou relato retrospectivo · internacional"
+ },
+ {
+  "id": "8b84e6ff5037d4",
+  "titulo": "China confirms first MERS cases since 2015, with one death",
+  "url": "https://edition.cnn.com/2026/12/20/health/mers-china-initial-death",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-20",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T19:44:33+00:00",
   "municipios": [],
   "pontuacao": 2.0,
   "agravos": [
