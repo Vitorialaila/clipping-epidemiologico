@@ -135,6 +135,33 @@
   "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "8c88a14c1ffedf",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Erechim",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b3001b8319ce",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "75b9e576e4ba65",
   "titulo": "Secretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local",
   "url": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/secretaria-confirma-primeiro-caso-de-mpox-em-morador-do-to-mas-sem-transmissao-local-15364167.ghtml",
@@ -251,6 +278,31 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · inundação · Brasil"
+ },
+ {
+  "id": "6897a2d29c1cab",
+  "titulo": "elevação do rio Santa Maria. Risco ALTO de inundação em Dom Pedrito",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
   "municipios": [],
   "pontuacao": 11.0,
   "agravos": [
@@ -957,6 +1009,121 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b91ac794adb0a8",
+  "titulo": "Homem ameaça namorada e cunhada com faca e é preso em Taguatinga",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559929-homem-ameaca-namorada-e-cunhada-com-faca-e-e-preso-em-taguatinga.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "dbc18d4b880dd3",
+  "titulo": "Morre Luiz Mário Xavier, arquiteto colaborador de Niemeyer, aos 78 anos",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559927-morre-luiz-mario-xavier-arquiteto-colaborador-de-niemeyer-aos-78-anos.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "984b9992484db9",
+  "titulo": "Adolescente é apreendido após extorquir rodoviário com faca",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559926-adolescente-e-apreendido-apos-extorquir-rodoviario-com-faca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "f3de23a94a241c",
+  "titulo": "Homem é preso em flagrante após agredir a esposa no Paranoá",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559921-homem-e-preso-em-flagrante-apos-agredir-a-esposa-no-paranoa.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "a0d0b02db573d0",
+  "titulo": "Advogado preso é servidor do GDF, e Celina pede apuração à CGDF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559922-advogado-preso-e-servidor-do-gdf-e-celina-pede-apuracao-a-cgu.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-27T07:11:14+00:00",
   "municipios": [
    "Distrito Federal"
   ],

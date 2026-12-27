@@ -95,6 +95,25 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Erechim",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b3001b8319ce",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Secretaria confirma primeiro caso de mpox em morador do TO, mas, sem transmissão local",
   "u": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/secretaria-confirma-primeiro-caso-de-mpox-em-morador-do-to-mas-sem-transmissao-local-15364167.ghtml",
   "d": "2026-12-26",
@@ -172,6 +191,24 @@
  {
   "t": "elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "elevação do rio Santa Maria. Risco ALTO de inundação em Dom Pedrito",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7",
   "d": "2026-12-26",
   "df": "26 dez 2026",
   "f": "Defesa Civil",
