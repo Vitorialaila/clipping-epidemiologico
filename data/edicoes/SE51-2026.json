@@ -1,0 +1,704 @@
+{
+ "titulo": "Clipping Epidemiológico",
+ "subtitulo": "Sala de Situação de Saúde - UnB | Residência de Vigilância em Saúde",
+ "instituicoes": [
+  "Sala de Situação de Saúde - UnB",
+  "Residência de Vigilância em Saúde"
+ ],
+ "rodape": "",
+ "se_codigo": "2026-51",
+ "se_numero": "51",
+ "se_ano": 2026,
+ "rotulo": "SE 51/2026",
+ "periodo": "20 a 26 de dezembro de 2026",
+ "data_geracao": "27 de dezembro de 2026",
+ "gerado_em": "2026-12-27T14:42:24+00:00",
+ "panorama": "",
+ "principal": {
+  "ancora": "n1",
+  "titulo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+  "titulo_original": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+  "resumo": "A alta de casos de mpox registrados em 2026 tem chamado a atenção da população e reforçado ações de vigilância das autoridades de saúde.Dados do Ministério da Saúde (MS) mostram que até 12 de novembro foram 1.009 notificações confirmadas e uma morte pela doença. Os estados que mais acumulam casos são São Paulo (385), Rio de Janeiro (384), Ceará (61) e Minas Gerais (43). Como parte das estratégias para contenção de novas infecções, o MS adquiriu 25 mil doses da vacina contra a mpox para reforçar o estoque estratégico do Sistema Único de Saúde (SUS). A imunização prevê duas aplicações, com intervalo de 28 dias.",
+  "local": "Brasil",
+  "agravo": "Mpox",
+  "escopo": "DF",
+  "fonte": "Agência Fiocruz de Notícias",
+  "sigla": "Fiocruz",
+  "data": "2026-12-22",
+  "data_fmt": "22 dez 2026",
+  "url": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+  "dominio": "agencia.fiocruz.br",
+  "nota_ia": null,
+  "pontuacao": 15.5,
+  "n": 1,
+  "paises": [
+   "BRA"
+  ],
+  "uf": "RJ",
+  "icone": "virus",
+  "visual": {
+   "tipo": "mapa",
+   "src": "edicoes/img/SE51-2026/n1.svg"
+  }
+ },
+ "secoes": [
+  {
+   "escopo": "DF",
+   "nome": "Distrito Federal",
+   "itens": [
+    {
+     "ancora": "n5",
+     "titulo": "DF tem seis novos pontos de vacinação contra mpox",
+     "titulo_original": "DF tem seis novos pontos de vacinação contra mpox",
+     "resumo": "Seis Unidades Básicas de Saúde (UBSs) passaram a aplicar a vacina contra a mpox a partir desta terça-feira (22/12). Anteriormente, apenas o Hospital Universitário de Brasília (HUB) fazia a aplicação do imunizante. Receberam as vacinas a UBS 2 de Sobradinho II, a UBS 1 de São Sebastião, a UBS 2 do Gama, a UBS 1 de Candangolândia, a UBS 6 de Taguatinga e a UBS 3 de Ceilândia.",
+     "local": "Brasil",
+     "agravo": "Mpox",
+     "escopo": "DF",
+     "fonte": "Correio Braziliense | Cidades DF",
+     "sigla": "Correio Braziliense",
+     "data": "2026-12-22",
+     "data_fmt": "22 dez 2026",
+     "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558608-df-tem-seis-novos-pontos-de-vacinacao-contra-mpox.html",
+     "dominio": "correiobraziliense.com.br",
+     "nota_ia": null,
+     "pontuacao": 12.5,
+     "n": 5,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "DF",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n5.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Brasil",
+   "nome": "Brasil",
+   "itens": [
+    {
+     "ancora": "n3",
+     "titulo": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+     "titulo_original": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+     "resumo": "O retrocesso dos Estados Unidos no controle do sarampo e os desafios para o Brasil, Foto: Adobe Stock Os Estados Unidos perderam, em 17 de novembro de 2026, o certificado de eliminação do sarampo, concedido pela Organização Pan-Americana da Saúde (OPAS) ao país há quase 30 anos. Apenas em 2026, foram registrados no território norte-americano 6.039 casos e nove mortes pela doença, distribuídos em 43 surtos, de acordo com dados do Centro para o Controle e Prevenção de Doenças (CDC) colhidos em 27 de novembro. O regresso do sarampo ao país, infelizmente, já era esperado.",
+     "local": "",
+     "agravo": "Sarampo",
+     "escopo": "Brasil",
+     "fonte": "G1",
+     "sigla": "G1",
+     "data": "2026-12-20",
+     "data_fmt": "20 dez 2026",
+     "url": "https://g1.globo.com/saude/noticia/2026/12/20/avanco-do-sarampo-nos-eua-e-na-america-latina-acende-alerta-para-risco-de-surtos-no-brasil.ghtml",
+     "dominio": "g1.globo.com",
+     "nota_ia": null,
+     "pontuacao": 14.0,
+     "n": 3,
+     "paises": [
+      "USA",
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n3.svg"
+     }
+    },
+    {
+     "ancora": "n4",
+     "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+     "titulo_original": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+     "resumo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo atuando em áreas do Campanha e do Sul. Risco ALTO de destelhamentos. Válido até 5h do dia 26 de dezembro. Mantenha-se seguro. Emergência ligue 190/193. Procure informações junto à Defesa Civil da sua cidade, conheça os Planos de Contingência municipais para saber quais os riscos e como agir em caso de desastre no seu município.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "Defesa Civil do Rio Grande do Sul",
+     "sigla": "Defesa Civil",
+     "data": "2026-12-26",
+     "data_fmt": "26 dez 2026",
+     "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
+     "dominio": "defesacivil.rs.gov.br",
+     "nota_ia": null,
+     "pontuacao": 13.5,
+     "n": 4,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n4.svg"
+     }
+    },
+    {
+     "ancora": "n6",
+     "titulo": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+     "titulo_original": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+     "resumo": "A Defesa Civil do Estado de São Paulo alerta para a continuidade do calor intenso deste Natal até sábado (26). Para janeiro, a previsão é de temperaturas acima da média e eventos de chuva intensa. Entre sábado e segunda-feira (28), a passagem de um sistema frontal pode aumentar as instabilidades e amenizar o calor em algumas regiões, principalmente na faixa leste paulista. Mesmo com a chegada da frente fria, o abafamento pode voltar entre os períodos de chuva. Até lá, a previsão é de tardes muito quentes, com pancadas de chuva típicas de verão entre a tarde e a noite.",
+     "local": "Brasil",
+     "agravo": "Saúde ambiental e clima",
+     "escopo": "Brasil",
+     "fonte": "agenciasp.sp.gov.br",
+     "sigla": "Defesa Civil",
+     "data": "2026-12-25",
+     "data_fmt": "25 dez 2026",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
+     "dominio": "agenciasp.sp.gov.br",
+     "nota_ia": null,
+     "pontuacao": 12.0,
+     "n": 6,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "SP",
+     "icone": "clima",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n6.svg"
+     }
+    },
+    {
+     "ancora": "n7",
+     "titulo": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+     "titulo_original": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+     "resumo": "Pesquisadores da Fiocruz estiveram no município de Óbidos, no oeste do Pará, para realizar investigação entomológica e ambiental relacionada à ocorrência de surto de doença de Chagas aguda (DCA) na região, em novembro, com 15 casos dentre 34 em investigação e um óbito. A atividade, realizada entre os dias 10 e 17 de dezembro, buscou ampliar o conhecimento sobre a dispersão de triatomíneos (vetor da doença) infectados com o parasito Trypanosoma cruzi (causador do agravo) e investigar os possíveis fatores envolvidos na transmissão local.",
+     "local": "Brasil",
+     "agravo": "Doença de Chagas aguda",
+     "escopo": "Brasil",
+     "fonte": "Agência Fiocruz de Notícias",
+     "sigla": "Fiocruz",
+     "data": "2026-12-22",
+     "data_fmt": "22 dez 2026",
+     "url": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
+     "dominio": "agencia.fiocruz.br",
+     "nota_ia": null,
+     "pontuacao": 12.0,
+     "n": 7,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n7.svg"
+     }
+    },
+    {
+     "ancora": "n8",
+     "titulo": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+     "titulo_original": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+     "resumo": "Gerência de Monitoramento e Alerta, GEMAL Meteorologistas: Augusto Pereira e Eduardo Cho-Luck Depois de vários dias de calor intenso, o sábado (26) começou, mais uma vez, com temperaturas bastante elevadas em Santa Catarina. Antes mesmo do meio-dia, os termômetros já haviam ultrapassado os 40°C em pontos do Litoral Sul, da Grande Florianópolis, do Vale do Itajaí e do Litoral Norte. A partir do início da tarde, no entanto, as condições meteorológicas começaram a mudar.",
+     "local": "Brasil",
+     "agravo": "Emergências e desastres",
+     "escopo": "Brasil",
+     "fonte": "Defesa Civil - SC",
+     "sigla": "Defesa Civil",
+     "data": "2026-12-26",
+     "data_fmt": "26 dez 2026",
+     "url": "https://defesacivil.sc.gov.br/temporais-com-rajadas-de-vento-tsunami-meteorologico-no-litoral-sul-e-fim-da-onda-de-calor-marcam-este-sabado-26/",
+     "dominio": "defesacivil.sc.gov.br",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 8,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "SC",
+     "icone": "desastre",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n8.svg"
+     }
+    },
+    {
+     "ancora": "n10",
+     "titulo": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
+     "titulo_original": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
+     "resumo": "Secretaria da Saúde orienta os 246 municípios a intensificar medidas de prevenção e preparar a rede de atendimento; cenário ainda não configura situação de emergência O Governo de Goiás, por meio da Secretaria de Estado da Saúde (SES), reforçou a mobilização dos 246 municípios goianos para intensificar as ações de prevenção e combate à dengue. A medida ocorre após o estado entrar na fase de alerta, com mais de quatro semanas consecutivas de registros de casos acima do esperado para o período. Apesar da mudança no cenário epidemiológico, Goiás ainda não está em situação de emergência em saúde pública.",
+     "local": "Brasil",
+     "agravo": "Dengue",
+     "escopo": "Brasil",
+     "fonte": "SES-GO | Notícias",
+     "sigla": "SES-GO",
+     "data": "2026-12-22",
+     "data_fmt": "22 dez 2026",
+     "url": "https://goias.gov.br/saude/governo-de-goias-reforca-combate-a-dengue-apos-estado-entrar-em-fase-de-alerta/",
+     "dominio": "goias.gov.br",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 10,
+     "paises": [
+      "BRA"
+     ],
+     "uf": "GO",
+     "icone": "mosquito",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n10.svg"
+     }
+    }
+   ]
+  },
+  {
+   "escopo": "Internacional",
+   "nome": "Internacional",
+   "itens": [
+    {
+     "ancora": "n2",
+     "titulo": "Middle East respiratory syndrome (MERS) - China",
+     "titulo_original": "Middle East respiratory syndrome (MERS) - China",
+     "resumo": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified WHO of three laboratory-confirmed MERS-CoV cases, including one death, in Urumqi, Xinjiang. All three cases occurred in individuals with underlying medical conditions. The sources of infection at this time remain undetermined, and no direct epidemiological link among the cases has yet been identified. The first case is a male aged 50-59 years, residing in Urumqi with an underlying chronic medical condition. He was admitted on November 21, 2026.",
+     "local": "China",
+     "agravo": "Síndrome respiratória e coronavírus emergentes",
+     "escopo": "Internacional",
+     "fonte": "OMS | Disease Outbreak News",
+     "sigla": "OMS",
+     "data": "2026-12-20",
+     "data_fmt": "20 dez 2026",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+     "dominio": "who.int",
+     "nota_ia": null,
+     "pontuacao": 15.0,
+     "n": 2,
+     "paises": [
+      "CHN"
+     ],
+     "uf": "",
+     "icone": "respiratorio",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n2.svg"
+     }
+    },
+    {
+     "ancora": "n9",
+     "titulo": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+     "titulo_original": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+     "resumo": "Addis Ababa, Ethiopia, 23 December 2026, Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread. The official declaration follows a 42-day observation period with no new confirmed cases. The outbreak, which began with an imported case, resulted in eight additional infections among contacts, including four healthcare workers.",
+     "local": "",
+     "agravo": "Doença pelo vírus Ebola",
+     "escopo": "Internacional",
+     "fonte": "Africa CDC | Notícias",
+     "sigla": "Africa CDC",
+     "data": "2026-12-23",
+     "data_fmt": "23 dez 2026",
+     "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+     "dominio": "africacdc.org",
+     "nota_ia": null,
+     "pontuacao": 11.5,
+     "n": 9,
+     "paises": [
+      "KEN",
+      "ETH",
+      "COG",
+      "UGA"
+     ],
+     "uf": "",
+     "icone": "virus",
+     "visual": {
+      "tipo": "mapa",
+      "src": "edicoes/img/SE51-2026/n9.svg"
+     }
+    }
+   ]
+  }
+ ],
+ "destaques": [
+  {
+   "ancora": "n1",
+   "titulo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+   "titulo_original": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
+   "resumo": "A alta de casos de mpox registrados em 2026 tem chamado a atenção da população e reforçado ações de vigilância das autoridades de saúde.Dados do Ministério da Saúde (MS) mostram que até 12 de novembro foram 1.009 notificações confirmadas e uma morte pela doença. Os estados que mais acumulam casos são São Paulo (385), Rio de Janeiro (384), Ceará (61) e Minas Gerais (43). Como parte das estratégias para contenção de novas infecções, o MS adquiriu 25 mil doses da vacina contra a mpox para reforçar o estoque estratégico do Sistema Único de Saúde (SUS). A imunização prevê duas aplicações, com intervalo de 28 dias.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Agência Fiocruz de Notícias",
+   "sigla": "Fiocruz",
+   "data": "2026-12-22",
+   "data_fmt": "22 dez 2026",
+   "url": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+   "dominio": "agencia.fiocruz.br",
+   "nota_ia": null,
+   "pontuacao": 15.5,
+   "n": 1,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "RJ",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n1.svg"
+   }
+  },
+  {
+   "ancora": "n2",
+   "titulo": "Middle East respiratory syndrome (MERS) - China",
+   "titulo_original": "Middle East respiratory syndrome (MERS) - China",
+   "resumo": "On 18 December 2026, the National Disease Control and Prevention Administration of China notified WHO of three laboratory-confirmed MERS-CoV cases, including one death, in Urumqi, Xinjiang. All three cases occurred in individuals with underlying medical conditions. The sources of infection at this time remain undetermined, and no direct epidemiological link among the cases has yet been identified. The first case is a male aged 50-59 years, residing in Urumqi with an underlying chronic medical condition. He was admitted on November 21, 2026.",
+   "local": "China",
+   "agravo": "Síndrome respiratória e coronavírus emergentes",
+   "escopo": "Internacional",
+   "fonte": "OMS | Disease Outbreak News",
+   "sigla": "OMS",
+   "data": "2026-12-20",
+   "data_fmt": "20 dez 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+   "dominio": "who.int",
+   "nota_ia": null,
+   "pontuacao": 15.0,
+   "n": 2,
+   "paises": [
+    "CHN"
+   ],
+   "uf": "",
+   "icone": "respiratorio",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n2.svg"
+   }
+  },
+  {
+   "ancora": "n3",
+   "titulo": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+   "titulo_original": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+   "resumo": "O retrocesso dos Estados Unidos no controle do sarampo e os desafios para o Brasil, Foto: Adobe Stock Os Estados Unidos perderam, em 17 de novembro de 2026, o certificado de eliminação do sarampo, concedido pela Organização Pan-Americana da Saúde (OPAS) ao país há quase 30 anos. Apenas em 2026, foram registrados no território norte-americano 6.039 casos e nove mortes pela doença, distribuídos em 43 surtos, de acordo com dados do Centro para o Controle e Prevenção de Doenças (CDC) colhidos em 27 de novembro. O regresso do sarampo ao país, infelizmente, já era esperado.",
+   "local": "",
+   "agravo": "Sarampo",
+   "escopo": "Brasil",
+   "fonte": "G1",
+   "sigla": "G1",
+   "data": "2026-12-20",
+   "data_fmt": "20 dez 2026",
+   "url": "https://g1.globo.com/saude/noticia/2026/12/20/avanco-do-sarampo-nos-eua-e-na-america-latina-acende-alerta-para-risco-de-surtos-no-brasil.ghtml",
+   "dominio": "g1.globo.com",
+   "nota_ia": null,
+   "pontuacao": 14.0,
+   "n": 3,
+   "paises": [
+    "USA",
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n3.svg"
+   }
+  },
+  {
+   "ancora": "n4",
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+   "titulo_original": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
+   "resumo": "Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo atuando em áreas do Campanha e do Sul. Risco ALTO de destelhamentos. Válido até 5h do dia 26 de dezembro. Mantenha-se seguro. Emergência ligue 190/193. Procure informações junto à Defesa Civil da sua cidade, conheça os Planos de Contingência municipais para saber quais os riscos e como agir em caso de desastre no seu município.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "Defesa Civil do Rio Grande do Sul",
+   "sigla": "Defesa Civil",
+   "data": "2026-12-26",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
+   "dominio": "defesacivil.rs.gov.br",
+   "nota_ia": null,
+   "pontuacao": 13.5,
+   "n": 4,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n4.svg"
+   }
+  },
+  {
+   "ancora": "n5",
+   "titulo": "DF tem seis novos pontos de vacinação contra mpox",
+   "titulo_original": "DF tem seis novos pontos de vacinação contra mpox",
+   "resumo": "Seis Unidades Básicas de Saúde (UBSs) passaram a aplicar a vacina contra a mpox a partir desta terça-feira (22/12). Anteriormente, apenas o Hospital Universitário de Brasília (HUB) fazia a aplicação do imunizante. Receberam as vacinas a UBS 2 de Sobradinho II, a UBS 1 de São Sebastião, a UBS 2 do Gama, a UBS 1 de Candangolândia, a UBS 6 de Taguatinga e a UBS 3 de Ceilândia.",
+   "local": "Brasil",
+   "agravo": "Mpox",
+   "escopo": "DF",
+   "fonte": "Correio Braziliense | Cidades DF",
+   "sigla": "Correio Braziliense",
+   "data": "2026-12-22",
+   "data_fmt": "22 dez 2026",
+   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7558608-df-tem-seis-novos-pontos-de-vacinacao-contra-mpox.html",
+   "dominio": "correiobraziliense.com.br",
+   "nota_ia": null,
+   "pontuacao": 12.5,
+   "n": 5,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "DF",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n5.svg"
+   }
+  },
+  {
+   "ancora": "n6",
+   "titulo": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+   "titulo_original": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+   "resumo": "A Defesa Civil do Estado de São Paulo alerta para a continuidade do calor intenso deste Natal até sábado (26). Para janeiro, a previsão é de temperaturas acima da média e eventos de chuva intensa. Entre sábado e segunda-feira (28), a passagem de um sistema frontal pode aumentar as instabilidades e amenizar o calor em algumas regiões, principalmente na faixa leste paulista. Mesmo com a chegada da frente fria, o abafamento pode voltar entre os períodos de chuva. Até lá, a previsão é de tardes muito quentes, com pancadas de chuva típicas de verão entre a tarde e a noite.",
+   "local": "Brasil",
+   "agravo": "Saúde ambiental e clima",
+   "escopo": "Brasil",
+   "fonte": "agenciasp.sp.gov.br",
+   "sigla": "Defesa Civil",
+   "data": "2026-12-25",
+   "data_fmt": "25 dez 2026",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
+   "dominio": "agenciasp.sp.gov.br",
+   "nota_ia": null,
+   "pontuacao": 12.0,
+   "n": 6,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "SP",
+   "icone": "clima",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n6.svg"
+   }
+  },
+  {
+   "ancora": "n7",
+   "titulo": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+   "titulo_original": "Fiocruz atua em investigação de surto de doença de Chagas oral no Pará",
+   "resumo": "Pesquisadores da Fiocruz estiveram no município de Óbidos, no oeste do Pará, para realizar investigação entomológica e ambiental relacionada à ocorrência de surto de doença de Chagas aguda (DCA) na região, em novembro, com 15 casos dentre 34 em investigação e um óbito. A atividade, realizada entre os dias 10 e 17 de dezembro, buscou ampliar o conhecimento sobre a dispersão de triatomíneos (vetor da doença) infectados com o parasito Trypanosoma cruzi (causador do agravo) e investigar os possíveis fatores envolvidos na transmissão local.",
+   "local": "Brasil",
+   "agravo": "Doença de Chagas aguda",
+   "escopo": "Brasil",
+   "fonte": "Agência Fiocruz de Notícias",
+   "sigla": "Fiocruz",
+   "data": "2026-12-22",
+   "data_fmt": "22 dez 2026",
+   "url": "https://agencia.fiocruz.br/fiocruz-atua-em-investigacao-de-surto-de-doenca-de-chagas-oral-no-para",
+   "dominio": "agencia.fiocruz.br",
+   "nota_ia": null,
+   "pontuacao": 12.0,
+   "n": 7,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n7.svg"
+   }
+  },
+  {
+   "ancora": "n8",
+   "titulo": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+   "titulo_original": "Temporais com rajadas de vento, tsunami meteorológico no Litoral Sul e fim da onda de calor marcam este sábado (26)",
+   "resumo": "Gerência de Monitoramento e Alerta, GEMAL Meteorologistas: Augusto Pereira e Eduardo Cho-Luck Depois de vários dias de calor intenso, o sábado (26) começou, mais uma vez, com temperaturas bastante elevadas em Santa Catarina. Antes mesmo do meio-dia, os termômetros já haviam ultrapassado os 40°C em pontos do Litoral Sul, da Grande Florianópolis, do Vale do Itajaí e do Litoral Norte. A partir do início da tarde, no entanto, as condições meteorológicas começaram a mudar.",
+   "local": "Brasil",
+   "agravo": "Emergências e desastres",
+   "escopo": "Brasil",
+   "fonte": "Defesa Civil - SC",
+   "sigla": "Defesa Civil",
+   "data": "2026-12-26",
+   "data_fmt": "26 dez 2026",
+   "url": "https://defesacivil.sc.gov.br/temporais-com-rajadas-de-vento-tsunami-meteorologico-no-litoral-sul-e-fim-da-onda-de-calor-marcam-este-sabado-26/",
+   "dominio": "defesacivil.sc.gov.br",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 8,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "SC",
+   "icone": "desastre",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n8.svg"
+   }
+  },
+  {
+   "ancora": "n9",
+   "titulo": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+   "titulo_original": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+   "resumo": "Addis Ababa, Ethiopia, 23 December 2026, Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread. The official declaration follows a 42-day observation period with no new confirmed cases. The outbreak, which began with an imported case, resulted in eight additional infections among contacts, including four healthcare workers.",
+   "local": "",
+   "agravo": "Doença pelo vírus Ebola",
+   "escopo": "Internacional",
+   "fonte": "Africa CDC | Notícias",
+   "sigla": "Africa CDC",
+   "data": "2026-12-23",
+   "data_fmt": "23 dez 2026",
+   "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+   "dominio": "africacdc.org",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 9,
+   "paises": [
+    "KEN",
+    "ETH",
+    "COG",
+    "UGA"
+   ],
+   "uf": "",
+   "icone": "virus",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n9.svg"
+   }
+  },
+  {
+   "ancora": "n10",
+   "titulo": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
+   "titulo_original": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta",
+   "resumo": "Secretaria da Saúde orienta os 246 municípios a intensificar medidas de prevenção e preparar a rede de atendimento; cenário ainda não configura situação de emergência O Governo de Goiás, por meio da Secretaria de Estado da Saúde (SES), reforçou a mobilização dos 246 municípios goianos para intensificar as ações de prevenção e combate à dengue. A medida ocorre após o estado entrar na fase de alerta, com mais de quatro semanas consecutivas de registros de casos acima do esperado para o período. Apesar da mudança no cenário epidemiológico, Goiás ainda não está em situação de emergência em saúde pública.",
+   "local": "Brasil",
+   "agravo": "Dengue",
+   "escopo": "Brasil",
+   "fonte": "SES-GO | Notícias",
+   "sigla": "SES-GO",
+   "data": "2026-12-22",
+   "data_fmt": "22 dez 2026",
+   "url": "https://goias.gov.br/saude/governo-de-goias-reforca-combate-a-dengue-apos-estado-entrar-em-fase-de-alerta/",
+   "dominio": "goias.gov.br",
+   "nota_ia": null,
+   "pontuacao": 11.5,
+   "n": 10,
+   "paises": [
+    "BRA"
+   ],
+   "uf": "GO",
+   "icone": "mosquito",
+   "visual": {
+    "tipo": "mapa",
+    "src": "edicoes/img/SE51-2026/n10.svg"
+   }
+  }
+ ],
+ "outras": [
+  {
+   "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+   "fonte": "Agência Brasil",
+   "data_fmt": "22 dez 2026",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Santa Maria",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e7b9a7524f",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Bom Jesus",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b2ffe055c3b3",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando próximo a Arroio Grande e Jaguarão",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2f87b72a57c",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Erechim",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b3001b8319ce",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando no Oeste e Campanha",
+   "fonte": "Defesa Civil",
+   "data_fmt": "26 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2f847f63c54",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando em Candelária",
+   "fonte": "Defesa Civil",
+   "data_fmt": "25 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e9f396d5a0",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo, atuam nas proximidades da RMPOA",
+   "fonte": "Defesa Civil",
+   "data_fmt": "25 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-atuam-nas-proximidades-da-rmpoa",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando em Caçapava do Sul",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d20c2a345e",
+   "escopo": "Brasil"
+  },
+  {
+   "titulo": "condição de ALERTA para tempestades c/ granizo e ventos atuando em Rio Grande",
+   "fonte": "Defesa Civil",
+   "data_fmt": "24 dez 2026",
+   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d085f47d95",
+   "escopo": "Brasil"
+  }
+ ],
+ "total_coletado": 449,
+ "fontes": [
+  "Africa CDC",
+  "Agência Brasil",
+  "Agência Fiocruz de Notícias",
+  "CDC",
+  "CNN",
+  "CNN Brasil",
+  "Cemaden",
+  "Correio Braziliense",
+  "Defesa Civil",
+  "Defesa Civil Nacional",
+  "ECDC",
+  "G1",
+  "INMET",
+  "Metrópoles",
+  "Ministério da Saúde",
+  "OMS",
+  "OPAS",
+  "SES-GO"
+ ],
+ "ia": false,
+ "contagem_escopo": {
+  "DF": 2,
+  "Brasil": 6,
+  "Américas": 0,
+  "Internacional": 2
+ },
+ "mapa": "edicoes/img/SE51-2026/mapa-semana.svg",
+ "mapa_escuro": "edicoes/img/SE51-2026/mapa-semana-escuro.svg",
+ "pdf": "edicoes/clipping-SE51-2026.pdf"
+}
