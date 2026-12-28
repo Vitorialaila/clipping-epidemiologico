@@ -328,6 +328,75 @@
   "motivo": ""
  },
  {
+  "id": "a9fce88260fe64",
+  "titulo": "Operação conjunta apreende armas e drogas em três RAs do DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560179-operacao-conjunta-apreende-armas-e-drogas-em-tres-ras-do-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "66fd91e967218f",
+  "titulo": "Suspeito de furto em GO é preso após rastreio de tablet em Samambaia",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560178-suspeito-de-furto-em-go-e-preso-apos-rastreio-de-tablet-em-samambaia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3aa0f01ef742dc",
+  "titulo": "PM prende foragido com pena de 7 anos em Samambaia Norte",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560174-pm-prende-foragido-com-pena-de-7-anos-em-samambaia-norte.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-27",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "d95af4ebf612fe",
   "titulo": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo em áreas da Campanha e do Sul",
   "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-aleta-para-chuva-vento-e-granizo-atuam-nas-proximidades-de-camaqua-6b2f2aa0854d2",
@@ -669,6 +738,31 @@
   ],
   "categoria": "atencao",
   "motivo": "Emergências e desastres · inundação · Brasil"
+ },
+ {
+  "id": "e808693d955e66",
+  "titulo": "INUNDAÇÃO do rio Santa Maria",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-quarai-6b2ee259e0873-6b2f653d259c2",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-26",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · INUNDAÇÃO · Brasil"
  },
  {
   "id": "509048a1224c8e",
@@ -1682,6 +1776,32 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-27T00:43:53+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "e3b0a09212842d",
+  "titulo": "Defesa Civil alerta SEVERO/CELL BROADCAST para tempestade com GRANIZO GRANDE em Candelária",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestade-com-granizo-grande-atuam-nas-proximidades-de-julio-de-ca-6b2e0c441005e",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
   "municipios": [],
   "pontuacao": 11.5,
   "agravos": [
@@ -3735,6 +3855,33 @@
   "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "8523002629abc5",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Anta Gorda",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-anta-gorda",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "3ce9fdf08799da",
   "titulo": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
   "url": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
@@ -3939,6 +4086,31 @@
   ],
   "categoria": "atencao",
   "motivo": "Emergências e desastres · mortos · Brasil"
+ },
+ {
+  "id": "fdeb62587431af",
+  "titulo": "elevação do rio Quaraí. Risco ALTO de inundação em Quaraí.",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-23",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-28T06:23:45+00:00",
+  "municipios": [],
+  "pontuacao": 11.0,
+  "agravos": [
+   "Emergências e desastres"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "inundacao"
+  ],
+  "categoria": "atencao",
+  "motivo": "Emergências e desastres · inundação · Brasil"
  },
  {
   "id": "b43077e5021504",

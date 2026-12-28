@@ -320,6 +320,24 @@
   "c": "atencao"
  },
  {
+  "t": "INUNDAÇÃO do rio Santa Maria",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-quarai-6b2ee259e0873-6b2f653d259c2",
+  "d": "2026-12-26",
+  "df": "26 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
   "u": "https://www.cnnbrasil.com.br/saude/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos/",
   "d": "2026-12-26",
@@ -542,6 +560,25 @@
  {
   "t": "Defesa Civil alerta SEVERO/CELL BROADCAST para tempestades com granizo grande e vendaval atuam nas proximidades de Santana",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestades-com-granizo-grande-e-vendaval-atuam-nas-proximidades-de-santana",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta SEVERO/CELL BROADCAST para tempestade com GRANIZO GRANDE em Candelária",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestade-com-granizo-grande-atuam-nas-proximidades-de-julio-de-ca-6b2e0c441005e",
   "d": "2026-12-25",
   "df": "25 dez 2026",
   "f": "Defesa Civil",
@@ -1235,6 +1272,25 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Anta Gorda",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-anta-gorda",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE ALERTA DE ONDA DE CALOR PARA ESTA QUARTA-FEIRA (23)",
   "u": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-de-duque-de-caxias-emite-alerta-de-onda-de-calor-para-esta-quarta-feira-23-7491",
   "d": "2026-12-23",
@@ -1356,6 +1412,24 @@
   "p": 11.0,
   "se": "2026-51",
   "r": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres. Elas…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "elevação do rio Quaraí. Risco ALTO de inundação em Quaraí.",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39",
+  "d": "2026-12-23",
+  "df": "23 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-51",
+  "r": "",
   "i": "desastre",
   "m": [],
   "c": "atencao"
@@ -24038,42 +24112,6 @@
   "se": "2026-39",
   "r": "Summary Since the beginning of 2026, and as of 31 August 2026, two MERS cases, including one fatality, have been reported in Saudi Arabia.",
   "i": "respiratorio",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Cholera worldwide overview",
-  "u": "https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly",
-  "d": "2026-09-28",
-  "df": "28 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Epidemiological updates",
-  "e": "Internacional",
-  "a": [
-   "Cólera"
-  ],
-  "p": 7.5,
-  "se": "2026-39",
-  "r": "A worldwide epidemiological summary of the countries most affected by cholera.",
-  "i": "agua",
-  "m": [],
-  "c": "atencao"
- },
- {
-  "t": "Dengue worldwide overview",
-  "u": "https://www.ecdc.europa.eu/en/dengue-monthly",
-  "d": "2026-09-28",
-  "df": "28 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Epidemiological updates",
-  "e": "Internacional",
-  "a": [
-   "Dengue"
-  ],
-  "p": 6.0,
-  "se": "2026-39",
-  "r": "Every month ECDC provides detailed epidemiological overview of the worldwide transmission of dengue in its weekly threat report (Communicable Diseases Threat Report).",
-  "i": "mosquito",
   "m": [],
   "c": "atencao"
  }
