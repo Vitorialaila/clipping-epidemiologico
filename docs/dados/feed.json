@@ -1,5 +1,100 @@
 [
  {
+  "t": "Alerta vermelho de onda de calor é prorrogado no DF até terça-feira (29)",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560052-alerta-vermelho-de-onda-de-calor-e-prorrogado-no-df-ate-terca-feira-29.html",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Mpox no Piauí: Colônia do Piauí registra primeiro caso da doença, afirma prefeitura",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/mpox-piaui.ghtml",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima",
+   "Dengue",
+   "Zika"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este mês, a OMS aponta que, além de fatores ambientais e sociais, o El Niño pode alterar…",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Their Recovery, His Greatest Victory",
+  "u": "https://africacdc.org/news-item/their-recovery-his-greatest-victory/",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Africa CDC",
+  "fn": "Africa CDC | Notícias",
+  "e": "Internacional",
+  "a": [
+   "Doença pelo vírus Ebola"
+  ],
+  "p": 4.0,
+  "se": "2026-52",
+  "r": "From Mongbwalu to Beni, Ebola case management expert Bonheur Ndoko shares his daily fight for his patients, his personal sacrifices, moments of sorrow and the immense joy of seeing a life saved. There are smiles Bonheur Ndoko will never forget. They belong to…",
+  "i": "virus",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Onda de calor pode continuar até o réveillon; veja como se proteger",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559874-onda-de-calor-pode-continuar-ate-o-reveillon-veja-como-se-proteger.html",
   "d": "2026-12-27",
@@ -485,6 +580,25 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Bagé",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Alagoas chega a 12 casos confirmados de Mpox; outros 14 estão em investigação",
   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/25/alagoas-chega-a-12-casos-confirmados-de-mpox-outros-14-estao-em-investigacao.ghtml",
   "d": "2026-12-25",
@@ -818,6 +932,25 @@
  {
   "t": "condição de ALERTA para tempestades c/ granizo e ventos atuando em Rio Grande",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d085f47d95",
+  "d": "2026-12-24",
+  "df": "24 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Camaquã e Santa Cruz do Sul",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d27e70571e",
   "d": "2026-12-24",
   "df": "24 dez 2026",
   "f": "Defesa Civil",
