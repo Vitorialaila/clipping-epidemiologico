@@ -42,6 +42,44 @@
   "c": "monitoramento"
  },
  {
+  "t": "Onda de calor deve se prolongar até quarta-feira (30) no Distrito Federal",
+  "u": "https://www.agenciabrasilia.df.gov.br/w/onda-de-calor-deve-se-prolongar-ate-quarta-feira-30-no-distrito-federal",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Defesa Civil DF",
+  "fn": "Agência Brasília",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil de SP monitora onda de calor e alerta para possibilidade de novo recorde histórico de temperatura na capital",
+  "u": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-monitora-onda-de-calor-e-alerta-para-possibilidade-de-novo-recorde-historico-de-temperatura-na-capital/",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "agenciasp.sp.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Piauí recebe 400 doses da vacina contra mpox; estado soma 45 casos confirmados",
   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-vacina-casos-mpox.ghtml",
   "d": "2026-12-29",
@@ -130,6 +168,24 @@
   "i": "respiratorio",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
+  "u": "https://www.cnn.com/2026/12/29/weather/west-coast-storms-el-nino",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "CNN",
+  "fn": "CNN",
+  "e": "Américas",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 6.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa",
