@@ -1,5 +1,155 @@
 [
  {
+  "t": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "DF",
+  "a": [
+   "Sarampo",
+   "Mpox",
+   "Emergências e desastres"
+  ],
+  "p": 16.5,
+  "se": "2026-52",
+  "r": "Catástrofes ambientais, guerras, eleições, Copa do Mundo, emergências em saúde e crises institucionais. Dois mil e vinte seis foi marcado por tensões políticas, dentro e fora do Brasil, além de desafios sociais, econômicos e ambientais. No Brasil, a campanha…",
+  "i": "virus",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Onda de calor coloca o DF sob aviso e temperaturas podem chegar a 33ºC",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560724-onda-de-calor-coloca-o-df-sob-aviso-e-temperaturas-podem-chegar-a-33c.html",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Piauí recebe 400 doses da vacina contra mpox; estado soma 45 casos confirmados",
+  "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-vacina-casos-mpox.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Amapá confirma 2 novos casos de mpox e chega a 3 registros em 2026",
+  "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/amapa-confirma-2-novos-casos-de-mpox-e-chega-a-3-registros-em-2026.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Amapá confirma 3 casos de Mpox e Prefeitura de Macapá reforça vacinação de outras doenças",
+  "u": "https://g1.globo.com/ap/amapa/videos-bom-dia-amazonia-ap/video/amapa-confirma-3-casos-de-mpox-e-prefeitura-de-macapa-reforca-vacinacao-de-outras-doencas-15369165.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Dengue avança no Tocantins e estado registra segunda maior incidência do Brasil",
+  "u": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/dengue-avanca-no-tocantins-e-estado-registra-segunda-maior-incidencia-do-brasil-15368919.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Casos de Covid-19 aumentam mais de 1.000% em um mês e testes esgotam em farmácias de Presidente Prudente",
+  "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/casos-de-covid-19-aumentam-em-um-mes-e-testes-esgotam-em-farmacias-de-presidente-prudente.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa",
+  "u": "https://agencia.fiocruz.br/fiocruz-lamenta-morte-do-medico-e-servidor-elias-pimentel-gouvea",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Doença de Chagas aguda"
+  ],
+  "p": 6.0,
+  "se": "2026-52",
+  "r": "Fiocruz lamenta a morte do médico e servidor Elias Pimentel Gouvêa A Fiocruz lamenta profundamente o falecimento, na segunda-feira (28/12), do médico intensivista Elias Pimentel Gouvêa. Servidor público desde 2015, no cargo de tecnologista em saúde pública…",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Santa Maria registra chuva de granizo nesta segunda-feira (28/12)",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560595-santa-maria-registra-chuva-de-granizo-nesta-segunda-feira-28-12.html",
   "d": "2026-12-28",
