@@ -1,5 +1,26 @@
 [
  {
+  "t": "Santa Maria registra chuva de granizo nesta segunda-feira (28/12)",
+  "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560595-santa-maria-registra-chuva-de-granizo-nesta-segunda-feira-28-12.html",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Correio Braziliense",
+  "fn": "Correio Braziliense | Cidades DF",
+  "e": "DF",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 14.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
   "t": "Alerta vermelho de onda de calor é prorrogado no DF até terça-feira (29)",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560052-alerta-vermelho-de-onda-de-calor-e-prorrogado-no-df-ate-terca-feira-29.html",
   "d": "2026-12-28",
@@ -38,6 +59,42 @@
   "c": "alerta"
  },
  {
+  "t": "Mpox na Paraíba: Casos confirmados chegam a 140; João Pessoa concentra mais de 80% das infecções",
+  "u": "https://g1.globo.com/google/amp/pb/paraiba/noticia/2026/12/28/mpox-na-paraiba-casos-confirmados-chegam-a-140-joao-pessoa-concentra-mais-de-80percent-das-infeccoes.ghtml",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Pelotas tem um caso confirmado de MPOX",
+  "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSGVOYjhWSGVvUF9sWE5vQnZ1UFJxVWd1WlpCWkdyUkVVSzI2NXQwOVZBVk1TcnhLQ0ZnRWZxSDZ1NUZaVVhRa0JBVHZJVEUxYlhWdHBVbzZISW40eXRTWjk2V1c0NE1BOGNHVkgwT0dlUGNMcUhTYVhVdk5xeC0za0JSMV9ScHhoNFNRMG5MYzFCVS03eVQ5MVFzUEcxWkY3TDVhNGw4Y1QwNzVQTXdoX3VuY1Y4X0pBX0xlNWE5a1hhc3Z2ZERsemlJaVNDMmZMN3R5RXFXYWpnSWIzMXJHXzZ4LVRVMlkyaVHSAfgBQVVfeXFMT0ZKUUtnTl94NUFYM3diZlJDUjB1djAtSURZMGN5VFNfeHZFWkpYRTJ4Vkd5ZUZzUWJ2OFdfbnowQ05kTUlOYjBuZGJyU0wySUl5eWw2WDNvWlhfMUZ1dHJGTXY3OXpPalJUOXRvR2d3TjdtVjVUZEZ1OXlBMjgyeWFCeTVrYkJVTlFaaHhYaXFYZENRTFA4dVNjellJR1Z5YnhjdW1MMGI0dmd2Sms1YXd0X1FpSmxIbjJ6dTlZUmp2NTBzNTRhWmxONHpvUlVVTGFVWWZfVGtMMDJ0NkNQOUFoVlk3RHJNQXZaY2NKbVZEY3h3a3RDM2E?oc=5",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
   "u": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/",
   "d": "2026-12-28",
@@ -57,6 +114,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Prefeitura investiga surto de diarreia e vômito em prédio na Zona Oeste de SP; mais de 30 pessoas passaram mal",
+  "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/prefeitura-investiga-surto-de-diarreia-e-vomito-em-predio-na-zona-oeste-de-sp-mais-de-30-pessoas-passaram-mal.ghtml",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 10.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento",
+  "u": "https://g1.globo.com/pa/para/noticia/2026/12/28/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento.ghtml",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
   "d": "2026-12-28",
@@ -73,6 +166,42 @@
   "se": "2026-52",
   "r": "A Organização Mundial da Saúde (OMS) classificou como moderado o risco global à saúde pública associado aos vírus da dengue, do chikungunya e da Zika. Em alerta divulgado este mês, a OMS aponta que, além de fatores ambientais e sociais, o El Niño pode alterar…",
   "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Demissões na Sabesp após privatização afetam qualidade da água",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "Dados de organizações têm revelado aumento de casos de contaminação da água em cidades paulistas abastecidas pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp). Levantamento do Sistema de Informação de Vigilância da Qualidade da Água para…",
+  "i": "agua",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Extremos climáticos: Estudo revela que El Niño amplifica duração, frequência e intensidade de ondas de calor no Brasil",
+  "u": "https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/extremos-climaticos-estudo-revela-que-el-nino-amplifica-duracao-frequencia-e-intensidade-de-ondas-de-calor-no-brasil",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Cemaden",
+  "fn": "Cemaden | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 4.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
   "m": [],
   "c": "monitoramento"
  },

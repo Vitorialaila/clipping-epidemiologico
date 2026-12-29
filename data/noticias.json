@@ -1,5 +1,54 @@
 [
  {
+  "id": "251246d39b1e32",
+  "titulo": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estados Unidos à Cuba, ocorrido na última noite. “A ação constitui flagrante violação do direito internacional e da Carta das Nações Unidas, cujo Artigo 2º, parágrafo 4º, proíbe a ameaça ou o uso da força contra a integridade territorial ou a independência política de qualquer Estado. Afronta também a Carta da Organização dos Estados Americanos, que veda a intervenção nos assuntos de outro Estado”.",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "19877be9a41bb4",
+  "titulo": "Santa Maria registra chuva de granizo nesta segunda-feira (28/12)",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560595-santa-maria-registra-chuva-de-granizo-nesta-segunda-feira-28-12.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 14.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "DF",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · DF e RIDE"
+ },
+ {
   "id": "207c82c2924b76",
   "titulo": "Alerta vermelho de onda de calor é prorrogado no DF até terça-feira (29)",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560052-alerta-vermelho-de-onda-de-calor-e-prorrogado-no-df-ate-terca-feira-29.html",
@@ -52,6 +101,56 @@
   "motivo": "Mpox (notificação imediata) · primeiro caso · Brasil"
  },
  {
+  "id": "558d888c68bc58",
+  "titulo": "Mpox na Paraíba: Casos confirmados chegam a 140; João Pessoa concentra mais de 80% das infecções",
+  "url": "https://g1.globo.com/google/amp/pb/paraiba/noticia/2026/12/28/mpox-na-paraiba-casos-confirmados-chegam-a-140-joao-pessoa-concentra-mais-de-80percent-das-infeccoes.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "casos confirmados"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Casos confirmados · Brasil"
+ },
+ {
+  "id": "999fb7cf37dee9",
+  "titulo": "Pelotas tem um caso confirmado de MPOX",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSGVOYjhWSGVvUF9sWE5vQnZ1UFJxVWd1WlpCWkdyUkVVSzI2NXQwOVZBVk1TcnhLQ0ZnRWZxSDZ1NUZaVVhRa0JBVHZJVEUxYlhWdHBVbzZISW40eXRTWjk2V1c0NE1BOGNHVkgwT0dlUGNMcUhTYVhVdk5xeC0za0JSMV9ScHhoNFNRMG5MYzFCVS03eVQ5MVFzUEcxWkY3TDVhNGw4Y1QwNzVQTXdoX3VuY1Y4X0pBX0xlNWE5a1hhc3Z2ZERsemlJaVNDMmZMN3R5RXFXYWpnSWIzMXJHXzZ4LVRVMlkyaVHSAfgBQVVfeXFMT0ZKUUtnTl94NUFYM3diZlJDUjB1djAtSURZMGN5VFNfeHZFWkpYRTJ4Vkd5ZUZzUWJ2OFdfbnowQ05kTUlOYjBuZGJyU0wySUl5eWw2WDNvWlhfMUZ1dHJGTXY3OXpPalJUOXRvR2d3TjdtVjVUZEZ1OXlBMjgyeWFCeTVrYkJVTlFaaHhYaXFYZENRTFA4dVNjellJR1Z5YnhjdW1MMGI0dmd2Sms1YXd0X1FpSmxIbjJ6dTlZUmp2NTBzNTRhWmxONHpvUlVVTGFVWWZfVGtMMDJ0NkNQOUFoVlk3RHJNQXZaY2NKbVZEY3h3a3RDM2E?oc=5",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "caso confirmado"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · caso confirmado · Brasil"
+ },
+ {
   "id": "a669fb9bedaf11",
   "titulo": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/",
@@ -78,6 +177,54 @@
   "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
+  "id": "bf0757b7ed416d",
+  "titulo": "Prefeitura investiga surto de diarreia e vômito em prédio na Zona Oeste de SP; mais de 30 pessoas passaram mal",
+  "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/prefeitura-investiga-surto-de-diarreia-e-vomito-em-predio-na-zona-oeste-de-sp-mais-de-30-pessoas-passaram-mal.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 10.0,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "surto"
+  ],
+  "categoria": "atencao",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · surto · Brasil"
+ },
+ {
+  "id": "8d31948247ef1a",
+  "titulo": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento",
+  "url": "https://g1.globo.com/pa/para/noticia/2026/12/28/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 15 casos · Brasil"
+ },
+ {
   "id": "8e387e1467966e",
   "titulo": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
@@ -101,6 +248,55 @@
   "termos_evento": [],
   "categoria": "monitoramento",
   "motivo": "Dengue (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "52d931f9862109",
+  "titulo": "Demissões na Sabesp após privatização afetam qualidade da água",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "Dados de organizações têm revelado aumento de casos de contaminação da água em cidades paulistas abastecidas pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp). Levantamento do Sistema de Informação de Vigilância da Qualidade da Água para Consumo Humano (Sisagua), do Ministério da Saúde, divulgado no último dia 18, mostrou 238 registros da presença da bactéria Escherichia coli (E. coli) , indicativa de contaminação fecal, na água de 106 cidades paulistas abastecidas pela Sabesp, entre dezembro de 2025 e novembro de 2026. Esse nível de contaminação fecal está fora dos padrões de potabilidade estabelecidos pelo ministério.",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 7.5,
+  "agravos": [
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "aumento de casos",
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · sem ocorrência relatada no título · Brasil"
+ },
+ {
+  "id": "2617200b499fb6",
+  "titulo": "Extremos climáticos: Estudo revela que El Niño amplifica duração, frequência e intensidade de ondas de calor no Brasil",
+  "url": "https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/extremos-climaticos-estudo-revela-que-el-nino-amplifica-duracao-frequencia-e-intensidade-de-ondas-de-calor-no-brasil",
+  "fonte_id": "cemaden",
+  "fonte": "Cemaden | Notícias",
+  "sigla": "Cemaden",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 4.5,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · estudo, orientação ou relato retrospectivo · Brasil"
  },
  {
   "id": "4875849e0069a1",
@@ -687,6 +883,372 @@
   "se": "2026-52",
   "descricao": "",
   "coletado_em": "2026-12-28T17:45:47+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "eaf8ec97352500",
+  "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra (ácido polilático), um bioestimulador de colágeno. A resolução foi publicada nesta segunda-feira (28) no Diário Oficial da União. A própria empresa detentora do registro do produto, Galderma Brasil Ltda, informou ter identificado no mercado unidades com características divergentes das constantes na embalagem original.",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "50fa62b68c5a66",
+  "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+  "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+  "fonte_id": "agencia-brasil-saude",
+  "fonte": "Agência Brasil | Saúde",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro do medicamento Onswick, insulina de ação prolongada aplicada uma vez por semana, por via subcutânea, e indicada para o tratamento de adultos com diabetes tipo 2. A resolução foi publicada nesta segunda-feira (28) no Diário Oficial da União. Em nota, a Anvisa informou que a eliminação mais lenta desse tipo de insulina é resultado de três características: O grande tamanho molecular, que reduz a eliminação pelos rins; A capacidade de se ligar a uma proteína que protege a molécula da degradação e permite que ela seja reaproveitada na circulação e A menor afinidade pelo receptor de insulina.",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "vigilancia"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b6eb3f26849625",
+  "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro. Chamado de Palco Rio, o espaço que receberá os shows terá 50 metros de frente e 18 metros de altura, cerca de sete metros a mais que na edição anterior, além de 1.700 metros quadrados de painéis de LED. Segundo os organizadores, será o maior palco já construído para o Réveillon na praia.",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "afd34ee68cd519",
+  "titulo": "Monjolo Brasília anuncia fim das operações ao final de 2026",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560653-monjolo-brasilia-anuncia-fim-das-operacoes-ao-final-de-2026.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "50fd9dce7c3c4e",
+  "titulo": "Réveillon da Praça dos Orixás reúne fé e música na Prainha",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560652-reveillon-da-praca-dos-orixas-reune-fe-e-musica-na-prainha.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "1eb8024d04bb7b",
+  "titulo": "Férias escolares e escala 5x2 reduzem viagens de ônibus no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560643-ferias-escolares-e-escala-5x2-reduzem-viagens-de-onibus-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4691cf472dc4a0",
+  "titulo": "Incêndio atinge contêiner de recicláveis no Aeroporto de Brasília",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560626-incendio-atinge-conteiner-de-reciclaveis-no-aeroporto-de-brasilia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "5bfbd741cd3e74",
+  "titulo": "GDF decide fechar Esplanada a partir das 23h do dia 30 até 6 de janeiro",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560635-gdf-decide-fechar-esplanada-a-partir-das-23h-do-dia-30-ate-6-de-janeiro.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "440896ef5634e9",
+  "titulo": "Jovem morto em acidente no Lago Sul será velado nesta terça",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560605-jovem-morto-em-acidente-no-lago-sul-sera-velado-nesta-terca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "aebe681a21dc4d",
+  "titulo": "Vídeo: confusão entre casal e ambulantes causa correria no Parque da Cidade",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560527-video-confusao-entre-casal-e-ambulantes-causa-correria-no-parque-da-cidade.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "ff207eac926ed1",
+  "titulo": "Homem é preso suspeito de estuprar adolescente no Lago Paranoá",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560499-homem-e-preso-suspeito-de-estuprar-adolescente-no-lago-paranoa.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "df442f1553624b",
+  "titulo": "Distrito Federal registra dezembro mais quente da história",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560520-distrito-federal-registra-dezembro-mais-quente-da-historia.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "70254bdfc85ed3",
+  "titulo": "O que se sabe sobre morte de jovem em acidente no Lago Sul",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560497-o-que-se-sabe-sobre-morte-de-jovem-em-acidente-no-lago-sul.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "9ac3abc6936a11",
+  "titulo": "Restaurante Universitário da UnB altera preços de refeições para visitantes",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560478-restaurante-universitario-da-unb-altera-precos-de-refeicoes-para-visitantes.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "3b8eca3bf03ff8",
+  "titulo": "TRF1 abre inscrições para Residência Jurídica com bolsa de R$ 2,8 mil",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560470-trf1-abre-inscricoes-para-residencia-juridica-com-bolsa-de-rs-28-mil.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "d43fc257bd9513",
+  "titulo": "Réveillon de Brasília terá Léo Santana e shows gratuitos na Esplanada",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560462-reveillon-de-brasilia-tera-leo-santana-e-shows-gratuitos-na-esplanada.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T01:52:06+00:00",
   "municipios": [
    "Distrito Federal"
   ],
