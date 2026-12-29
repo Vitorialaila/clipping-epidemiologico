@@ -21,6 +21,98 @@
   "motivo": ""
  },
  {
+  "id": "2b228c2b73790b",
+  "titulo": "UnB inaugura espaço que ensina gramática com jogos e diversão",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556967-unb-inaugura-espaco-que-ensina-gramatica-com-jogos-e-diversao.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "c896cc72566984",
+  "titulo": "Calor histórico no DF acende alerta e expõe desigualdade urbana",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560586-calor-historico-no-df-acende-alerta-e-expoe-desigualdade-urbana.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b2660c047f2db8",
+  "titulo": "Calor intenso dispara vendas de ventiladores e climatizadores no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560618-calor-intenso-dispara-vendas-de-ventiladores-e-climatizadores-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "73e17e72904019",
+  "titulo": "Descarte incorreto de objetos cortantes ameaça agentes de limpeza no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556207-descarte-incorreto-de-objetos-cortantes-ameaca-agentes-de-limpeza-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "19877be9a41bb4",
   "titulo": "Santa Maria registra chuva de granizo nesta segunda-feira (28/12)",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560595-santa-maria-registra-chuva-de-granizo-nesta-segunda-feira-28-12.html",
@@ -76,6 +168,32 @@
   "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · DF e RIDE"
  },
  {
+  "id": "ae949c1f5aec42",
+  "titulo": "Defesa Civil emite alerta vermelho para terça-feira (29) devido à onda de calor – CGNotícias",
+  "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/defesa-civil-emite-alerta-vermelho-para-terca-feira-29-devido-a-onda-de-calor/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de Campo Grande",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-28",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
+  "municipios": [],
+  "pontuacao": 12.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "emite alerta"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "80d969c2d65191",
   "titulo": "Mpox no Piauí: Colônia do Piauí registra primeiro caso da doença, afirma prefeitura",
   "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/mpox-piaui.ghtml",
@@ -128,7 +246,7 @@
  {
   "id": "999fb7cf37dee9",
   "titulo": "Pelotas tem um caso confirmado de MPOX",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSGVOYjhWSGVvUF9sWE5vQnZ1UFJxVWd1WlpCWkdyUkVVSzI2NXQwOVZBVk1TcnhLQ0ZnRWZxSDZ1NUZaVVhRa0JBVHZJVEUxYlhWdHBVbzZISW40eXRTWjk2V1c0NE1BOGNHVkgwT0dlUGNMcUhTYVhVdk5xeC0za0JSMV9ScHhoNFNRMG5MYzFCVS03eVQ5MVFzUEcxWkY3TDVhNGw4Y1QwNzVQTXdoX3VuY1Y4X0pBX0xlNWE5a1hhc3Z2ZERsemlJaVNDMmZMN3R5RXFXYWpnSWIzMXJHXzZ4LVRVMlkyaVHSAfgBQVVfeXFMT0ZKUUtnTl94NUFYM3diZlJDUjB1djAtSURZMGN5VFNfeHZFWkpYRTJ4Vkd5ZUZzUWJ2OFdfbnowQ05kTUlOYjBuZGJyU0wySUl5eWw2WDNvWlhfMUZ1dHJGTXY3OXpPalJUOXRvR2d3TjdtVjVUZEZ1OXlBMjgyeWFCeTVrYkJVTlFaaHhYaXFYZENRTFA4dVNjellJR1Z5YnhjdW1MMGI0dmd2Sms1YXd0X1FpSmxIbjJ6dTlZUmp2NTBzNTRhWmxONHpvUlVVTGFVWWZfVGtMMDJ0NkNQOUFoVlk3RHJNQXZaY2NKbVZEY3h3a3RDM2E?oc=5",
+  "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-bage-pelotas-e-rio-grande/video/pelotas-tem-um-caso-confirmado-de-mpox-15368416.ghtml",
   "fonte_id": "g1-busca",
   "fonte": "G1",
   "sigla": "G1",
@@ -148,7 +266,8 @@
    "caso confirmado"
   ],
   "categoria": "alerta",
-  "motivo": "Mpox (notificação imediata) · caso confirmado · Brasil"
+  "motivo": "Mpox (notificação imediata) · caso confirmado · Brasil",
+  "link_tentado": true
  },
  {
   "id": "a669fb9bedaf11",
@@ -2933,6 +3052,33 @@
   "se": "2026-51",
   "descricao": "",
   "coletado_em": "2026-12-28T17:45:47+00:00",
+  "municipios": [],
+  "pontuacao": 13.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo",
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "bc723b527b0980",
+  "titulo": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando em Porto Alegre e Viamão",
+  "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e8c7051012",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Defesa Civil do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-25",
+  "data_estimada": false,
+  "se": "2026-51",
+  "descricao": "",
+  "coletado_em": "2026-12-29T09:30:52+00:00",
   "municipios": [],
   "pontuacao": 13.5,
   "agravos": [

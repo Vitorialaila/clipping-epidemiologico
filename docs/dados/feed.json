@@ -41,6 +41,24 @@
   "c": "monitoramento"
  },
  {
+  "t": "Defesa Civil emite alerta vermelho para terça-feira (29) devido à onda de calor – CGNotícias",
+  "u": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/defesa-civil-emite-alerta-vermelho-para-terca-feira-29-devido-a-onda-de-calor/",
+  "d": "2026-12-28",
+  "df": "28 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campo Grande",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 12.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Mpox no Piauí: Colônia do Piauí registra primeiro caso da doença, afirma prefeitura",
   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/28/mpox-piaui.ghtml",
   "d": "2026-12-28",
@@ -78,7 +96,7 @@
  },
  {
   "t": "Pelotas tem um caso confirmado de MPOX",
-  "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSGVOYjhWSGVvUF9sWE5vQnZ1UFJxVWd1WlpCWkdyUkVVSzI2NXQwOVZBVk1TcnhLQ0ZnRWZxSDZ1NUZaVVhRa0JBVHZJVEUxYlhWdHBVbzZISW40eXRTWjk2V1c0NE1BOGNHVkgwT0dlUGNMcUhTYVhVdk5xeC0za0JSMV9ScHhoNFNRMG5MYzFCVS03eVQ5MVFzUEcxWkY3TDVhNGw4Y1QwNzVQTXdoX3VuY1Y4X0pBX0xlNWE5a1hhc3Z2ZERsemlJaVNDMmZMN3R5RXFXYWpnSWIzMXJHXzZ4LVRVMlkyaVHSAfgBQVVfeXFMT0ZKUUtnTl94NUFYM3diZlJDUjB1djAtSURZMGN5VFNfeHZFWkpYRTJ4Vkd5ZUZzUWJ2OFdfbnowQ05kTUlOYjBuZGJyU0wySUl5eWw2WDNvWlhfMUZ1dHJGTXY3OXpPalJUOXRvR2d3TjdtVjVUZEZ1OXlBMjgyeWFCeTVrYkJVTlFaaHhYaXFYZENRTFA4dVNjellJR1Z5YnhjdW1MMGI0dmd2Sms1YXd0X1FpSmxIbjJ6dTlZUmp2NTBzNTRhWmxONHpvUlVVTGFVWWZfVGtMMDJ0NkNQOUFoVlk3RHJNQXZaY2NKbVZEY3h3a3RDM2E?oc=5",
+  "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-bage-pelotas-e-rio-grande/video/pelotas-tem-um-caso-confirmado-de-mpox-15368416.ghtml",
   "d": "2026-12-28",
   "df": "28 dez 2026",
   "f": "G1",
@@ -711,6 +729,25 @@
  {
   "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Bagé",
   "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage",
+  "d": "2026-12-25",
+  "df": "25 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.5,
+  "se": "2026-51",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento atuando em Porto Alegre e Viamão",
+  "u": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e8c7051012",
   "d": "2026-12-25",
   "df": "25 dez 2026",
   "f": "Defesa Civil",
@@ -24338,43 +24375,5 @@
   "i": "virus",
   "m": [],
   "c": "monitoramento"
- },
- {
-  "t": "WHO reports latest global trends in cholera, meningitis and plague",
-  "u": "https://www.who.int/news/item/29-09-2026-who-reports-latest-global-trends-in-cholera--meningitis-and-plague",
-  "d": "2026-09-29",
-  "df": "29 set 2026",
-  "f": "OMS",
-  "fn": "OMS | Notícias",
-  "e": "Internacional",
-  "a": [
-   "Peste",
-   "Cólera",
-   "Doença meningocócica e meningites"
-  ],
-  "p": 7.5,
-  "se": "2026-39",
-  "r": "",
-  "i": "agua",
-  "m": [],
-  "c": "monitoramento"
- },
- {
-  "t": "MERS-CoV worldwide overview",
-  "u": "https://www.ecdc.europa.eu/en/middle-east-respiratory-syndrome-coronavirus-mers-cov-situation-update",
-  "d": "2026-09-29",
-  "df": "29 set 2026",
-  "f": "ECDC",
-  "fn": "ECDC | Epidemiological updates",
-  "e": "Internacional",
-  "a": [
-   "Síndrome respiratória e coronavírus emergentes"
-  ],
-  "p": 7.5,
-  "se": "2026-39",
-  "r": "Summary Since the beginning of 2026, and as of 31 August 2026, two MERS cases, including one fatality, have been reported in Saudi Arabia.",
-  "i": "respiratorio",
-  "m": [],
-  "c": "atencao"
  }
 ]
