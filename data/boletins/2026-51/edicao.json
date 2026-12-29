@@ -1,0 +1,33 @@
+{
+ "edicao": "2026-51",
+ "se_codigo": "2026-51",
+ "rotulo": "SE 51/2026",
+ "se_numero": "51",
+ "se_ano": 2026,
+ "periodo": "20 a 26 de dezembro de 2026",
+ "pdf": "boletins/boletim-SE51-2026.pdf",
+ "resumo": "A SE 51 de 2026 (20 a 26 de dezembro) foi marcada por extremos climáticos associados ao El Niño. Uma onda de calor levou o INMET a emitir alerta vermelho para áreas de 16 estados e do Distrito Federal, alcançando 2.257 municípios e 106,4 milhões de pessoas, e o Ministério da Saúde classificou 694 municípios em risco severo ou extremo por calor no dia 25. Ao mesmo tempo, temporais deixaram 7 mortos no Rio Grande do Sul e em Minas Gerais, e 40 municípios de Mato Grosso do Sul estão em emergência. Nas Américas, a OPAS registra emergência em 12 países, e o Paraguai decretou catástrofe climática com a cheia recorde do rio Paraguai, que soma 28 mortes. Na vigilância respiratória, o SARS-CoV-2 passou a 40% das identificações em síndrome gripal no país e está em 71% dos óbitos por SRAG com vírus identificado nas SE 47 a 50; no Distrito Federal, o VSR cresce entre os casos graves, e a cobertura vacinal contra influenza em idosos é de 56,4% no DF e de 40,3% na RIDE-DF. A dengue soma 55.987 casos prováveis no Brasil nas SE 47 a 50, com Goiás à frente, e a chikungunya segue concentrada em Mato Grosso do Sul. O Brasil chega a 3.563 casos confirmados de mpox e 6 óbitos em 2026, e o Distrito Federal soma 171 casos.",
+ "secoes": [
+  {
+   "nome": "Alerta ambiental",
+   "risco": "Risco 2",
+   "itens": 5
+  },
+  {
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "itens": 7
+  },
+  {
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "itens": 3
+  },
+  {
+   "nome": "Mpox",
+   "risco": "Risco 2",
+   "itens": 3
+  }
+ ],
+ "gerado_em": "2026-12-29T16:56:48+00:00"
+}

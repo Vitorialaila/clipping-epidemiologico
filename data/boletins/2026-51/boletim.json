@@ -1,0 +1,983 @@
+{
+ "edicao": "2026-51",
+ "se": "202651",
+ "origem": {
+  "design_id": "DAHe9gRwFoQ",
+  "titulo": "SITREP SE 51/26",
+  "lido_em": "2026-12-29"
+ },
+ "resumo": "A SE 51 de 2026 (20 a 26 de dezembro) foi marcada por extremos climáticos associados ao El Niño. Uma onda de calor levou o INMET a emitir alerta vermelho para áreas de 16 estados e do Distrito Federal, alcançando 2.257 municípios e 106,4 milhões de pessoas, e o Ministério da Saúde classificou 694 municípios em risco severo ou extremo por calor no dia 25. Ao mesmo tempo, temporais deixaram 7 mortos no Rio Grande do Sul e em Minas Gerais, e 40 municípios de Mato Grosso do Sul estão em emergência. Nas Américas, a OPAS registra emergência em 12 países, e o Paraguai decretou catástrofe climática com a cheia recorde do rio Paraguai, que soma 28 mortes. Na vigilância respiratória, o SARS-CoV-2 passou a 40% das identificações em síndrome gripal no país e está em 71% dos óbitos por SRAG com vírus identificado nas SE 47 a 50; no Distrito Federal, o VSR cresce entre os casos graves, e a cobertura vacinal contra influenza em idosos é de 56,4% no DF e de 40,3% na RIDE-DF. A dengue soma 55.987 casos prováveis no Brasil nas SE 47 a 50, com Goiás à frente, e a chikungunya segue concentrada em Mato Grosso do Sul. O Brasil chega a 3.563 casos confirmados de mpox e 6 óbitos em 2026, e o Distrito Federal soma 171 casos.",
+ "secoes": [
+  {
+   "id": "ambiental",
+   "nome": "Alerta ambiental",
+   "risco": "Risco 2",
+   "risco_desc": "Inundação, chuva, seca e queimada",
+   "itens": [
+    {
+     "slide": 4,
+     "titulo": "INMET emite alerta vermelho de onda de calor para áreas de 16 estados e do Distrito Federal entre 23 e 28 de dezembro de 2026",
+     "figura": "Estados com áreas em alerta vermelho do INMET e centro do Rio de Janeiro em 24 de dezembro de 2026 (foto: Fernando Frazão/Agência Brasil)",
+     "texto": "Entre 23 e 28 de dezembro de 2026, o Brasil enfrentou uma onda de calor que levou o Instituto Nacional de Meteorologia (INMET) a emitir alerta vermelho, o nível máximo de aviso, para áreas de 16 estados e do Distrito Federal. O alerta alcançou 2.257 municípios, cerca de 40% do país, e 106,4 milhões de pessoas. O critério do aviso é o desvio de 5 °C acima da média por mais de cinco dias, e não a temperatura absoluta. Isso explica por que o Rio Grande do Sul ficou fora do alerta vermelho e, ainda assim, registrou a maior temperatura do país no dia 25. Na véspera de Natal, 291 das 688 cidades avaliadas (42%) tiveram o 24 de dezembro mais quente já medido, entre elas 16 capitais. Minas Gerais e Mato Grosso do Sul acumularam, na mesma semana, calor extremo e danos causados pela chuva.",
+     "paineis": [
+      {
+       "r": [
+        45,
+        125,
+        425,
+        500
+       ],
+       "p": "Estados com áreas em alerta vermelho"
+      },
+      {
+       "r": [
+        518,
+        186,
+        908,
+        377
+       ],
+       "p": "Centro do Rio de Janeiro, 24/12/2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "106,4 mi",
+       "l": "pessoas em áreas de alerta vermelho",
+       "d": ""
+      },
+      {
+       "v": "2.257",
+       "l": "municípios em alerta vermelho",
+       "d": "cerca de 40% do país"
+      },
+      {
+       "v": "291 de 688",
+       "l": "cidades com o 24/12 mais quente já medido",
+       "d": "entre elas 16 capitais"
+      }
+     ],
+     "fonte": "INMET"
+    },
+    {
+     "slide": 5,
+     "titulo": "Ministério da Saúde classifica 694 municípios brasileiros em risco severo ou extremo por calor em 25 de dezembro de 2026",
+     "figura": "Maiores temperaturas registradas no país em 25 de dezembro de 2026 (°C)",
+     "texto": "Durante a onda de calor que atingiu o país no fim de dezembro, o Ministério da Saúde classificou os municípios segundo o risco que a temperatura representa para a saúde. No dia 25, eram 694 em risco severo ou extremo, dos quais 30 na faixa extrema. Sete das dez maiores temperaturas do dia ocorreram no Nordeste, mas o pico, de 42,5 °C, foi registrado em Esperança do Sul, no Rio Grande do Sul. O efeito sobre os serviços não se limitou aos locais mais quentes: o Rio de Janeiro, fora das dez maiores marcas, teve atendimentos ligados ao calor 42% acima do esperado na rede municipal entre 19 e 26 de dezembro. Esse intervalo começa quatro dias antes do alerta vermelho, o que indica que o excesso de demanda não se restringiu ao período de aviso máximo. Os grupos de maior risco são crianças, idosos, gestantes, pessoas com doenças crônicas ou imunidade baixa e a população em situação de rua.",
+     "paineis": [
+      {
+       "r": [
+        62,
+        150,
+        498,
+        470
+       ],
+       "p": "Maiores temperaturas do país em 25/12/2026 (°C)"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "30",
+       "l": "municípios em risco extremo",
+       "d": "25/12/2026"
+      },
+      {
+       "v": "664",
+       "l": "municípios em risco severo",
+       "d": "25/12/2026"
+      },
+      {
+       "v": "+42%",
+       "l": "atendimentos ligados ao calor na rede municipal do Rio",
+       "d": "19 a 26/12, acima do esperado"
+      }
+     ],
+     "fonte": "Ministério da Saúde, INMET e Secretaria Municipal de Saúde do Rio de Janeiro"
+    },
+    {
+     "slide": 6,
+     "titulo": "Temporais deixam 7 mortos no Rio Grande do Sul e em Minas Gerais entre 20 e 26 de dezembro de 2026",
+     "figura": "Estados mais afetados pelas chuvas durante o El Niño e cheia do rio Quaraí, em Quaraí (RS) (foto: Prefeitura de Quaraí)",
+     "texto": "Enquanto parte do país enfrentava calor extremo, temporais atingiram o Sul, o Sudeste e o Centro-Oeste em um período marcado pela atuação do El Niño. Entre 20 e 26 de dezembro de 2026, houve sete mortes, três no Rio Grande do Sul e quatro em Minas Gerais. No Rio Grande do Sul predominou a cheia de rios, e 1.143 pessoas ainda estavam fora de casa no balanço de 28 de dezembro. Minas Gerais registrou os óbitos enquanto parte do estado seguia sob alerta vermelho de calor. Mato Grosso do Sul não teve mortes no período, mas 40 dos seus 79 municípios decretaram emergência em apenas três dias, entre 18 e 20 de dezembro. O efeito das cheias sobre a leptospirose ainda não é mensurável: com incubação de até 30 dias, casos decorrentes de exposição nesta semana podem surgir até o fim de janeiro. A vigilância também deve considerar o risco de doenças diarreicas e de acidentes com animais peçonhentos.",
+     "paineis": [
+      {
+       "r": [
+        45,
+        128,
+        495,
+        500
+       ],
+       "p": "Estados mais afetados pelas chuvas durante o El Niño"
+      },
+      {
+       "r": [
+        518,
+        202,
+        908,
+        380
+       ],
+       "p": "Cheia do rio Quaraí, em Quaraí (RS)"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "3",
+       "l": "mortos no Rio Grande do Sul",
+       "d": "1.143 pessoas fora de casa em 28/12"
+      },
+      {
+       "v": "4",
+       "l": "mortos em Minas Gerais",
+       "d": ""
+      },
+      {
+       "v": "40",
+       "l": "municípios em emergência em Mato Grosso do Sul",
+       "d": "decretos de 18 a 20/12"
+      }
+     ],
+     "fonte": "Defesa Civil do Rio Grande do Sul, Governo de Mato Grosso do Sul, Corpo de Bombeiros de Minas Gerais e Ministério da Saúde"
+    },
+    {
+     "slide": 7,
+     "titulo": "OPAS registra emergência em 12 países das Américas durante o El Niño em 22 de dezembro de 2026",
+     "figura": "Países com impactos graves na semana: Equador e Paraguai",
+     "texto": "O El Niño em curso altera o regime de chuvas e de temperatura nas Américas, com efeitos diferentes em cada região. Em balanço de 22 de dezembro de 2026, a Organização Pan-Americana da Saúde (OPAS) contabilizou 12 países com emergência e oito com impacto na saúde. Os dois eventos mais graves da semana têm dinâmicas opostas. No Equador, deslizamentos em Esmeraldas causaram 17 mortes em dois dias, 24 e 25 de dezembro, um padrão súbito e localizado. No Paraguai, 28 mortes se distribuem desde 8 de dezembro, em uma cheia lenta e extensa. A permanência do fenômeno, prevista até março de 2027, coincide com o período de maior transmissão de dengue e chikungunya em grande parte da América do Sul e sobrepõe esse risco ao das doenças de transmissão hídrica nas áreas alagadas. A OPAS aponta ainda, para 2027, riscos de malária, insegurança alimentar e interrupção de serviços de saúde.",
+     "paineis": [
+      {
+       "r": [
+        45,
+        128,
+        470,
+        505
+       ],
+       "p": "Países com impactos graves na semana"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "12 países",
+       "l": "com emergência",
+       "d": "balanço da OPAS de 22/12"
+      },
+      {
+       "v": "8 países",
+       "l": "com impacto na saúde",
+       "d": ""
+      },
+      {
+       "v": "mar/2027",
+       "l": "previsão de duração do El Niño",
+       "d": ""
+      }
+     ],
+     "fonte": "OPAS, COE Nacional do Equador e CECAM (Paraguai)"
+    },
+    {
+     "slide": 8,
+     "titulo": "Paraguai decreta catástrofe climática em 23 de dezembro de 2026 após cheia do rio Paraguai deixar 28 mortos",
+     "figura": "Rio Paraguai e fronteira com o Brasil e nível do rio Paraguai em Assunção, dezembro de 2026",
+     "texto": "O Paraguai enfrenta, desde o início de dezembro de 2026, uma cheia associada ao El Niño que levou o governo a decretar catástrofe climática no dia 23. O balanço do dia 26 aponta 28 mortes desde 8 de dezembro, 45.610 famílias afetadas e 230 abrigos ativos. Em Assunção, o rio Paraguai subiu 1,59 metro em nove dias e chegou a 9,09 metros, oito centímetros acima do recorde de 1983. O ritmo de elevação caiu de 22 para 9 centímetros por dia, mas o nível seguia em alta. As 20.347 consultas foram contabilizadas até o dia 20, antes do decreto e do nível recorde, e não refletem a fase mais crítica. Os quadros respiratórios, a diarreia e as lesões de pele registrados nos abrigos são compatíveis com aglomeração e acesso limitado à água segura. A cheia ocorre na fronteira com Mato Grosso do Sul, onde 40 municípios estão em emergência.",
+     "paineis": [
+      {
+       "r": [
+        52,
+        128,
+        500,
+        500
+       ],
+       "p": "Rio Paraguai e fronteira com o Brasil"
+      },
+      {
+       "r": [
+        515,
+        202,
+        905,
+        370
+       ],
+       "p": "Nível do rio Paraguai em Assunção (m), dezembro de 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "28",
+       "l": "mortos",
+       "d": "desde 8/12, balanço de 26/12"
+      },
+      {
+       "v": "45.610",
+       "l": "famílias afetadas",
+       "d": "230 abrigos ativos"
+      },
+      {
+       "v": "9,09 m",
+       "l": "nível do rio em Assunção em 26/12",
+       "d": "recorde anterior: 9,01 m (1983)"
+      }
+     ],
+     "fonte": "CECAM (Paraguai), Ministério da Saúde do Paraguai e Agência Brasil"
+    }
+   ]
+  },
+  {
+   "id": "respiratorio",
+   "nome": "Síndrome gripal e SRAG",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 9,
+     "titulo": "Vigilância sentinela de síndrome gripal identifica 55.556 vírus respiratórios no Brasil até a SE 50 de 2026, com SARS-CoV-2 em 40% nas SE 47 a 50",
+     "figura": "Vírus respiratórios identificados em unidades sentinela de síndrome gripal, por SE, Brasil, 2026 até a SE 50",
+     "texto": "A vigilância sentinela de síndrome gripal coleta amostras de pacientes com quadros leves em unidades selecionadas e mostra quais vírus respiratórios circulam no país. Em 2026, até a semana epidemiológica 50, foram identificados 55.556 vírus, segundo o Ministério da Saúde. Nas últimas quatro semanas foram 2.518, e o SARS-CoV-2 passou de 24% para 40% das identificações em relação às quatro semanas anteriores. Com isso, superou o rinovírus, que responde por cerca de 35%. A influenza ficou em 8%, e o metapneumovírus, em torno de 7%. O cenário contrasta com o do primeiro semestre, quando influenza e VSR tinham maior peso. A queda recente no total de identificações não indica menor circulação, porque os dados da semana 50 estão incompletos.",
+     "paineis": [
+      {
+       "r": [
+        55,
+        124,
+        665,
+        502
+       ],
+       "p": "Vírus respiratórios, segundo SE, Brasil, 2026 até a SE 50"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "55.556",
+       "l": "vírus respiratórios identificados até a SE 50",
+       "d": ""
+      },
+      {
+       "v": "40%",
+       "l": "SARS-CoV-2 nas SE 47 a 50",
+       "d": "24% nas quatro semanas anteriores"
+      },
+      {
+       "v": "8%",
+       "l": "influenza nas SE 47 a 50",
+       "d": ""
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 10,
+     "titulo": "Vigilância sentinela do Distrito Federal tem rinovírus em 47% e SARS-CoV-2 em 36% das identificações nas SE 47 a 50 de 2026",
+     "figura": "Proporção dos vírus identificados pela vigilância sentinela de síndrome gripal, por SE, Distrito Federal, 2026",
+     "texto": "No Distrito Federal, a vigilância sentinela de síndrome gripal acompanha os vírus presentes em quadros respiratórios leves. Entre as semanas epidemiológicas 47 e 50 de 2026, o rinovírus foi o mais frequente, com 47% das identificações, seguido pelo SARS-CoV-2, com 36%. Nas quatro semanas anteriores, o SARS-CoV-2 representava 38%. Essa estabilidade difere do cenário nacional, em que a participação do vírus subiu de 24% para 40%, e sugere que o aumento no Distrito Federal ocorreu antes. O VSR teve oito identificações, contra uma no período anterior, número pequeno, mas fora da sazonalidade habitual do vírus. A influenza se manteve em nível baixo. Na semana 50, só 30 das 49 amostras coletadas (61%) estavam processadas, o que impede interpretar essa semana isoladamente.",
+     "paineis": [
+      {
+       "r": [
+        40,
+        118,
+        675,
+        525
+       ],
+       "p": "Proporção de casos por agente etiológico (%), por SE",
+       "apagar": [
+        [
+         40,
+         500,
+         175,
+         525
+        ]
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "47%",
+       "l": "rinovírus nas SE 47 a 50",
+       "d": ""
+      },
+      {
+       "v": "36%",
+       "l": "SARS-CoV-2 nas SE 47 a 50",
+       "d": "38% nas quatro semanas anteriores"
+      },
+      {
+       "v": "61%",
+       "l": "amostras processadas na SE 50",
+       "d": "30 de 49 coletadas"
+      }
+     ],
+     "fonte": "SIVEP-Gripe"
+    },
+    {
+     "slide": 11,
+     "titulo": "Brasil registra 187.154 casos e 8.265 óbitos por SRAG até a SE 50 de 2026, com SARS-CoV-2 em 71% dos óbitos com vírus identificado nas SE 47 a 50",
+     "figura": "Detecção de vírus respiratórios em óbitos por SRAG, por SE de primeiros sintomas e por faixa etária, Brasil, 2026",
+     "texto": "A síndrome respiratória aguda grave (SRAG) reúne os casos respiratórios que evoluem para hospitalização ou óbito. Em 2026, até a semana epidemiológica 50, o Brasil registrou 187.154 casos e 8.265 óbitos, letalidade de 4,4%. Pessoas de 65 anos ou mais concentram 62% das mortes. Apenas 44% dos óbitos tiveram vírus identificado, o que limita a atribuição de causa aos demais. Entre as semanas 47 e 50, o SARS-CoV-2 esteve em 71% dos óbitos com identificação viral, bem acima dos 40% observados nos quadros leves. O rinovírus faz o caminho inverso, com cerca de 35% nos quadros leves e 8% nos óbitos, e a influenza passa de 8% para 14%. As semanas 49 e 50 ainda estão em consolidação, e as proporções recentes se apoiam em poucos óbitos.",
+     "paineis": [
+      {
+       "r": [
+        40,
+        270,
+        500,
+        495
+       ],
+       "p": "Detecção de vírus respiratório em óbitos por SRAG, por SE"
+      },
+      {
+       "r": [
+        510,
+        120,
+        950,
+        460
+       ],
+       "p": "Detecção de vírus respiratório em óbitos por SRAG, por faixa etária"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "187.154",
+       "l": "casos de SRAG",
+       "d": "até a SE 50"
+      },
+      {
+       "v": "8.265",
+       "l": "óbitos por SRAG",
+       "d": "letalidade de 4,4%"
+      },
+      {
+       "v": "71%",
+       "l": "SARS-CoV-2 nos óbitos com vírus identificado",
+       "d": "SE 47 a 50"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 12,
+     "titulo": "Distrito Federal acumula 6.026 casos e 70 óbitos por SRAG até a SE 50 de 2026, com alta de VSR nas SE 47 a 50",
+     "figura": "Vírus respiratórios detectados em casos de SRAG, por SE de início dos sintomas, e incidência de SRAG por região administrativa de residência, Distrito Federal, 2026",
+     "texto": "O Distrito Federal acumula, em 2026, até a semana epidemiológica 50, 6.026 casos de síndrome respiratória aguda grave e 70 óbitos, segundo a Secretaria de Saúde. A letalidade, de 1,2%, é menor que a nacional, de 4,4%. Nas últimas quatro semanas, as detecções de SARS-CoV-2 caíram para cerca de 30, ante 64 nas quatro anteriores, enquanto as de VSR subiram de 27 para 42 e já representam 22% do total. O rinovírus segue em primeiro lugar, com 44%. A distribuição territorial é desigual: a incidência em SCIA/Estrutural, de 569 casos por 100 mil habitantes, é 16 vezes a de Sudoeste/Octogonal, de 36 por 100 mil. A queda de detecções na semana 50 reflete, ao menos em parte, o atraso de registro.",
+     "paineis": [
+      {
+       "r": [
+        55,
+        206,
+        505,
+        505
+       ],
+       "p": "Vírus respiratórios detectados em casos de SRAG, por SE de início dos sintomas"
+      },
+      {
+       "r": [
+        515,
+        155,
+        940,
+        440
+       ],
+       "p": "Incidência de SRAG por RA de residência, SE 50"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "6.026",
+       "l": "casos de SRAG acumulados",
+       "d": "até a SE 50"
+      },
+      {
+       "v": "70",
+       "l": "óbitos acumulados",
+       "d": "letalidade de 1,2%"
+      },
+      {
+       "v": "42",
+       "l": "detecções de VSR nas SE 47 a 50",
+       "d": "27 nas quatro semanas anteriores"
+      }
+     ],
+     "fonte": "Secretaria de Saúde do Distrito Federal"
+    },
+    {
+     "slide": 13,
+     "titulo": "Municípios goianos da RIDE-DF registram 118 casos de SRAG nas SE 47 a 50 de 2026, com menores de 2 anos em 53% dos casos",
+     "figura": "Incidência de SRAG por 100 mil habitantes nos municípios goianos da RIDE-DF, SE 47 a 50 de 2026",
+     "texto": "A Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE-DF) inclui 29 municípios goianos, parte deles com fluxo diário de pessoas para Brasília. Entre as semanas epidemiológicas 47 e 50 de 2026, esses municípios somaram 118 casos de síndrome respiratória aguda grave, ante 139 nas quatro semanas anteriores, segundo a Secretaria de Saúde de Goiás. O perfil etário mudou: menores de 2 anos passaram de 35% para 53% dos casos, e pessoas de 60 anos ou mais recuaram de 22% para 11%. Luziânia, Valparaíso de Goiás, Novo Gama e Cidade Ocidental concentram 53% dos registros. Corumbá de Goiás tem a maior incidência, 37,3 por 100 mil habitantes, mas com apenas quatro casos. Os municípios mineiros da região ficaram de fora por falta de dados do período.",
+     "paineis": [
+      {
+       "r": [
+        520,
+        155,
+        920,
+        500
+       ],
+       "p": "Incidência de SRAG por 100 mil hab., SE 47 a 50"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "118",
+       "l": "casos de SRAG",
+       "d": "139 nas quatro semanas anteriores"
+      },
+      {
+       "v": "53%",
+       "l": "dos casos em menores de 2 anos",
+       "d": "35% no período anterior"
+      },
+      {
+       "v": "37,3",
+       "l": "incidência em Corumbá de Goiás",
+       "d": "por 100 mil hab., quatro casos"
+      }
+     ],
+     "tabela": {
+      "titulo": "Municípios goianos da RIDE-DF com mais casos de SRAG, SE 47 a 50 de 2026",
+      "cab": [
+       "Posição",
+       "Município",
+       "Casos",
+       "Incidência por 100 mil hab."
+      ],
+      "linhas": [
+       [
+        "1º",
+        "Luziânia (GO)",
+        "25",
+        "11,3"
+       ],
+       [
+        "2º",
+        "Valparaíso de Goiás (GO)",
+        "19",
+        "8,7"
+       ],
+       [
+        "3º",
+        "Águas Lindas de Goiás (GO)",
+        "16",
+        "6,5"
+       ],
+       [
+        "4º",
+        "Novo Gama (GO)",
+        "11",
+        "10,2"
+       ],
+       [
+        "5º",
+        "Planaltina (GO)",
+        "9",
+        "8,0"
+       ],
+       [
+        "6º",
+        "Cidade Ocidental (GO)",
+        "8",
+        "7,9"
+       ]
+      ],
+      "nota": "Dados de 28/12/2026, preliminares e sujeitos a alteração. Municípios mineiros sem dados até a SE 50."
+     },
+     "fonte": "Secretaria de Saúde de Goiás"
+    },
+    {
+     "slide": 14,
+     "titulo": "Municípios goianos da RIDE-DF têm 72 detecções virais em SRAG nas SE 47 a 50 de 2026, com alta de SARS-CoV-2 e VSR",
+     "figura": "Detecções virais em casos de SRAG por município de residência e vírus, municípios goianos da RIDE-DF, SE 47 a 50 de 2026",
+     "texto": "A identificação do vírus nos casos graves ajuda a entender o que sustenta as internações no entorno do Distrito Federal. Nos municípios goianos da RIDE-DF, 69 dos 118 casos registrados entre as semanas epidemiológicas 47 e 50 de 2026 tiveram vírus detectado, com 72 detecções. O rinovírus lidera, com 28, mas caiu em relação às 39 das quatro semanas anteriores. O SARS-CoV-2 subiu de 12 para 21, direção oposta à do Distrito Federal, e o VSR, de 8 para 15. Menores de 2 anos respondem por 13 das 15 detecções de VSR e por 12 das 21 de SARS-CoV-2, o que ajuda a explicar o peso dessa faixa etária entre os casos. As três detecções de influenza A são de residentes de Luziânia.",
+     "paineis": [
+      {
+       "r": [
+        520,
+        175,
+        920,
+        455
+       ],
+       "p": "Nº de detecções por município de residência e vírus"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "72",
+       "l": "detecções virais",
+       "d": "em 69 dos 118 casos"
+      },
+      {
+       "v": "21",
+       "l": "detecções de SARS-CoV-2",
+       "d": "12 nas quatro semanas anteriores"
+      },
+      {
+       "v": "15",
+       "l": "detecções de VSR",
+       "d": "13 em menores de 2 anos"
+      }
+     ],
+     "tabela": {
+      "titulo": "Detecções virais em casos de SRAG nos municípios goianos da RIDE-DF, SE 47 a 50 de 2026",
+      "cab": [
+       "Vírus",
+       "Detecções (n)",
+       "% das detecções"
+      ],
+      "linhas": [
+       [
+        "Rinovírus",
+        "28",
+        "38,9"
+       ],
+       [
+        "SARS-CoV-2",
+        "21",
+        "29,2"
+       ],
+       [
+        "VSR",
+        "15",
+        "20,8"
+       ],
+       [
+        "Adenovírus",
+        "3",
+        "4,2"
+       ],
+       [
+        "Influenza A",
+        "3",
+        "4,2"
+       ],
+       [
+        "Metapneumovírus",
+        "1",
+        "1,4"
+       ],
+       [
+        "Influenza B",
+        "1",
+        "1,4"
+       ]
+      ],
+      "total": [
+       "Total",
+       "72",
+       "100,0"
+      ]
+     },
+     "fonte": "Secretaria de Saúde de Goiás"
+    },
+    {
+     "slide": 15,
+     "titulo": "Cobertura vacinal contra influenza em idosos é de 56,4% no Distrito Federal e de 40,3% na RIDE-DF em 2026",
+     "figura": "Cobertura vacinal contra influenza em crianças de 6 meses a menores de 6 anos, gestantes e idosos, Distrito Federal e RIDE-DF, 2026",
+     "texto": "A vacinação contra a influenza tem como grupos prioritários crianças de 6 meses a menores de 6 anos, gestantes e idosos, com meta de 90%. Em 2026, segundo o Ministério da Saúde, a menor cobertura no Distrito Federal e na RIDE-DF está entre os idosos, com 56,4% e 40,3%, justamente o grupo com mais óbitos por SRAG no país. Na RIDE-DF, são cerca de 122 mil idosos sem registro de vacinação, e nenhum município chega a 60%. Entre as crianças, a cobertura é de 63,4% no Distrito Federal e de 48,2% na RIDE-DF. As gestantes têm os maiores percentuais, 107,0% e 87,1%, mas valores acima de 100%, que chegam a 169% em Simolândia, indicam denominador subestimado e não permitem concluir que a meta foi atingida.",
+     "paineis": [
+      {
+       "r": [
+        60,
+        150,
+        935,
+        500
+       ],
+       "p": "Crianças de 6 meses a menores de 6 anos, gestantes e idosos",
+       "apagar": [
+        [
+         70,
+         408,
+         330,
+         452
+        ],
+        [
+         375,
+         408,
+         585,
+         452
+        ],
+        [
+         680,
+         408,
+         890,
+         452
+        ]
+       ]
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "56,4%",
+       "l": "idosos vacinados no DF",
+       "d": "40,3% na RIDE-DF"
+      },
+      {
+       "v": "63,4%",
+       "l": "crianças vacinadas no DF",
+       "d": "48,2% na RIDE-DF"
+      },
+      {
+       "v": "107,0%",
+       "l": "gestantes vacinadas no DF",
+       "d": "87,1% na RIDE-DF"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    }
+   ]
+  },
+  {
+   "id": "arboviroses",
+   "nome": "Arboviroses",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 16,
+     "titulo": "Brasil registra 55.987 casos prováveis de dengue nas SE 47 a 50 de 2026, queda de 1,8%, com Goiás à frente em incidência e casos graves",
+     "figura": "Incidência de casos prováveis e de casos graves de dengue por 100 mil habitantes e letalidade em casos graves (%) por UF, Brasil, SE 47 a 50 de 2026",
+     "texto": "Entre as SE 47 e 50 de 2026, o Brasil registrou 55.987 casos prováveis de dengue, 1,8% abaixo do publicado para as SE 46 a 49. Goiás concentra o cenário mais relevante, com 17.643 casos prováveis, incidência de 237,7 por 100 mil habitantes e 258 casos graves. Depois de Goiás, os estados com maior incidência são Acre (72,6), Tocantins (55,8) e Espírito Santo (55,7). Os casos graves (dengue grave e dengue com sinais de alarme) somaram 459 no país, 1,9% acima da semana anterior, e mais da metade deles (258) ocorreu em Goiás, onde a incidência de casos graves foi de 3,5 por 100 mil habitantes. Foram confirmados 4 óbitos, e 64 permanecem em investigação. As maiores letalidades em casos graves foram registradas em Pernambuco, São Paulo, Mato Grosso e Goiás, todos com um óbito cada.",
+     "paineis": [
+      {
+       "r": [
+        40,
+        205,
+        320,
+        500
+       ],
+       "p": "Incidência de casos prováveis por 100 mil hab."
+      },
+      {
+       "r": [
+        330,
+        205,
+        632,
+        500
+       ],
+       "p": "Incidência de casos graves por 100 mil hab."
+      },
+      {
+       "r": [
+        640,
+        198,
+        950,
+        505
+       ],
+       "p": "Letalidade em casos graves de dengue (%)"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "55.987",
+       "l": "casos prováveis",
+       "d": "-1,8% em relação às SE 46 a 49"
+      },
+      {
+       "v": "459",
+       "l": "casos graves",
+       "d": "+1,9% em relação às SE 46 a 49"
+      },
+      {
+       "v": "4",
+       "l": "óbitos confirmados",
+       "d": "64 em investigação"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 17,
+     "titulo": "Distrito Federal registra 5.115 casos prováveis de dengue até a SE 49 de 2026, sem óbitos e com predomínio de DENV-3",
+     "figura": "Incidência de casos prováveis de dengue por 100 mil habitantes, SE 46 a 49, e sorotipos identificados por RT-PCR, por SE de coleta, Distrito Federal, 2026",
+     "texto": "No Distrito Federal, até a SE 49 de 2026, foram notificados 14.553 casos suspeitos de dengue em residentes, dos quais 5.115 foram classificados como prováveis, 169 a mais que no acumulado até a semana anterior (aumento de 3,4%). Foram confirmados 296 casos, 20 deles com sinais de alarme, e não há óbitos. Em relação ao mesmo período de 2025, houve redução de 51,9% nos casos prováveis e de 89,7% nos confirmados. As maiores incidências acumuladas estão nas regiões de saúde Leste, com 206,8 por 100 mil habitantes, Sul, com 201,6, e Oeste, com 166,3, enquanto a Sudoeste reúne o maior número absoluto, com 1.248 casos. A incidência segue abaixo do canal endêmico, com discreta alta desde a SE 44, compatível com o início do período sazonal 2026/2027. Entre as 213 amostras com RT-PCR detectável (positividade de 1,7%), predomina o DENV-3, com 111, seguido do DENV-2, com 40, e do DENV-1, com 2, sem detecção de DENV-4. Outras 20 tiveram relação temporal com a vacina atenuada.",
+     "paineis": [
+      {
+       "r": [
+        545,
+        155,
+        905,
+        395
+       ],
+       "p": "Incidência dos casos prováveis por 100 mil hab., SE 46 a 49"
+      },
+      {
+       "r": [
+        55,
+        322,
+        556,
+        508
+       ],
+       "p": "Sorotipos de dengue identificados por RT-PCR, por SE de coleta"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "5.115",
+       "l": "casos prováveis",
+       "d": "+3,4% em relação à semana anterior"
+      },
+      {
+       "v": "296",
+       "l": "casos confirmados",
+       "d": "20 com sinais de alarme"
+      },
+      {
+       "v": "0",
+       "l": "óbitos",
+       "d": ""
+      }
+     ],
+     "fonte": "Secretaria de Saúde do Distrito Federal"
+    },
+    {
+     "slide": 18,
+     "titulo": "Brasil registra 5.478 casos prováveis de chikungunya nas SE 47 a 50 de 2026, com 49,2% em Mato Grosso do Sul",
+     "figura": "Estados com maiores incidências de casos prováveis de chikungunya por 100 mil habitantes, Brasil, SE 47 a 50 de 2026",
+     "texto": "Entre as SE 47 e 50 de 2026, o Brasil registrou 5.478 casos prováveis de chikungunya, incidência de 2,6 por 100 mil habitantes, 5,2% acima do publicado para as SE 46 a 49. Há 4 óbitos confirmados e 4 em investigação. A transmissão está concentrada em Mato Grosso do Sul, com 2.696 casos, 49,2% do total nacional, e incidência de 92,2 por 100 mil habitantes, cerca de 35 vezes a média do país. Em seguida, as maiores incidências por 100 mil habitantes foram registradas em Minas Gerais (851 casos; 4,0), Rio de Janeiro (650; 3,8), Tocantins (44; 2,8) e Mato Grosso (88; 2,3).",
+     "paineis": [
+      {
+       "r": [
+        520,
+        160,
+        880,
+        505
+       ],
+       "p": "Incidência de chikungunya por 100 mil hab., SE 47 a 50"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "5.478",
+       "l": "casos prováveis",
+       "d": "+5,2% em relação às SE 46 a 49"
+      },
+      {
+       "v": "92,2",
+       "l": "incidência em Mato Grosso do Sul",
+       "d": "por 100 mil hab., 2.696 casos"
+      },
+      {
+       "v": "4",
+       "l": "óbitos confirmados",
+       "d": "4 em investigação"
+      }
+     ],
+     "tabela": {
+      "titulo": "Estados com maior incidência de casos prováveis de chikungunya, SE 47 a 50 de 2026",
+      "cab": [
+       "UF",
+       "Casos prováveis",
+       "Incidência por 100 mil hab.",
+       "Variação*"
+      ],
+      "linhas": [
+       [
+        "Mato Grosso do Sul",
+        "2.696",
+        "92,2",
+        "+0,5%"
+       ],
+       [
+        "Minas Gerais",
+        "851",
+        "4,0",
+        "+6,1%"
+       ],
+       [
+        "Rio de Janeiro",
+        "650",
+        "3,8",
+        "+2,2%"
+       ],
+       [
+        "Tocantins",
+        "44",
+        "2,8",
+        "-2,1%"
+       ],
+       [
+        "Mato Grosso",
+        "88",
+        "2,3",
+        ""
+       ]
+      ],
+      "total": [
+       "Brasil",
+       "5.478",
+       "2,6",
+       "+5,2%"
+      ],
+      "nota": "*Em relação ao publicado para as SE 46 a 49."
+     },
+     "fonte": "Ministério da Saúde"
+    }
+   ]
+  },
+  {
+   "id": "mpox",
+   "nome": "Mpox",
+   "risco": "Risco 2",
+   "risco_desc": "Humanos",
+   "itens": [
+    {
+     "slide": 20,
+     "titulo": "Brasil chega a 3.563 casos confirmados e 6 óbitos por mpox até a SE 51 de 2026, com o primeiro óbito em Goiás",
+     "figura": "Casos de mpox por semana epidemiológica, Brasil, 2026 até a SE 51 (SE 51 incompleta)",
+     "texto": "O Brasil chegou a 3.563 casos confirmados de mpox em 2026, 194 a mais que no SITREP anterior (+6,0%), um ritmo menor que o da semana passada (+7%). Os casos suspeitos subiram 12,7%, para 4.807, e os prováveis somam 121. Houve o sexto óbito do ano, o primeiro fora do Rio de Janeiro e de São Paulo: um homem vivendo com HIV em Goiás, estado vizinho do Distrito Federal. O pico continua na SE 47, com cerca de 525 casos, e as SE 50 e 51 ainda estão incompletas, de modo que a queda no fim da curva deve ser vista com cautela.",
+     "paineis": [
+      {
+       "r": [
+        40,
+        100,
+        905,
+        365
+       ],
+       "p": "Casos de mpox por SE, Brasil, 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "3.563",
+       "l": "casos confirmados",
+       "d": "+6,0% (+194)"
+      },
+      {
+       "v": "4.807",
+       "l": "casos suspeitos",
+       "d": "+12,7% (+542)"
+      },
+      {
+       "v": "6",
+       "l": "óbitos",
+       "d": "+1, em Goiás"
+      }
+     ],
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 21,
+     "titulo": "Rio de Janeiro e Ceará lideram a incidência de mpox no Brasil até a SE 51 de 2026, com 5,4 casos por 100 mil habitantes",
+     "figura": "Incidência de casos confirmados e prováveis de mpox por 100 mil habitantes, por UF, Brasil, SE 1 a 51 de 2026",
+     "texto": "A incidência nacional de mpox está em 1,7 caso por 100 mil habitantes. Rio de Janeiro e Ceará (5,4) e o Distrito Federal (5,0) têm as maiores taxas, cerca de três vezes a média do país. A Paraíba segue em quarto lugar (2,9), o que acompanha o aumento de casos no Nordeste. São Paulo tem o maior número de casos (1.111), mas incidência menor (2,4) em razão do tamanho da população. No Distrito Federal, a incidência de 2026 é cerca de seis vezes a de 2025, que foi de 0,8.",
+     "paineis": [
+      {
+       "r": [
+        530,
+        142,
+        955,
+        512
+       ],
+       "p": "Incidência de mpox por UF, SE 1 a 51 de 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "1,7",
+       "l": "incidência nacional",
+       "d": "por 100 mil hab."
+      },
+      {
+       "v": "5,4",
+       "l": "Rio de Janeiro e Ceará",
+       "d": "por 100 mil hab."
+      },
+      {
+       "v": "5,0",
+       "l": "Distrito Federal",
+       "d": "0,8 em 2025"
+      }
+     ],
+     "tabela": {
+      "titulo": "UF com maiores incidências de mpox, Brasil, SE 1 a 51 de 2026",
+      "cab": [
+       "Unidade da Federação",
+       "Casos",
+       "Incidência por 100 mil hab."
+      ],
+      "linhas": [
+       [
+        "Rio de Janeiro",
+        "943",
+        "5,4"
+       ],
+       [
+        "Ceará",
+        "503",
+        "5,4"
+       ],
+       [
+        "Distrito Federal",
+        "155",
+        "5,0"
+       ],
+       [
+        "Paraíba",
+        "117",
+        "2,9"
+       ],
+       [
+        "São Paulo",
+        "1.111",
+        "2,4"
+       ]
+      ],
+      "total": [
+       "Brasil",
+       "",
+       "1,7"
+      ]
+     },
+     "fonte": "Ministério da Saúde"
+    },
+    {
+     "slide": 22,
+     "titulo": "Distrito Federal soma 171 casos confirmados de mpox em 2026 até 22 de dezembro, sem óbitos",
+     "figura": "Casos confirmados de mpox por SE, Distrito Federal, 2026 (dados até 22/12)",
+     "texto": "A Secretaria de Saúde do Distrito Federal não publicou novo informe desde 22 de dezembro, e os dados do DF são os mesmos do SITREP anterior. São 171 casos confirmados em 2026, sem óbitos, sendo 151 de residentes e 20 de outras UFs. O perfil se mantém: 95,3% são homens e 52,0% têm de 30 a 39 anos. Os casos cresceram a partir de outubro, com pico de 27 por semana nas SE 46 e 47.",
+     "paineis": [
+      {
+       "r": [
+        55,
+        128,
+        915,
+        420
+       ],
+       "p": "Casos confirmados de mpox por SE, Distrito Federal, 2026"
+      }
+     ],
+     "indicadores": [
+      {
+       "v": "171",
+       "l": "casos confirmados",
+       "d": "151 residentes no DF"
+      },
+      {
+       "v": "95,3%",
+       "l": "sexo masculino",
+       "d": ""
+      },
+      {
+       "v": "52,0%",
+       "l": "de 30 a 39 anos",
+       "d": ""
+      }
+     ],
+     "fonte": "Secretaria de Saúde do Distrito Federal"
+    }
+   ]
+  }
+ ],
+ "elaboracao": {
+  "eixos": [
+   [
+    "Alerta ambiental",
+    "Vitória Chagas"
+   ],
+   [
+    "Síndrome gripal e SRAG",
+    "Vitória Chagas"
+   ],
+   [
+    "Arboviroses",
+    "Ianna Lins"
+   ],
+   [
+    "Mpox",
+    "Kamilla Araújo"
+   ]
+  ],
+  "revisao": [
+   "Jonas Brant"
+  ]
+ }
+}
