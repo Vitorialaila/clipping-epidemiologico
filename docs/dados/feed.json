@@ -20,6 +20,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação",
+  "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/30/mpox-em-sergipe-sobe-para-16-o-numero-de-casos-confirmados-e-18-em-investigacao.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Novo Hamburgo segue em alerta para surto de dengue",
+  "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/novo-hamburgo-segue-em-alerta-para-surto-de-dengue-15373314.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 12.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Primeiro caso de MPOX em Santa Maria",
   "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-santa-maria-e-uruguaiana/video/primeiro-caso-de-mpox-em-santa-maria-15368965.ghtml",
   "d": "2026-12-30",
@@ -38,6 +74,25 @@
   "c": "alerta"
  },
  {
+  "t": "Chuvas deixam desabrigados, manchas de óleo atingem praias e mais de 100 pessoas passam mal após comer em pizzaria; relembre fatos que marcaram a Paraíba em 2026",
+  "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/30/chuvas-deixam-desabrigados-manchas-de-oleo-atingem-praias-e-mais-de-100-pessoas-passam-mal-apos-comer-em-pizzaria-relembre-fatos-que-marcaram-a-paraiba-em-2026.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Doenças transmitidas por alimentos e água"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "atencao"
+ },
+ {
   "t": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
   "d": "2026-12-30",
@@ -54,6 +109,114 @@
   "i": "clima",
   "m": [],
   "c": "monitoramento"
+ },
+ {
+  "t": "Calor extremo: Saúde publica orientações para proteger idosos",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-52",
+  "r": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país. A nota técnica recomenda ações de prevenção…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Casos suspeitos de Mpox são investigados em Passo Fundo",
+  "u": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-cruz-alta-erechim-passo-fundo-e-santa-rosa/video/casos-suspeitos-de-mpox-sao-investigados-em-passo-fundo-15371520.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Mpox: Maracanã confirma caso da doença no nordeste do Pará",
+  "u": "https://g1.globo.com/pa/para/noticia/2026/12/30/mpox-maracana-confirma-caso-da-doenca-no-nordeste-do-para.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Cidade do interior de SP confirma 2 novos casos de Mpox e chega a 5 registros em 2026",
+  "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/30/cidade-do-interior-de-sp-confirma-2-novos-casos-de-mpox-e-chega-a-5-registros-em-2026.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Painel El Niño: Boletim de DEZEMBRO é divulgado",
+  "u": "https://portal.inmet.gov.br/noticias/painel-el-niño-boletim-de-dezembro-é-divulgado",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "INMET",
+  "fn": "INMET | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
+  "u": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Internacional",
+  "a": [
+   "Cólera"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "agua",
+  "m": [],
+  "c": "alerta"
  },
  {
   "t": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
@@ -118,6 +281,26 @@
  {
   "t": "Onda de calor deve se prolongar até quarta-feira (30) no Distrito Federal",
   "u": "https://www.agenciabrasilia.df.gov.br/w/onda-de-calor-deve-se-prolongar-ate-quarta-feira-30-no-distrito-federal",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Defesa Civil DF",
+  "fn": "Agência Brasília",
+  "e": "DF",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 13.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [
+   "Distrito Federal"
+  ],
+  "c": "monitoramento"
+ },
+ {
+  "t": "GDF distribui água no Setor Comercial Sul e em Taguatinga para enfrentar onda de calor",
+  "u": "https://agenciabrasilia.df.gov.br/w/gdf-distribui-agua-no-setor-comercial-sul-e-em-taguatinga-para-enfrentar-onda-de-calor",
   "d": "2026-12-29",
   "df": "29 dez 2026",
   "f": "Defesa Civil DF",
@@ -318,6 +501,24 @@
  {
   "t": "Casos de Covid-19 aumentam mais de 1.000% em um mês e testes esgotam em farmácias de Presidente Prudente",
   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/casos-de-covid-19-aumentam-em-um-mes-e-testes-esgotam-em-farmacias-de-presidente-prudente.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Adolescente de 17 anos morre de Covid-19 em Uberaba",
+  "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/adolescente-de-17-anos-morre-de-covid-19-em-uberaba.ghtml",
   "d": "2026-12-29",
   "df": "29 dez 2026",
   "f": "G1",
