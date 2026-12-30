@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,9 +80,9 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 2372,
-  "novos": 3,
+  "novos": 0,
   "exemplos": [
    "QuickStats: Percentage of Adults Aged ≥18 Years with Any Difficulty Seeing Even When Wearing Glasses or Contact Lenses, ",
    "Emergency Department Visits Related to Anxiety and Depression - United States, 2022-2025",
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,19 +100,19 @@
   ]
  },
  "ms-noticias": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 15,
   "novos": 1,
   "exemplos": [
+   "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)",
    "Novo guia busca tornar análise ética de pesquisas clínicas mais clara e segura para participantes",
-   "Saúde amplia uso do prontuário eletrônico das UBS em navios da Marinha e fortalece cuidado com populações ribeirinhas",
-   "Curso gratuito oferece formação em epidemiologia para gestores do SUS"
+   "Saúde amplia uso do prontuário eletrônico das UBS em navios da Marinha e fortalece cuidado com populações ribeirinhas"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 0,
   "exemplos": [
    "Fiocruz manifesta solidariedade ao povo cubano e defende a saúde como ponte para a paz",
    "Seminário promove diálogo sobre a saúde dos povos das águas",
@@ -120,7 +120,7 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,9 +130,9 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
-  "novos": 5,
+  "novos": 0,
   "exemplos": [
    "Escala Policlínica de Posse – Janeiro",
    "Escala Policlínica de Formosa – Janeiro",
@@ -140,25 +140,37 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 10,
-  "novos": 3,
+  "novos": 1,
   "exemplos": [
+   "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
    "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
-   "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-   "Copacabana terá esquema especial de segurança com 3,5 mil policiais"
+   "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-29T23:35:35+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20%22caso%20suspeito%22%20OR%20%22casos%20suspeitos%22%20OR%20%22%C3%B3bito%20suspeito%22%20OR%20%22suspeita%20de%20meningite%22%20OR%20%22suspeita%20de%20sarampo%22%20OR%20%22suspeita%20de%20raiva%"
+  "em": "2026-12-30T06:18:30+00:00",
+  "lidos": 443,
+  "novos": 5,
+  "exemplos": [
+   "Dom Expedito Lopes registra caso suspeito de mpox no Piauí",
+   "Saúde investiga três casos suspeitos de mpox em Paranarama",
+   "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA"
+  ]
  },
  "metropoles-busca": {
-  "em": "2026-12-29T23:35:35+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ametropoles.com%20surto%20OR%20%22casos%20confirmados%22%20OR%20%22caso%20confirmado%22%20OR%20%22primeiro%20caso%22%20OR%20%22aulas%20suspensas%22%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2026-12-30T06:18:30+00:00",
+  "lidos": 47,
+  "novos": 0,
+  "exemplos": [
+   "Mpox: Anvisa revisa regra e orienta isolar casos suspeitos antes de exame",
+   "Governo confirma 7 casos de leptospirose em Atibaia após corrida na lama",
+   "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode"
+  ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -168,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -178,17 +190,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-29T23:35:35+00:00",
-  "lidos": 26,
+  "em": "2026-12-30T06:18:30+00:00",
+  "lidos": 27,
   "novos": 1,
   "exemplos": [
    "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
    "Tracking power outages across the US",
-   "Got sick over the holidays? Here’s what you should do"
+   "Nor’easter to explode in strength tonight as holiday travel nears final peak"
   ]
  },
  "inmet": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -198,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -208,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 37,
-  "novos": 2,
+  "novos": 1,
   "exemplos": [
+   "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão",
    "Onda de calor deve se prolongar até quarta-feira (30) no Distrito Federal",
-   "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
-   "Centenas de alimentos arrecadados durante espetáculo Tributo ao Rei do Pop, em Brasília"
+   "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-29T23:35:35+00:00",
+  "em": "2026-12-30T06:18:30+00:00",
   "lidos": 20,
-  "novos": 10,
+  "novos": 1,
   "exemplos": [
-   "Onda de calor coloca o DF sob aviso e temperaturas podem chegar a 33ºC",
    "Preso da Papuda foge e é recapturado horas depois",
-   "Servidor terceirizado é preso por furtar cartões de policiais penais na Papuda"
+   "GDF orienta sobre fogos e proteção aos animais no réveillon",
+   "Emoção marca despedida da jornalista Silvia Seabra no Campo da Esperança"
   ]
  }
 }

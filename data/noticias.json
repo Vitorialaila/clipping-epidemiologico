@@ -1,5 +1,74 @@
 [
  {
+  "id": "b1428fe350767e",
+  "titulo": "Primeiro caso de MPOX em Santa Maria",
+  "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-santa-maria-e-uruguaiana/video/primeiro-caso-de-mpox-em-santa-maria-15368965.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-30",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil"
+ },
+ {
+  "id": "53be68c0da4275",
+  "titulo": "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
+  "url": "https://www.cnn.com/2026/12/30/europe/london-police-phone-snatching-intl",
+  "fonte_id": "cnn-busca",
+  "fonte": "CNN",
+  "sigla": "CNN",
+  "idioma": "en",
+  "data": "2026-12-30",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 3.5,
+  "agravos": [],
+  "escopo": "Internacional",
+  "termos_evento": [
+   "epidemic"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "internacional"
+ },
+ {
+  "id": "50b2db2599704f",
+  "titulo": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
+  "fonte_id": "agencia-brasil-geral",
+  "fonte": "Agência Brasil | Geral",
+  "sigla": "Agência Brasil",
+  "idioma": "pt",
+  "data": "2026-12-30",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informações oficiais das buscas. Também afirmou estar em contato com autoridades e ter se colocado à disposição da família para prestar apoio. O Corpo de Bombeiros disse ter contabilizado, até o momento, 25 pessoas envolvidas no acidente . A maioria apresentou ferimentos leves e foi conduzida para atendimento médico por ambulâncias da corporação e da Prefeitura de Búzios, e por embarcações civis. Os militares do quartel de Búzios realizam buscas na região para localizar Diógenes Vinicius, com apoio do quartel de Cabo Frio, município vizinho.",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "31ec4349a00d1c",
   "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
@@ -136,6 +205,31 @@
   "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
  },
  {
+  "id": "f65bc5052b1015",
+  "titulo": "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA",
+  "url": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "investigacao"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · seis casos · Brasil"
+ },
+ {
   "id": "2e67c61758b6b9",
   "titulo": "Amapá confirma 2 novos casos de mpox e chega a 3 registros em 2026",
   "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/amapa-confirma-2-novos-casos-de-mpox-e-chega-a-3-registros-em-2026.ghtml",
@@ -182,6 +276,98 @@
   "motivo": "Mpox (notificação imediata) · confirma · Brasil"
  },
  {
+  "id": "c9aabc6a6a94d4",
+  "titulo": "Casos de Mpox em Alagoas quase dobram em quatro dias e chegam a 23 confirmados",
+  "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/29/casos-de-mpox-em-alagoas-quase-dobram-em-quatro-dias-e-chegam-a-23-confirmados.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Casos de Mpox · Brasil"
+ },
+ {
+  "id": "559f64ce7d2d1c",
+  "titulo": "Piauí registra novo caso de Mpox; estado já ultrapassa 40 casos",
+  "url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/piaui-registra-novo-caso-de-mpox-estado-ja-ultrapassa-40-casos-15369160.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · 40 casos · Brasil"
+ },
+ {
+  "id": "7bf05e644c391d",
+  "titulo": "Paraíba registra casos de mpox em crianças e reforça alerta",
+  "url": "https://g1.globo.com/pb/paraiba/videos-jpb2/video/paraiba-registra-casos-de-mpox-em-criancas-e-reforca-alerta-15371183.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 9.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · casos de mpox · Brasil"
+ },
+ {
+  "id": "535f8688748ee4",
+  "titulo": "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-aciona-forca-nacional-do-sus-para-enfrentamento-as-ondas-de-calor-extremo-no-rio-de-janeiro-rj",
+  "fonte_id": "ms-noticias",
+  "fonte": "Ministério da Saúde | Notícias",
+  "sigla": "MS",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 8.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "07dec196a7e3f0",
   "titulo": "Dengue avança no Tocantins e estado registra segunda maior incidência do Brasil",
   "url": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/dengue-avanca-no-tocantins-e-estado-registra-segunda-maior-incidencia-do-brasil-15368919.ghtml",
@@ -226,6 +412,32 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "COVID-19 (notificação imediata) · Casos de Covid-19 · Brasil"
+ },
+ {
+  "id": "d9006bdb7d15e6",
+  "titulo": "Governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar onda de calor",
+  "url": "https://www.agenciasp.sp.gov.br/saude/mobilizacao-saude-onda-de-calor/",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "agenciasp.sp.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
+  "municipios": [],
+  "pontuacao": 7.0,
+  "agravos": [
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "onda de calor",
+   "emite alerta"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Saúde ambiental e clima · estudo, orientação ou relato retrospectivo · Brasil"
  },
  {
   "id": "4f036345d7c3d1",
@@ -1256,6 +1468,29 @@
   "se": "2026-52",
   "descricao": "",
   "coletado_em": "2026-12-29T23:35:35+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "def54805c0f51b",
+  "titulo": "Emoção marca despedida da jornalista Silvia Seabra no Campo da Esperança",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561080-emocao-marca-despedida-da-jornalista-silvia-seabra-no-campo-da-esperanca.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-30T06:18:30+00:00",
   "municipios": [
    "Distrito Federal"
   ],
