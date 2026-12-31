@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,29 +90,23 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-30T21:21:04+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Their Recovery, His Greatest Victory",
-   "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
-   "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola"
-  ]
+  "em": "2026-12-31T02:40:04+00:00",
+  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
  },
  "ms-noticias": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
-   "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)",
-   "Novo guia busca tornar análise ética de pesquisas clínicas mais clara e segura para participantes"
+   "Ministério da Saúde reforça cuidados para corredores durante ondas de calor",
+   "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
+   "Decreto consolida marco para produzir no Brasil tecnologias estratégicas do SUS"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
    "Fiocruz manifesta solidariedade ao povo cubano e defende a saúde como ponte para a paz",
@@ -120,9 +114,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Calor extremo: Saúde publica orientações para proteger idosos",
    "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
@@ -130,9 +124,9 @@
   ]
  },
  "ses-go": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
-  "novos": 4,
+  "novos": 0,
   "exemplos": [
    "Escala Policlínica de Quirinópolis – Janeiro",
    "Escala HEJ – Janeiro",
@@ -140,28 +134,28 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
    "2026 em imagens: veja fotos que marcaram o ano",
-   "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-   "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro"
+   "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 435,
-  "novos": 8,
+  "novos": 2,
   "exemplos": [
+   "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
    "Casos suspeitos de Mpox são investigados em Passo Fundo",
-   "Dom Expedito Lopes registra caso suspeito de mpox no Piauí",
-   "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA"
+   "Dom Expedito Lopes registra caso suspeito de mpox no Piauí"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-30T21:21:04+00:00",
-  "lidos": 42,
+  "em": "2026-12-31T02:40:04+00:00",
+  "lidos": 43,
   "novos": 0,
   "exemplos": [
    "Mpox: Anvisa revisa regra e orienta isolar casos suspeitos antes de exame",
@@ -170,7 +164,7 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -180,7 +174,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -190,8 +184,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-30T21:21:04+00:00",
-  "lidos": 97,
+  "em": "2026-12-31T02:40:04+00:00",
+  "lidos": 49,
   "novos": 0,
   "exemplos": [
    "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
@@ -200,9 +194,9 @@
   ]
  },
  "inmet": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 9,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "INMET divulga condições do tempo para o  Réveillon e o feriado de Ano-Novo",
    "Painel El Niño: Boletim de DEZEMBRO é divulgado",
@@ -210,7 +204,7 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,9 +214,9 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-30T21:21:04+00:00",
-  "lidos": 29,
-  "novos": 1,
+  "em": "2026-12-31T02:40:04+00:00",
+  "lidos": 31,
+  "novos": 0,
   "exemplos": [
    "Autorizado repasse de R$ 15,6 milhões para duas cidades gaúchas afetadas por desastres",
    "GDF distribui água no Setor Comercial Sul e em Taguatinga para enfrentar onda de calor",
@@ -230,9 +224,9 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-30T21:21:04+00:00",
+  "em": "2026-12-31T02:40:04+00:00",
   "lidos": 20,
-  "novos": 9,
+  "novos": 0,
   "exemplos": [
    "GDF define calendário de 2027 de feriados e pontos facultativos",
    "Entenda o alerta sobre a oferta de combustíveis nos postos do DF",

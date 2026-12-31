@@ -201,6 +201,42 @@
   "c": "monitoramento"
  },
  {
+  "t": "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
+  "u": "https://g1.globo.com/ms/mato-grosso-do-sul/videos-mstv-1-edicao-corumba/video/corumba-registra-casos-suspeitos-de-mpox-e-aguarda-resultado-de-exames-15373509.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "g1 em 1 Minuto Pará: Marabá confirma casos de mpox e bairros sem água na véspera de natal",
+  "u": "https://g1.globo.com/pa/para/g1-em-1-minuto/video/g1-em-1-minuto-para-maraba-confirma-casos-de-mpox-e-bairros-sem-agua-na-vespera-de-natal-15373570.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
   "u": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
   "d": "2026-12-30",
@@ -219,8 +255,45 @@
   "c": "alerta"
  },
  {
+  "t": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-prevencao-contra-dengue-diante-do-periodo-de-sazonalidade-das-arboviroses",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Dengue",
+   "Arboviroses"
+  ],
+  "p": 8.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
   "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-orientacoes-para-proteger-pessoas-idosas-do-calor-extremo",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/forca-nacional-do-sus-inicia-acao-no-rio-de-janeiro-para-reforcar-a-resposta-da-rede-de-saude-ao-calor-extremo",
   "d": "2026-12-30",
   "df": "30 dez 2026",
   "f": "MS",
