@@ -24985,57 +24985,5 @@
   "i": "virus",
   "m": [],
   "c": "atencao"
- },
- {
-  "t": "Risk to general population remains very low following fourth imported Ebola case in Europe",
-  "u": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-very-low-following-fourth-imported-ebola-case-europe",
-  "d": "2026-10-01",
-  "df": "01 out 2026",
-  "f": "ECDC",
-  "fn": "ECDC | News",
-  "e": "Internacional",
-  "a": [
-   "Doença pelo vírus Ebola"
-  ],
-  "p": 6.5,
-  "se": "2026-39",
-  "r": "A healthcare worker from Europe based in the DRC who tested positive for Bundibugyo virus on 29 September has been medically evacuated to receive specialised care.",
-  "i": "virus",
-  "m": [],
-  "c": "alerta"
- },
- {
-  "t": "Unannounced Drills Using Patient Actors to Evaluate Health Care Facility Readiness for Infectious Disease Outbreaks - New Jersey, New York, and U.S. Virgin Islands, January-June 2026",
-  "u": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766555",
-  "d": "2026-10-01",
-  "df": "01 out 2026",
-  "f": "CDC",
-  "fn": "CDC | MMWR",
-  "e": "Américas",
-  "a": [],
-  "p": 5.0,
-  "se": "2026-39",
-  "r": "This report describes mystery patient drills conducted in health care facilities in New Jersey, New York, and the U.S. Virgin Islands to simulate response to an infectious disease outbreak.",
-  "i": "alerta",
-  "m": [],
-  "c": "monitoramento"
- },
- {
-  "t": "New hepatitis surveillance report shows strengthened public health cooperation with EU candidate countries",
-  "u": "https://www.ecdc.europa.eu/en/news-events/new-hepatitis-surveillance-report-shows-strengthened-public-health-cooperation-eu",
-  "d": "2026-10-01",
-  "df": "01 out 2026",
-  "f": "ECDC",
-  "fn": "ECDC | News",
-  "e": "Internacional",
-  "a": [
-   "Hepatites virais"
-  ],
-  "p": 4.5,
-  "se": "2026-39",
-  "r": "The report brings together surveillance data on hepatitis A from EU candidate countries.",
-  "i": "virus",
-  "m": [],
-  "c": "monitoramento"
  }
 ]

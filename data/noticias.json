@@ -1,5 +1,145 @@
 [
  {
+  "id": "495f2449d4bee0",
+  "titulo": "Após tragédia em Búzios, especialistas alertam para riscos no Lago Paranoá",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561536-apos-tragedia-em-buzios-especialistas-alertam-para-riscos-no-lago-paranoa.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "464b98489669d4",
+  "titulo": "Virada na Esplanada e na Prainha: veja a programação completa do Réveillon no DF",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561556-virada-na-esplanada-e-na-prainha-veja-a-programacao-completa-do-reveillon-no-df.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0895c77f2ef992",
+  "titulo": "Calor recorde no DF aumenta em até 400% a procura por clubes e piscinas",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560895-calor-recorde-no-df-aumenta-em-ate-400-a-procura-por-clubes-e-piscinas.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "0444954b869687",
+  "titulo": "DF terá Réveillon de calor intenso e temperaturas de até 33°C",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561352-df-tera-reveillon-de-calor-intenso-e-temperaturas-de-ate-33-c.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "4424e92e12ada1",
+  "titulo": "Janeiro começa com queima de estoques no comércio do Distrito Federal",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561409-janeiro-comeca-com-queima-de-estoques-no-comercio-do-distrito-federal.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "bd203756e7b334",
+  "titulo": "Alerta para coração hídrico do Brasil",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561551-alerta-para-coracao-hidrico-do-brasil.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2026-12-31T10:49:55+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [
+   "alerta para"
+  ],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "c9eddb5e24d33c",
   "titulo": "DF continua sob onda de calor até sábado (2); confira cuidados",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561234-df-continua-sob-onda-de-calor-ate-sabado-2-confira-cuidados.html",
