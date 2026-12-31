@@ -1,5 +1,170 @@
 [
  {
+  "t": "Onda de calor, temporais de verão e tsunamis meteorológicos marcaram o mês de dezembro",
+  "u": "https://defesacivil.sc.gov.br/onda-de-calor-temporais-de-verao-e-tsunamis-meteorologicos-marcaram-o-mes-de-dezembro/",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Defesa Civil - SC",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Boletim da Fiocruz aponta alta de casos graves de Covid-19 em Sergipe e outros nove estados",
+  "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/31/covid-sergipe-boletim-fiocruz.ghtml",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 10.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento",
+  "u": "https://agencia.fiocruz.br/infogripe-numero-de-casos-de-srag-por-covid-19-mantem-sinal-de-aumento",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Fiocruz",
+  "fn": "Agência Fiocruz de Notícias",
+  "e": "Brasil",
+  "a": [
+   "Influenza e vírus respiratórios",
+   "COVID-19"
+  ],
+  "p": 10.0,
+  "se": "2026-52",
+  "r": "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Teve contato com caso suspeito de Mpox? Veja onde buscar atendimento no Amapá",
+  "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/31/teve-contato-com-caso-suspeito-de-mpox-veja-onde-buscar-atendimento-no-amapa.ghtml",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Viana confirma caso de mpox; Maranhão chega a 74 casos da doença em 2026",
+  "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/31/viana-confirma-caso-de-mpox-maranhao-chega-a-74-casos-da-doenca-em-2026.ghtml",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-destina-r-21-9-milhoes-para-reforcar-cuidado-com-idosos-durante-calor-extremo-no-rio-de-janeiro",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 8.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação",
+  "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes-e-ministerio-da-saude-reforca-importancia-da-vacinacao",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "MS",
+  "fn": "Ministério da Saúde | Notícias",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "COVID-19"
+  ],
+  "p": 8.0,
+  "se": "2026-52",
+  "r": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos menores de 2 anos constavam como não vacinados contra a doença. Em nota, a pasta informou que…",
+  "i": "respiratorio",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Parte de Porto Alegre pode passar virada do ano sem água e luz",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 6.5,
+  "se": "2026-52",
+  "r": "Após os temporais que atingiram o Rio Grande do Sul, o prefeito de Porto Alegre, Sebastião Melo, disse nesta quinta-feira (31) que há possibilidade de que parte da população da capital rio grandense passe a virada de ano sem serviços de energia e…",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "DF continua sob onda de calor até sábado (2); confira cuidados",
   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561234-df-continua-sob-onda-de-calor-ate-sabado-2-confira-cuidados.html",
   "d": "2026-12-30",
@@ -237,6 +402,24 @@
   "c": "alerta"
  },
  {
+  "t": "Casos de mpox voltam a preocupar",
+  "u": "https://g1.globo.com/pe/pernambuco/bom-dia-pe/video/casos-de-mpox-voltam-a-preocupar-15372225.ghtml",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Surto de cólera deixa nove mortos e mais de 760 infectados em Moçambique",
   "u": "https://g1.globo.com/saude/noticia/2026/12/30/surto-de-colera-deixa-nove-mortos-e-mais-de-760-infectados-em-mocambique.ghtml",
   "d": "2026-12-30",
@@ -306,6 +489,40 @@
   "se": "2026-52",
   "r": "",
   "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil estadual prevê tempestades nesta quarta-feira (30) no Rio Grande do Sul",
+  "u": "https://estado.rs.gov.br/defesa-civil-estadual-preve-tempestades-nesta-quarta-feira-30-no-rio-grande-do-sul",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Portal do Estado do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Reconhecida a situação de emergência em 25 cidades afetadas por desastres",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-a-situacao-de-emergencia-em-25-cidades-afetadas-por-desastres",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "www.gov.br",
+  "e": "Brasil",
+  "a": [],
+  "p": 7.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "alerta",
   "m": [],
   "c": "monitoramento"
  },

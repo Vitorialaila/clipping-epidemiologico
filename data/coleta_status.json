@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,47 +90,41 @@
   ]
  },
  "africa-cdc": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "lidos": 10,
-  "novos": 0,
-  "exemplos": [
-   "Their Recovery, His Greatest Victory",
-   "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
-   "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola"
-  ]
+  "em": "2026-12-31T18:44:04+00:00",
+  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
  },
  "ms-noticias": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 15,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Ministério da Saúde reforça cuidados para corredores durante ondas de calor",
-   "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
-   "Decreto consolida marco para produzir no Brasil tecnologias estratégicas do SUS"
+   "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro",
+   "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação",
+   "Ministério da Saúde reforça cuidados para corredores durante ondas de calor"
   ]
  },
  "fiocruz": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 2,
   "exemplos": [
-   "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
-   "Fiocruz manifesta solidariedade ao povo cubano e defende a saúde como ponte para a paz",
-   "Seminário promove diálogo sobre a saúde dos povos das águas"
+   "Fiocruz alerta para riscos associados a ondas de calor e interrupções de energia e água no Rio de Janeiro",
+   "InfoGripe: número de casos de SRAG por Covid-19 mantém sinal de aumento",
+   "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau"
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "Calor extremo: Saúde publica orientações para proteger idosos",
-   "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
-   "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio"
+   "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
+   "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+   "Covid-19: crianças e idosos concentram 74% das hospitalizações"
   ]
  },
  "ses-go": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -140,61 +134,67 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 4,
   "exemplos": [
-   "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
-   "2026 em imagens: veja fotos que marcaram o ano",
-   "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)"
+   "Parte de Porto Alegre pode passar virada do ano sem água e luz",
+   "Sul do país terá maiores volumes de chuva até 4 de janeiro",
+   "Chuvas no RS causam duas mortes e deixam 16 feridos"
   ]
  },
  "g1-busca": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "lidos": 440,
-  "novos": 0,
+  "em": "2026-12-31T18:44:04+00:00",
+  "lidos": 429,
+  "novos": 4,
   "exemplos": [
    "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
-   "Casos suspeitos de Mpox são investigados em Passo Fundo",
-   "Dom Expedito Lopes registra caso suspeito de mpox no Piauí"
+   "Teve contato com caso suspeito de Mpox? Veja onde buscar atendimento no Amapá",
+   "Casos suspeitos de Mpox são investigados em Passo Fundo"
   ]
  },
  "metropoles-busca": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "lidos": 41,
+  "em": "2026-12-31T18:44:04+00:00",
+  "lidos": 38,
   "novos": 0,
   "exemplos": [
-   "Mpox: Anvisa revisa regra e orienta isolar casos suspeitos antes de exame",
    "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode",
-   "Anvisa suspende lote de água Indaiá após achar bactéria Pseudomonas"
+   "Anvisa proíbe bioestimulador de colágeno falsificado após aviso da empresa",
+   "Anvisa aprova registro de novo tipo de insulina; saiba como ela age"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
-   "Tecnologia para idosos, protocolos cardiovasculares e saúde da mulher: veja as leis que entram em vigor em 2027",
-   "Ficou doente perto do Réveillon? Veja o que fazer, segundo especialistas",
-   "Anvisa manda recolher lote de água mineral da Indaiá após detecção de bactéria"
+   "Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão a",
+   "Pai teve câncer de próstata: por que isso importa para a mama?",
+   "Tecnologia para idosos, protocolos cardiovasculares e saúde da mulher: veja as leis que entram em vigor em 2027"
   ]
  },
  "cnn-saude": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
-   "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH",
-   "New heart disease guidelines change how doctors calculate risk — and how you can lower it",
-   "CDC estimates it will take three to seven years for US to regain measles elimination status"
+   "What I learned from the world’s healthiest people. (It’s not what you think)",
+   "Got sick over the holidays? Here’s what you should do",
+   "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary"
   ]
  },
  "cnn-busca": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Acnn.com%20health%20alert%20OR%20health%20advisory%20OR%20congenital%20OR%20suspected%20case%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
+  "em": "2026-12-31T18:44:04+00:00",
+  "lidos": 30,
+  "novos": 0,
+  "exemplos": [
+   "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
+   "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+   "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive"
+  ]
  },
  "inmet": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -204,8 +204,8 @@
   ]
  },
  "cemaden": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "lidos": 8,
+  "em": "2026-12-31T18:44:04+00:00",
+  "lidos": 17,
   "novos": 0,
   "exemplos": [
    "Boletim de Impactos de Extremos de Origem Hidro-Geo-Climático em Atividades Estratégicas para o Brasil",
@@ -214,23 +214,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2026-12-31T10:49:55+00:00",
-  "lidos": 28,
-  "novos": 0,
+  "em": "2026-12-31T18:44:04+00:00",
+  "lidos": 26,
+  "novos": 3,
   "exemplos": [
-   "Autorizado repasse de R$ 15,6 milhões para duas cidades gaúchas afetadas por desastres",
+   "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão",
    "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
-   "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão"
+   "Autorizado repasse de R$ 935 mil para duas cidades maranhenses afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2026-12-31T10:49:55+00:00",
+  "em": "2026-12-31T18:44:04+00:00",
   "lidos": 20,
-  "novos": 6,
+  "novos": 10,
   "exemplos": [
-   "BRB mantém Pix indisponível para envio e libera recebimento de forma gradual",
+   "Virada na Esplanada e na Prainha: veja a programação completa do Réveillon no DF",
    "Após tragédia em Búzios, especialistas alertam para riscos no Lago Paranoá",
-   "Virada na Esplanada e na Prainha: veja a programação completa do Réveillon no DF"
+   "Ano novo na Esplanada: SSP-DF divulga orientações de segurança"
   ]
  }
 }
