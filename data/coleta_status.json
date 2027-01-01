@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,7 +120,7 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -130,32 +130,38 @@
   ]
  },
  "ses-go": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "SES-GO divulga atualização sobre investigação de casos de infecção pela bactéria Serratia marcescens",
    "Escala Policlínica de Quirinópolis – Janeiro",
-   "Escala HEJ – Janeiro",
-   "Rede estadual de saúde mantém urgência e emergência durante o feriado de Ano-Novo"
+   "Escala HEJ – Janeiro"
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 6,
   "exemplos": [
-   "Parte de Porto Alegre pode passar virada do ano sem água e luz",
-   "Sul do país terá maiores volumes de chuva até 4 de janeiro",
-   "Chuvas no RS causam duas mortes e deixam 16 feridos"
+   "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
+   "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
+   "Confira os números sorteados na Mega da Virada"
   ]
  },
  "g1-busca": {
-  "em": "2027-01-01T08:15:30+00:00",
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20dengue%20OR%20chikungunya%20OR%20zika%20OR%20influenza%20OR%20%22gripe%20avi%C3%A1ria%22%20OR%20SRAG%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+  "em": "2027-01-01T16:43:46+00:00",
+  "lidos": 391,
+  "novos": 1,
+  "exemplos": [
+   "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
+   "Casos suspeitos de Mpox são investigados em Passo Fundo",
+   "Teve contato com caso suspeito de Mpox? Veja onde buscar atendimento no Amapá"
+  ]
  },
  "metropoles-busca": {
-  "em": "2027-01-01T08:15:30+00:00",
-  "lidos": 39,
+  "em": "2027-01-01T16:43:46+00:00",
+  "lidos": 38,
   "novos": 0,
   "exemplos": [
    "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode",
@@ -164,28 +170,28 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
+   "Ressaca após festas de fim de ano? Médico explica como se recuperar dos excessos",
    "Por que algumas pessoas conseguem tirar você do sério? Entenda a psicologia das provocações",
-   "Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental",
-   "Inep divulga calendário de inscrições e provas do Enamed 2027"
+   "Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental"
   ]
  },
  "cnn-saude": {
-  "em": "2027-01-01T08:15:30+00:00",
-  "lidos": 25,
+  "em": "2027-01-01T16:43:46+00:00",
+  "lidos": 24,
   "novos": 0,
   "exemplos": [
-   "What I learned from the world’s healthiest people. (It’s not what you think)",
-   "Got sick over the holidays? Here’s what you should do",
-   "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary"
+   "CNN Exclusive He runs one of the country’s top cancer centers, but he almost missed his own diagnosis",
+   "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH",
+   "Got sick over the holidays? Here’s what you should do"
   ]
  },
  "cnn-busca": {
-  "em": "2027-01-01T08:15:30+00:00",
-  "lidos": 25,
+  "em": "2027-01-01T16:43:46+00:00",
+  "lidos": 27,
   "novos": 0,
   "exemplos": [
    "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
@@ -194,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -204,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2027-01-01T08:15:30+00:00",
-  "lidos": 27,
-  "novos": 0,
+  "em": "2027-01-01T16:43:46+00:00",
+  "lidos": 28,
+  "novos": 1,
   "exemplos": [
-   "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão",
+   "Autorizado repasse de R$ 935 mil para duas cidades maranhenses afetadas por desastres",
    "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
-   "Autorizado repasse de R$ 935 mil para duas cidades maranhenses afetadas por desastres"
+   "Técnicos monitoram 157 municípios gaúchos afetados por temporais"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2027-01-01T08:15:30+00:00",
+  "em": "2027-01-01T16:43:46+00:00",
   "lidos": 20,
-  "novos": 0,
+  "novos": 6,
   "exemplos": [
-   "Serviços judiciais e taxas de cartórios mudam a partir de janeiro de 2027",
-   "Mega da Virada: brasilienses correm para apostar e concorrer a R$ 1 bi",
-   "Ano novo na Esplanada: SSP-DF divulga orientações de segurança"
+   "Celina Leão exonera comissionados do GDF e bloqueia 20% das vagas por decreto",
+   "Mega-Sena da Virada: 35 apostas do DF acertam a quina do sorteio",
+   "Suspeito de atirar em mulher é preso após operação em Taguatinga"
   ]
  }
 }
