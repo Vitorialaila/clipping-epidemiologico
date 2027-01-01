@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,19 +120,19 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
-  "novos": 0,
+  "novos": 1,
   "exemplos": [
+   "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
    "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
-   "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
-   "Covid-19: crianças e idosos concentram 74% das hospitalizações"
+   "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025"
   ]
  },
  "ses-go": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "SES-GO divulga atualização sobre investigação de casos de infecção pela bactéria Serratia marcescens",
    "Escala Policlínica de Quirinópolis – Janeiro",
@@ -140,19 +140,19 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 10,
-  "novos": 6,
+  "novos": 7,
   "exemplos": [
-   "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
-   "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-   "Confira os números sorteados na Mega da Virada"
+   "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+   "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+   "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos"
   ]
  },
  "g1-busca": {
-  "em": "2027-01-01T16:43:46+00:00",
-  "lidos": 391,
-  "novos": 1,
+  "em": "2027-01-01T22:45:04+00:00",
+  "lidos": 411,
+  "novos": 2,
   "exemplos": [
    "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
    "Casos suspeitos de Mpox são investigados em Passo Fundo",
@@ -160,8 +160,8 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2027-01-01T16:43:46+00:00",
-  "lidos": 38,
+  "em": "2027-01-01T22:45:04+00:00",
+  "lidos": 35,
   "novos": 0,
   "exemplos": [
    "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode",
@@ -170,7 +170,7 @@
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -180,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
@@ -190,17 +190,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 27,
   "novos": 0,
   "exemplos": [
    "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
-   "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-   "Singapore hits Megaspeed with criminal charges over transfer of Nvidia chips"
+   "Singapore hits Megaspeed with criminal charges over transfer of Nvidia chips",
+   "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive"
   ]
  },
  "inmet": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -210,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,23 +220,23 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 28,
   "novos": 1,
   "exemplos": [
-   "Autorizado repasse de R$ 935 mil para duas cidades maranhenses afetadas por desastres",
+   "Defesa Civil Nacional integra missão de assistência humanitária no Paraguai",
    "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
-   "Técnicos monitoram 157 municípios gaúchos afetados por temporais"
+   "Autorizado repasse de R$ 935 mil para duas cidades maranhenses afetadas por desastres"
   ]
  },
  "correio-braziliense-df": {
-  "em": "2027-01-01T16:43:46+00:00",
+  "em": "2027-01-01T22:45:04+00:00",
   "lidos": 20,
-  "novos": 6,
+  "novos": 5,
   "exemplos": [
-   "Celina Leão exonera comissionados do GDF e bloqueia 20% das vagas por decreto",
    "Mega-Sena da Virada: 35 apostas do DF acertam a quina do sorteio",
-   "Suspeito de atirar em mulher é preso após operação em Taguatinga"
+   "Celina nomeia primeiro escalão do governo; veja lista de nomes",
+   "Criminoso foragido da cadeia é recapturado pela PMDF em Brazlândia"
   ]
  }
 }

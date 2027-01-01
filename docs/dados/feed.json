@@ -40,6 +40,60 @@
   "c": "alerta"
  },
  {
+  "t": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+  "d": "2027-01-01",
+  "df": "01 jan 2027",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Geral",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres"
+  ],
+  "p": 11.0,
+  "se": "2026-52",
+  "r": "Uma mulher de 27 anos morreu após o desabamento da estrutura de um bar em uma festa de réveillon em Salvador (BA). Ao menos outras cinco pessoas foram encaminhadas ao Hospital Geral do Estado (HGE) com ferimentos leves ou moderados. A vítima era Maria Luísa…",
+  "i": "desastre",
+  "m": [],
+  "c": "atencao"
+ },
+ {
+  "t": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+  "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
+  "d": "2027-01-01",
+  "df": "01 jan 2027",
+  "f": "Agência Brasil",
+  "fn": "Agência Brasil | Saúde",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e…",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Adolescente de 17 anos morre no Paraná e certidão de óbito mostra dengue como causa",
+  "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2027/01/01/morte-adolescente-londrina-parana.ghtml",
+  "d": "2027-01-01",
+  "df": "01 jan 2027",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Dengue"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "mosquito",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Primeiro caso de Mpox é confirmado em Paracatu; outro está sob investigação",
   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/31/primeiro-caso-de-mpox-e-confirmado-em-paracatu-outro-esta-sob-investigacao.ghtml",
   "d": "2026-12-31",
@@ -833,6 +887,24 @@
   "c": "alerta"
  },
  {
+  "t": "Onda de calor põe Campinas em alerta vermelho; veja como proteger a saúde",
+  "u": "https://campinas.sp.gov.br/noticias/onda-de-calor-poe-campinas-em-alerta-vermelho-veja-como-proteger-a-saude-157943",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de Campinas",
+  "e": "Brasil",
+  "a": [
+   "Saúde ambiental e clima"
+  ],
+  "p": 10.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "clima",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Amapá confirma 2 novos casos de mpox e chega a 3 registros em 2026",
   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/amapa-confirma-2-novos-casos-de-mpox-e-chega-a-3-registros-em-2026.ghtml",
   "d": "2026-12-29",
@@ -907,6 +979,24 @@
  {
   "t": "Paraíba registra casos de mpox em crianças e reforça alerta",
   "u": "https://g1.globo.com/pb/paraiba/videos-jpb2/video/paraiba-registra-casos-de-mpox-em-criancas-e-reforca-alerta-15371183.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 9.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Garanhuns investiga suposto caso de Mpox",
+  "u": "https://g1.globo.com/pe/caruaru-regiao/videos-ab-tv-2-edicao/video/garanhuns-investiga-suposto-caso-de-mpox-15371130.ghtml",
   "d": "2026-12-29",
   "df": "29 dez 2026",
   "f": "G1",
