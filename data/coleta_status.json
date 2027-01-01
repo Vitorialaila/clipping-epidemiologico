@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,11 +90,17 @@
   ]
  },
  "africa-cdc": {
-  "em": "2027-01-01T00:31:49+00:00",
-  "erro": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /news-item/feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+  "em": "2027-01-01T08:15:30+00:00",
+  "lidos": 10,
+  "novos": 0,
+  "exemplos": [
+   "Their Recovery, His Greatest Victory",
+   "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+   "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola"
+  ]
  },
  "ms-noticias": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -104,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -114,7 +120,7 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -124,7 +130,7 @@
   ]
  },
  "ses-go": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -134,7 +140,7 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -144,37 +150,31 @@
   ]
  },
  "g1-busca": {
-  "em": "2027-01-01T00:31:49+00:00",
-  "lidos": 417,
-  "novos": 2,
-  "exemplos": [
-   "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
-   "Casos suspeitos de Mpox são investigados em Passo Fundo",
-   "Teve contato com caso suspeito de Mpox? Veja onde buscar atendimento no Amapá"
-  ]
+  "em": "2027-01-01T08:15:30+00:00",
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ag1.globo.com%20dengue%20OR%20chikungunya%20OR%20zika%20OR%20influenza%20OR%20%22gripe%20avi%C3%A1ria%22%20OR%20SRAG%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
  },
  "metropoles-busca": {
-  "em": "2027-01-01T00:31:49+00:00",
-  "lidos": 38,
+  "em": "2027-01-01T08:15:30+00:00",
+  "lidos": 39,
   "novos": 0,
   "exemplos": [
    "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode",
    "Anvisa suspende lote de água Indaiá após achar bactéria Pseudomonas",
-   "Anvisa proíbe bioestimulador de colágeno falsificado após aviso da empresa"
+   "Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
-   "Inep divulga calendário de inscrições e provas do Enamed 2027",
-   "Virginia Fonseca usa soro na veia após festas e gera alerta; álcool reduz a capacidade dos rins de reter água",
-   "Estudo revela que calor moderado intensifica reação física ao estresse e eleva cortisol, frequência cardíaca e pressão a"
+   "Por que algumas pessoas conseguem tirar você do sério? Entenda a psicologia das provocações",
+   "Janeiro Branco: campanha alerta para importância dos cuidados com a saúde mental",
+   "Inep divulga calendário de inscrições e provas do Enamed 2027"
   ]
  },
  "cnn-saude": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 25,
   "novos": 0,
   "exemplos": [
@@ -184,17 +184,17 @@
   ]
  },
  "cnn-busca": {
-  "em": "2027-01-01T00:31:49+00:00",
-  "lidos": 28,
+  "em": "2027-01-01T08:15:30+00:00",
+  "lidos": 25,
   "novos": 0,
   "exemplos": [
    "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
    "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-   "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive"
+   "Singapore hits Megaspeed with criminal charges over transfer of Nvidia chips"
   ]
  },
  "inmet": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -204,7 +204,7 @@
   ]
  },
  "cemaden": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -214,9 +214,9 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2027-01-01T00:31:49+00:00",
-  "lidos": 30,
-  "novos": 4,
+  "em": "2027-01-01T08:15:30+00:00",
+  "lidos": 27,
+  "novos": 0,
   "exemplos": [
    "Confira dicas para se proteger dos efeitos extremos do El Niño neste verão",
    "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
@@ -224,13 +224,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2027-01-01T00:31:49+00:00",
+  "em": "2027-01-01T08:15:30+00:00",
   "lidos": 20,
-  "novos": 2,
+  "novos": 0,
   "exemplos": [
-   "Polícia Penal frustra fuga de presos após descoberta de buraco no teto na Papuda",
-   "Celina Leão confirma presença na posse de Lula",
-   "Serviços judiciais e taxas de cartórios mudam a partir de janeiro de 2027"
+   "Serviços judiciais e taxas de cartórios mudam a partir de janeiro de 2027",
+   "Mega da Virada: brasilienses correm para apostar e concorrer a R$ 1 bi",
+   "Ano novo na Esplanada: SSP-DF divulga orientações de segurança"
   ]
  }
 }

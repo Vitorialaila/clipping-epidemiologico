@@ -1,67 +1,22 @@
 {
- "quando": "2026-12-31T21:42",
- "ok": true,
- "motivo": "ok",
+ "quando": "2027-01-01T05:18",
+ "ok": false,
+ "motivo": "painel sem data de notificação ou sem casos confirmados",
  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
- "confirmados": 3775,
- "provaveis": 124,
- "suspeitos": 5572,
- "dados_ate": "2026-12-30",
  "por_classe": {
-  "null": 57,
-  "Confirmado": 3775,
-  "Descartado": 9291,
-  "Provável": 124,
-  "Suspeito": 5572,
-  "Perda de seguimento": 788,
-  "Exclusão": 63
+  "null": 0,
+  "Confirmado": 0,
+  "Descartado": 0,
+  "Provável": 0,
+  "Suspeito": 0,
+  "Perda de seguimento": 0,
+  "Exclusão": 0
  },
  "datas": [
   [
-   1767484800000,
-   1798588800000
+   null,
+   null
   ]
  ],
- "semana_vs_notificacao": [
-  [
-   45,
-   "2026-11-08",
-   "2026-11-14"
-  ],
-  [
-   46,
-   "2026-11-15",
-   "2026-11-21"
-  ],
-  [
-   47,
-   "2026-11-22",
-   "2026-11-28"
-  ],
-  [
-   48,
-   "2026-11-29",
-   "2026-12-05"
-  ],
-  [
-   49,
-   "2026-12-06",
-   "2026-12-12"
-  ],
-  [
-   50,
-   "2026-12-13",
-   "2026-12-19"
-  ],
-  [
-   51,
-   "2026-12-20",
-   "2026-12-26"
-  ],
-  [
-   52,
-   "2026-12-27",
-   "2026-12-30"
-  ]
- ]
+ "semana_vs_notificacao": []
 }

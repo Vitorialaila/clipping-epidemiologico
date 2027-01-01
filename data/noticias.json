@@ -2,7 +2,7 @@
  {
   "id": "175cd23e06e3dd",
   "titulo": "Primeiro caso de Mpox é confirmado em Paracatu; outro está sob investigação",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd05OSEhmLWZyQXkyYjhzYzFIM2xrRUNCTkt0Uk1kSTBYOXhnTEdpNHJ0NHIxeHdIVUVIUmdKcjZNT0VidHpxRFFvLTItRnl4WERpQW9zc2ZNbkFrQ0czakhKMXR1bFZCVVQtQ3ZmTV9NNjVlb1VFbF9Yai1yNUNmUFZxMG04ckpPem5aT2Zkd01OSTFzbk13VzhZXzAwdzB5M1BWa1ZyLVBiWEhnZWxxWTd3bUhKSnB5Z29OOVEzWXR5WUFHa1VVMFpiTlZBRnVTekc4UnB5YWTSAecBQVVfeXFMTUFpdml1d0xkM0lVNk8zby1URGh5c200T2Z4eENBaDBxLVNpb05Gc0pjQ1MySWRSa0ZTTm5WTkp3TmlOTXhDLVFXbTN0YWNlUUdfMi1hVVNxX2I4c2RPclJLMVUzeEExYURuSTVpMEJjdVUxUzVoLUhZTFU5VjNBc0xxTVdaVzVmR0RKa3BuX0lkdkhwdS1NbHdzd0d3V1gyc0JOMGkyV0lGSDJsVDU1dHl2RVp4d1dsU1piMkRmNVVjRWZoYjRmTlVkVVBiNWdDOWNBcE9UVWd4N0lqSHUwRnZzSDBwTmVv?oc=5",
+  "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/31/primeiro-caso-de-mpox-e-confirmado-em-paracatu-outro-esta-sob-investigacao.ghtml",
   "fonte_id": "g1-busca",
   "fonte": "G1",
   "sigla": "G1",
@@ -23,7 +23,8 @@
    "investigacao"
   ],
   "categoria": "alerta",
-  "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil"
+  "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil",
+  "link_tentado": true
  },
  {
   "id": "fa06d3bd16fa4a",
@@ -117785,51 +117786,5 @@
   "municipios": [],
   "categoria": "monitoramento",
   "motivo": "Raiva (notificação imediata) · sem ocorrência relatada no título · Américas"
- },
- {
-  "id": "cb68a4771d0b17",
-  "titulo": "Notes from the Field: Outbreak of Escherichia coli O157:H7 Infections Linked to Organic Walnuts - Washington and California, 2024",
-  "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=761768",
-  "fonte_id": "cdc-mmwr",
-  "fonte": "CDC | MMWR",
-  "sigla": "CDC",
-  "idioma": "en",
-  "data": "2025-11-26",
-  "data_estimada": false,
-  "se": "2025-48",
-  "descricao": "This report describes CDC's multistate investigation to confirm the genetic relatedness of infections in an E. coli outbreak linked to walnuts and identify additional cases.",
-  "coletado_em": "2026-10-15T16:45:38+00:00",
-  "pontuacao": 0.5,
-  "agravos": [
-   "Doenças transmitidas por alimentos e água"
-  ],
-  "escopo": "Américas",
-  "termos_evento": [
-   "outbreak"
-  ],
-  "municipios": [],
-  "categoria": "monitoramento",
-  "motivo": "Doenças transmitidas por alimentos e água (notificação semanal) · estudo, orientação ou relato retrospectivo · Américas"
- },
- {
-  "id": "7819e03194d67c",
-  "titulo": "Notes From the Field: Severe Illnesses After Self-Injection of Botulinum Toxin Purchased Online - New York, Texas, and Wisconsin, 2025",
-  "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=761765",
-  "fonte_id": "cdc-mmwr",
-  "fonte": "CDC | MMWR",
-  "sigla": "CDC",
-  "idioma": "en",
-  "data": "2025-11-26",
-  "data_estimada": false,
-  "se": "2025-48",
-  "descricao": "This report describes the public health response to three patients from different states who developed severe illness after self-injecting botulinum toxin.",
-  "coletado_em": "2026-10-15T16:45:38+00:00",
-  "pontuacao": 0.0,
-  "agravos": [],
-  "escopo": "Internacional",
-  "termos_evento": [],
-  "municipios": [],
-  "categoria": "monitoramento",
-  "motivo": ""
  }
 ]
