@@ -1,5 +1,23 @@
 [
  {
+  "t": "Primeiro caso de Mpox é confirmado em Paracatu; outro está sob investigação",
+  "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd05OSEhmLWZyQXkyYjhzYzFIM2xrRUNCTkt0Uk1kSTBYOXhnTEdpNHJ0NHIxeHdIVUVIUmdKcjZNT0VidHpxRFFvLTItRnl4WERpQW9zc2ZNbkFrQ0czakhKMXR1bFZCVVQtQ3ZmTV9NNjVlb1VFbF9Yai1yNUNmUFZxMG04ckpPem5aT2Zkd01OSTFzbk13VzhZXzAwdzB5M1BWa1ZyLVBiWEhnZWxxWTd3bUhKSnB5Z29OOVEzWXR5WUFHa1VVMFpiTlZBRnVTekc4UnB5YWTSAecBQVVfeXFMTUFpdml1d0xkM0lVNk8zby1URGh5c200T2Z4eENBaDBxLVNpb05Gc0pjQ1MySWRSa0ZTTm5WTkp3TmlOTXhDLVFXbTN0YWNlUUdfMi1hVVNxX2I4c2RPclJLMVUzeEExYURuSTVpMEJjdVUxUzVoLUhZTFU5VjNBc0xxTVdaVzVmR0RKa3BuX0lkdkhwdS1NbHdzd0d3V1gyc0JOMGkyV0lGSDJsVDU1dHl2RVp4d1dsU1piMkRmNVVjRWZoYjRmTlVkVVBiNWdDOWNBcE9UVWd4N0lqSHUwRnZzSDBwTmVv?oc=5",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 12.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
   "t": "Onda de calor, temporais de verão e tsunamis meteorológicos marcaram o mês de dezembro",
   "u": "https://defesacivil.sc.gov.br/onda-de-calor-temporais-de-verao-e-tsunamis-meteorologicos-marcaram-o-mes-de-dezembro/",
   "d": "2026-12-31",
@@ -90,6 +108,44 @@
   "i": "virus",
   "m": [],
   "c": "alerta"
+ },
+ {
+  "t": "Técnicos monitoram 157 municípios gaúchos afetados por temporais",
+  "u": "https://www.gov.br/mdr/pt-br/noticias/tecnicos-monitoram-157-municipios-gauchos-afetados-por-temporais",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Governo Federal",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
+  "t": "Defesa Civil Nacional monitora 157 municípios gaúchos afetados por temporais — Secretaria de Comunicação Social",
+  "u": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/defesa-civil-nacional-monitora-157-municipios-gauchos-afetados-por-temporais",
+  "d": "2026-12-31",
+  "df": "31 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "www.gov.br",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
  },
  {
   "t": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro",
@@ -438,6 +494,25 @@
   "c": "alerta"
  },
  {
+  "t": "Defesa Civil orienta sobre cuidados com temporais e calor no Réveillon",
+  "u": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-orienta-sobre-cuidados-com-temporais-e-calor-no-reveillon",
+  "d": "2026-12-30",
+  "df": "30 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Prefeitura de São José do Rio Preto (SP)",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 9.0,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
   "u": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-prevencao-contra-dengue-diante-do-periodo-de-sazonalidade-das-arboviroses",
   "d": "2026-12-30",
@@ -645,8 +720,45 @@
   "c": "alerta"
  },
  {
+  "t": "Tempestades com granizo, vento e chuva intensa estão previstas para os próximos dias no Estado",
+  "u": "https://www.estado.rs.gov.br/tempestades-com-granizo-vento-e-chuva-intensa-estao-previstas-para-os-proximos-dias-no-estado",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "Defesa Civil",
+  "fn": "Portal do Estado do Rio Grande do Sul",
+  "e": "Brasil",
+  "a": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "p": 11.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "desastre",
+  "m": [],
+  "c": "monitoramento"
+ },
+ {
   "t": "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA",
   "u": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
+  "d": "2026-12-29",
+  "df": "29 dez 2026",
+  "f": "G1",
+  "fn": "G1",
+  "e": "Brasil",
+  "a": [
+   "Mpox"
+  ],
+  "p": 10.5,
+  "se": "2026-52",
+  "r": "",
+  "i": "virus",
+  "m": [],
+  "c": "alerta"
+ },
+ {
+  "t": "Maranhão está entre os estados com maior alta de casos de mpox no país",
+  "u": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/maranhao-esta-entre-os-estados-com-maior-alta-de-casos-de-mpox-no-pais-15369935.ghtml",
   "d": "2026-12-29",
   "df": "29 dez 2026",
   "f": "G1",

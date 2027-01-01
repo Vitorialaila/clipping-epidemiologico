@@ -1,5 +1,31 @@
 [
  {
+  "id": "175cd23e06e3dd",
+  "titulo": "Primeiro caso de Mpox é confirmado em Paracatu; outro está sob investigação",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd05OSEhmLWZyQXkyYjhzYzFIM2xrRUNCTkt0Uk1kSTBYOXhnTEdpNHJ0NHIxeHdIVUVIUmdKcjZNT0VidHpxRFFvLTItRnl4WERpQW9zc2ZNbkFrQ0czakhKMXR1bFZCVVQtQ3ZmTV9NNjVlb1VFbF9Yai1yNUNmUFZxMG04ckpPem5aT2Zkd01OSTFzbk13VzhZXzAwdzB5M1BWa1ZyLVBiWEhnZWxxWTd3bUhKSnB5Z29OOVEzWXR5WUFHa1VVMFpiTlZBRnVTekc4UnB5YWTSAecBQVVfeXFMTUFpdml1d0xkM0lVNk8zby1URGh5c200T2Z4eENBaDBxLVNpb05Gc0pjQ1MySWRSa0ZTTm5WTkp3TmlOTXhDLVFXbTN0YWNlUUdfMi1hVVNxX2I4c2RPclJLMVUzeEExYURuSTVpMEJjdVUxUzVoLUhZTFU5VjNBc0xxTVdaVzVmR0RKa3BuX0lkdkhwdS1NbHdzd0d3V1gyc0JOMGkyV0lGSDJsVDU1dHl2RVp4d1dsU1piMkRmNVVjRWZoYjRmTlVkVVBiNWdDOWNBcE9UVWd4N0lqSHUwRnZzSDBwTmVv?oc=5",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 12.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "primeiro caso",
+   "investigacao"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · Primeiro caso · Brasil"
+ },
+ {
   "id": "fa06d3bd16fa4a",
   "titulo": "Onda de calor, temporais de verão e tsunamis meteorológicos marcaram o mês de dezembro",
   "url": "https://defesacivil.sc.gov.br/onda-de-calor-temporais-de-verao-e-tsunamis-meteorologicos-marcaram-o-mes-de-dezembro/",
@@ -122,6 +148,54 @@
   "termos_evento": [],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · confirma · Brasil"
+ },
+ {
+  "id": "dac45f753bb49a",
+  "titulo": "Técnicos monitoram 157 municípios gaúchos afetados por temporais",
+  "url": "https://www.gov.br/mdr/pt-br/noticias/tecnicos-monitoram-157-municipios-gauchos-afetados-por-temporais",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Governo Federal",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
+  "id": "d1c872182886a9",
+  "titulo": "Defesa Civil Nacional monitora 157 municípios gaúchos afetados por temporais — Secretaria de Comunicação Social",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/defesa-civil-nacional-monitora-157-municipios-gauchos-afetados-por-temporais",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "www.gov.br",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "a6ed2be899ed83",
@@ -740,6 +814,52 @@
   "motivo": ""
  },
  {
+  "id": "f8609e652b333d",
+  "titulo": "Serviços judiciais e taxas de cartórios mudam a partir de janeiro de 2027",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561871-servicos-judiciais-e-taxas-de-cartorios-mudam-a-partir-de-janeiro-de-2027.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
+  "id": "b9bae1ed8d4fde",
+  "titulo": "Mega da Virada: brasilienses correm para apostar e concorrer a R$ 1 bi",
+  "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561852-mega-da-virada-brasilienses-correm-para-apostar-e-concorrer-a-rs-1-bi.html",
+  "fonte_id": "correio-braziliense-df",
+  "fonte": "Correio Braziliense | Cidades DF",
+  "sigla": "Correio Braziliense",
+  "idioma": "pt",
+  "data": "2026-12-31",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [
+   "Distrito Federal"
+  ],
+  "pontuacao": 0.0,
+  "agravos": [],
+  "escopo": "DF",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": ""
+ },
+ {
   "id": "c9eddb5e24d33c",
   "titulo": "DF continua sob onda de calor até sábado (2); confira cuidados",
   "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561234-df-continua-sob-onda-de-calor-ate-sabado-2-confira-cuidados.html",
@@ -1106,6 +1226,30 @@
   ],
   "categoria": "alerta",
   "motivo": "Cólera (notificação imediata) · Surto · internacional"
+ },
+ {
+  "id": "2320ef4454c136",
+  "titulo": "Defesa Civil orienta sobre cuidados com temporais e calor no Réveillon",
+  "url": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-orienta-sobre-cuidados-com-temporais-e-calor-no-reveillon",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Prefeitura de São José do Rio Preto (SP)",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-30",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 9.0,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
  },
  {
   "id": "9bd2d4c06ca584",
@@ -2075,6 +2219,32 @@
   "motivo": "Mpox (notificação imediata) · casos confirmados · Brasil"
  },
  {
+  "id": "f6269cb9618f48",
+  "titulo": "Tempestades com granizo, vento e chuva intensa estão previstas para os próximos dias no Estado",
+  "url": "https://www.estado.rs.gov.br/tempestades-com-granizo-vento-e-chuva-intensa-estao-previstas-para-os-proximos-dias-no-estado",
+  "fonte_id": "defesa-civil-busca",
+  "fonte": "Portal do Estado do Rio Grande do Sul",
+  "sigla": "Defesa Civil",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 11.5,
+  "agravos": [
+   "Emergências e desastres",
+   "Saúde ambiental e clima"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "granizo"
+  ],
+  "categoria": "monitoramento",
+  "motivo": "Emergências e desastres · aviso, previsão ou sem impacto relatado · Brasil"
+ },
+ {
   "id": "f65bc5052b1015",
   "titulo": "Mpox: seis casos são confirmados e quatro seguem em investigação em Marabá, no PA",
   "url": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
@@ -2098,6 +2268,31 @@
   ],
   "categoria": "alerta",
   "motivo": "Mpox (notificação imediata) · seis casos · Brasil"
+ },
+ {
+  "id": "d0938dbbd69420",
+  "titulo": "Maranhão está entre os estados com maior alta de casos de mpox no país",
+  "url": "https://g1.globo.com/ma/maranhao/videos-jmtv-1-edicao/video/maranhao-esta-entre-os-estados-com-maior-alta-de-casos-de-mpox-no-pais-15369935.ghtml",
+  "fonte_id": "g1-busca",
+  "fonte": "G1",
+  "sigla": "G1",
+  "idioma": "pt",
+  "data": "2026-12-29",
+  "data_estimada": false,
+  "se": "2026-52",
+  "descricao": "",
+  "coletado_em": "2027-01-01T00:31:49+00:00",
+  "municipios": [],
+  "pontuacao": 10.5,
+  "agravos": [
+   "Mpox"
+  ],
+  "escopo": "Brasil",
+  "termos_evento": [
+   "alta de casos"
+  ],
+  "categoria": "alerta",
+  "motivo": "Mpox (notificação imediata) · alta de casos · Brasil"
  },
  {
   "id": "2e67c61758b6b9",
