@@ -1,6 +1,6 @@
 {
  "oms-don": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 30,
   "novos": 0,
   "exemplos": [
@@ -10,7 +10,7 @@
   ]
  },
  "oms-noticias": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 40,
   "novos": 0,
   "exemplos": [
@@ -20,7 +20,7 @@
   ]
  },
  "opas-alertas": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 16,
   "novos": 0,
   "exemplos": [
@@ -30,7 +30,7 @@
   ]
  },
  "opas-noticias": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -40,7 +40,7 @@
   ]
  },
  "ecdc-cdtr": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -50,7 +50,7 @@
   ]
  },
  "ecdc-atualizacoes": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -60,7 +60,7 @@
   ]
  },
  "ecdc-avaliacoes": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -70,7 +70,7 @@
   ]
  },
  "ecdc-noticias": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -80,7 +80,7 @@
   ]
  },
  "cdc-mmwr": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 2372,
   "novos": 0,
   "exemplos": [
@@ -90,7 +90,7 @@
   ]
  },
  "africa-cdc": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -100,7 +100,7 @@
   ]
  },
  "ms-noticias": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 15,
   "novos": 0,
   "exemplos": [
@@ -110,7 +110,7 @@
   ]
  },
  "fiocruz": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -120,9 +120,9 @@
   ]
  },
  "agencia-brasil-saude": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
-  "novos": 1,
+  "novos": 0,
   "exemplos": [
    "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
    "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
@@ -130,7 +130,7 @@
   ]
  },
  "ses-go": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
   "novos": 0,
   "exemplos": [
@@ -140,9 +140,9 @@
   ]
  },
  "agencia-brasil-geral": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 10,
-  "novos": 7,
+  "novos": 0,
   "exemplos": [
    "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
    "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
@@ -150,9 +150,9 @@
   ]
  },
  "g1-busca": {
-  "em": "2027-01-01T22:45:04+00:00",
-  "lidos": 411,
-  "novos": 2,
+  "em": "2027-01-02T03:28:15+00:00",
+  "lidos": 410,
+  "novos": 1,
   "exemplos": [
    "Corumbá registra casos suspeitos de mpox e aguarda resultado de exames",
    "Casos suspeitos de Mpox são investigados em Passo Fundo",
@@ -160,17 +160,17 @@
   ]
  },
  "metropoles-busca": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 35,
   "novos": 0,
   "exemplos": [
    "BH retoma vacinação contra mpox nesta segunda (28/12); veja quem pode",
-   "Anvisa suspende lote de água Indaiá após achar bactéria Pseudomonas",
-   "Mpox: especialistas reforçam cuidados e prevenção em locais com aglomeração"
+   "Anvisa proíbe bioestimulador de colágeno falsificado após aviso da empresa",
+   "Anvisa suspende lote de água Indaiá após achar bactéria Pseudomonas"
   ]
  },
  "cnn-brasil-saude": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 26,
   "novos": 0,
   "exemplos": [
@@ -180,7 +180,7 @@
   ]
  },
  "cnn-saude": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 24,
   "novos": 0,
   "exemplos": [
@@ -190,8 +190,8 @@
   ]
  },
  "cnn-busca": {
-  "em": "2027-01-01T22:45:04+00:00",
-  "lidos": 27,
+  "em": "2027-01-02T03:28:15+00:00",
+  "lidos": 30,
   "novos": 0,
   "exemplos": [
    "See how London’s police are tackling the gangs behind a phone-snatching epidemic",
@@ -200,7 +200,7 @@
   ]
  },
  "inmet": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 9,
   "novos": 0,
   "exemplos": [
@@ -210,7 +210,7 @@
   ]
  },
  "cemaden": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 8,
   "novos": 0,
   "exemplos": [
@@ -220,9 +220,9 @@
   ]
  },
  "defesa-civil-busca": {
-  "em": "2027-01-01T22:45:04+00:00",
-  "lidos": 28,
-  "novos": 1,
+  "em": "2027-01-02T03:28:15+00:00",
+  "lidos": 29,
+  "novos": 0,
   "exemplos": [
    "Defesa Civil Nacional integra missão de assistência humanitária no Paraguai",
    "Calor intenso no Distrito Federal exige hidratação e cuidados redobrados com a saúde",
@@ -230,13 +230,13 @@
   ]
  },
  "correio-braziliense-df": {
-  "em": "2027-01-01T22:45:04+00:00",
+  "em": "2027-01-02T03:28:15+00:00",
   "lidos": 20,
-  "novos": 5,
+  "novos": 1,
   "exemplos": [
    "Mega-Sena da Virada: 35 apostas do DF acertam a quina do sorteio",
    "Celina nomeia primeiro escalão do governo; veja lista de nomes",
-   "Criminoso foragido da cadeia é recapturado pela PMDF em Brazlândia"
+   "Patrimônio Cultural Imaterial do Recife: Roger de Renor traz Som na Rural a Brasília"
   ]
  }
 }
